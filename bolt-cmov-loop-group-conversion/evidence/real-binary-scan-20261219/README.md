@@ -25,11 +25,11 @@
 ptrace 断点验证已知热入口 `_build` 命中 1 次，但候选 `__next_prime` 入口、循环头和
 循环出口均命中 **0 次**。反汇编显示其调用链位于 `NPrivate::TTestEnv::ReInitialize`
 及静态初始化（`_GLOBAL__sub_I_dot_product.cpp` / `FromYaTest`），不属于 HNSW 工作负载。
-详见 [archive/results/real-binary-scan-20261219/hnsw-reachability/README.md](../../archive/results/real-binary-scan-20261219/hnsw-reachability/README.md)。
+详见 `archive/results/real-binary-scan-20261219/hnsw-reachability/README.md`。
 
 `/init` 不是当前可重复运行的用户负载，`libdxcore/libd3d12core` 也不是独立可运行负载。
 因此：**第三方真实二进制中存在结构候选**已由扩展扫描证明；**第三方真实工作负载正收益
 仍未证明**。该边界与 2026-12-14 初扫一致，不将结构命中表述为收益。
 
 完整扫描结果、脚本、原始日志、候选明细和 HNSW 可达性补查在
-[archive/results/real-binary-scan-20261219](../../archive/results/real-binary-scan-20261219/README.md)。
+`archive/results/real-binary-scan-20261219`。

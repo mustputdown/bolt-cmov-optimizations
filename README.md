@@ -1,12 +1,18 @@
-# LLVM BOLT CMOV 优化
+# LLVM BOLT CMOV 优化课程设计
 
-本项目包含两个独立的课程设计版本，均以 LLVM 提交 `3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6` 为构建基线。
+V1 和 V2 是两个独立提交版本，均提供代码补丁、测试负载、实验记录和 PDF 设计文档。构建基线为 LLVM `3bd152ddbb6df45e0e07d6c9e9eb1573dc6`。
 
-| 版本 | 优化 | 入口 |
-|---|---|---|
-| V1 | 利用寄存器依赖深度和 profile 过滤分支与 MOV 到 CMOV 的转换 | [V1](bolt-cmov-dependency-cost-filter/README.md) |
-| V2 | 根据循环地址依赖与实测预算，将 CMOV 组转换为分支与 MOV | [V2](bolt-cmov-loop-group-conversion/README.md) |
+| 版本 | 优化方向 | 代表性结果 | 入口 |
+|---|---|---|---|
+| V1 | 分支与 MOV 转 CMOV 前，按寄存器依赖深度和 profile 过滤候选 | 长串联探针耗时减少 9.20% 和 11.73% | [V1](bolt-cmov-dependency-cost-filter/README.md) |
+| V2 | 根据循环地址依赖和实测预算，将 CMOV 组转换为分支与 MOV | 自建查询程序部分输入提速，打乱输入时出现回退 | [V2](bolt-cmov-loop-group-conversion/README.md) |
 
-每个版本提供发布补丁、测试负载、实验摘要与 PDF 设计文档。应用补丁时请使用对应的干净 LLVM 工作树。
+## 交付与复现
 
-公开仓库省略 LLVM 源码副本、报告制作脚本、历史归档、编译产物、原始 perf 二进制数据和离线 Docker 镜像。完整离线镜像与原始采样记录保留在本地交付材料中。Dockerfile 需要相应的构建上下文。
+- [V1 提交清单](bolt-cmov-dependency-cost-filter/docs/SUBMISSION.md) · [V1 设计文档](bolt-cmov-dependency-cost-filter/docs/设计文档.pdf)
+- [V2 提交清单](bolt-cmov-loop-group-conversion/docs/SUBMISSION.md) · [V2 设计文档](bolt-cmov-loop-group-conversion/docs/设计文档.pdf)
+- [Release v1.0.0](https://github.com/mustputdown/bolt-cmov-optimizations/releases/tag/v1.0.0) 提供 4 个离线 Docker 镜像。下载后按各项目 Docker 说明加载。
+
+应用补丁前，请准备上述固定提交的干净 LLVM 工作树。两个版本的补丁分别应用。
+
+公开仓库省略完整 LLVM/SQLite 源码副本、报告制作脚本、历史归档、编译产物和原始 perf 二进制采样。部分日志中的用户目录和邮箱已脱敏。镜像由 Release 分发，完整原始记录保留在本地材料中。

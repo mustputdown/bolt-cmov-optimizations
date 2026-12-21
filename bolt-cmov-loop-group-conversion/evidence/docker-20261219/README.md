@@ -18,5 +18,5 @@ SHA-256：`98beb912f2fca9ffac1cb3bcb46654a7506416ec265863af7354d21c7655703d`
 - `bolt-cmov-record-query:2026-12-19`：`PASS: record-query offline replay`
 
 三个 tar 导出后重新 `docker load` 的 Image ID 均与上表一致。完整日志与逐文件哈希见
-[archive/results/docker-20261219](../../archive/results/docker-20261219/README.md)；
+`archive/results/docker-20261219`；
 2026-12-12/14 镜像作为历史归档保留，不再作为修复后工具的主交付。

@@ -28,7 +28,7 @@ offset 以可选值保存，候选 JSON 新增 `loop_branch_offset_known` 显式
 
 已知诊断伪影：容器内 gcc 构建的 guard 诊断 ELF 在修复前后与冻结工具上均为零候选
 （非规范 lit 输入，旧行为相同，非本修复回归）。完整记录、日志与基线侧重建见
-[archive/results/cmov-discover-offset-20261219](../../archive/results/cmov-discover-offset-20261219/README.md)。
+`archive/results/cmov-discover-offset-20261219`。
 
 ## 边界
 

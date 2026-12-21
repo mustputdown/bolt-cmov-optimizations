@@ -7,6 +7,8 @@
 | `bolt-cmov-study-image.tar` | 已导出并验证过的离线镜像归档 |
 | `delivery-manifest.json` | 镜像标签、ID、归档哈希与运行时指纹 |
 
+从 [Release v1.0.0](https://github.com/mustputdown/bolt-cmov-optimizations/releases/tag/v1.0.0) 下载 `bolt-cmov-study-image.tar`，放入项目的 `docker/` 目录。
+
 ## 加载并验证提交镜像
 
 ```sh

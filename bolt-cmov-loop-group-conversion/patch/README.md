@@ -2,7 +2,7 @@
 
 当前方向的干净完整补丁：[bolt-cmov-group-conversion.patch](bolt-cmov-group-conversion.patch)。
 
-- 基线：`3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6`（2026-11-02）。
+- 基线：`3bd152ddbb6df45e0e07d6c9e9eb1573dc6c`（2026-11-02）。
 - 内容：7 个文件——`bolt/include/bolt/Passes/CMOVGroupConversion.h`、
   `bolt/lib/Passes/CMOVGroupConversion.cpp`，以及 `MCPlusBuilder.h`、
   `X86MCPlusBuilder.cpp`、`BinaryFunction.cpp`、`CMakeLists.txt`、`BinaryPassManager.cpp`
@@ -12,7 +12,7 @@
 - 使用：
 
 ```sh
-git checkout 3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6
+git checkout 3bd152ddbb6df45e0e07d6c9e9eb1573dc6c
 git apply --check /path/to/patch/bolt-cmov-group-conversion.patch
 git apply /path/to/patch/bolt-cmov-group-conversion.patch
 ```

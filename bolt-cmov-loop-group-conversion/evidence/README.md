@@ -13,4 +13,4 @@
 | `upstream-audit/` | 2026-12-14 主线固定快照审计说明与结果 |
 | `discovery-offset-fix/` | 2026-12-19 discovery offset 兼容性修复：现象、修复与验证摘要 |
 
-[实验归档](../archive/README.md)保留原始日志、输入、镜像 tar 和逐阶段哈希清单。
+实验归档保留原始日志、输入、镜像 tar 和逐阶段哈希清单。
