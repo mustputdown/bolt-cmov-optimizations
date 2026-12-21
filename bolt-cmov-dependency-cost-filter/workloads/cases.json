@@ -1,0 +1,97 @@
+[
+  {
+    "name": "probe4-independent-20",
+    "suite": "micro",
+    "binary": "workloads/probe4/probe",
+    "profile": "profiles/probe4-independent-20.fdata",
+    "args": [
+      "independent_branch",
+      "20",
+      "{seed}"
+    ]
+  },
+  {
+    "name": "probe4-independent-50",
+    "suite": "micro",
+    "binary": "workloads/probe4/probe",
+    "profile": "profiles/probe4-independent-50.fdata",
+    "args": [
+      "independent_branch",
+      "50",
+      "{seed}"
+    ]
+  },
+  {
+    "name": "probe4-chain-20",
+    "suite": "micro",
+    "binary": "workloads/probe4/probe",
+    "profile": "profiles/probe4-chain-20.fdata",
+    "args": [
+      "chain_branch",
+      "20",
+      "{seed}"
+    ]
+  },
+  {
+    "name": "probe4-chain-50",
+    "suite": "micro",
+    "binary": "workloads/probe4/probe",
+    "profile": "profiles/probe4-chain-50.fdata",
+    "args": [
+      "chain_branch",
+      "50",
+      "{seed}"
+    ]
+  },
+  {
+    "name": "probe16-independent-50",
+    "suite": "micro",
+    "binary": "workloads/probe16/probe",
+    "profile": "profiles/probe16-independent-50.fdata",
+    "args": [
+      "independent_branch",
+      "50",
+      "{seed}"
+    ],
+    "replicate_profile": "profiles/probe16-independent-50-replicate.fdata"
+  },
+  {
+    "name": "probe16-chain-50",
+    "suite": "micro",
+    "binary": "workloads/probe16/probe",
+    "profile": "profiles/probe16-chain-50.fdata",
+    "args": [
+      "chain_branch",
+      "50",
+      "{seed}"
+    ],
+    "replicate_profile": "profiles/probe16-chain-50-replicate.fdata"
+  },
+  {
+    "name": "sqlite",
+    "suite": "real",
+    "binary": "workloads/sqlite/sqlite3",
+    "profile": "profiles/sqlite.fdata",
+    "args": [
+      ":memory:"
+    ],
+    "stdin": "workloads/sqlite/eval.sql"
+  },
+  {
+    "name": "tablegen",
+    "suite": "real",
+    "binary": "workloads/tablegen/llvm-tblgen",
+    "profile": "profiles/tablegen.fdata",
+    "args": [
+      "-gen-instr-info",
+      "-I",
+      "{root}/workloads/tablegen/llvm/include",
+      "-I",
+      "{root}/workloads/tablegen/llvm/lib/Target/X86",
+      "{root}/workloads/tablegen/llvm/lib/Target/X86/X86.td",
+      "-o",
+      "{generated}"
+    ],
+    "generated": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  ".note.bolt_info": {
+    "initial": {
+      "flags": 0,
+      "address": 0,
+      "bytes": 656,
+      "sha": "693d2299cd702dbe0130ce86d70bf02a1d0d70e253a8c2baaf15a296f6327ebb"
+    },
+    "broad_domain": {
+      "flags": 0,
+      "address": 0,
+      "bytes": 668,
+      "sha": "cdb2bf23cda88e4c3cfe790e09ccc8a302e7fd85489b5850a95e4d73e4902d27"
+    }
+  }
+}

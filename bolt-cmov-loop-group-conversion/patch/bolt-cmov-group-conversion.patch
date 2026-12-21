@@ -1,0 +1,517 @@
+diff --git a/bolt/include/bolt/Core/MCPlusBuilder.h b/bolt/include/bolt/Core/MCPlusBuilder.h
+index a238635..b5d6344 100644
+--- a/bolt/include/bolt/Core/MCPlusBuilder.h
++++ b/bolt/include/bolt/Core/MCPlusBuilder.h
+@@ -443,6 +443,14 @@ public:
+     return false;
+   }
+ 
++  /// Build an unconditional register copy corresponding to a conditional move.
++  /// KeepOldValue requests the false-condition value, preserving width effects.
++  /// Return false for unsupported opcodes; do not mutate the input instruction.
++  virtual bool createMoveFromConditionalMove(const MCInst &Inst, MCInst &Move,
++                                             bool KeepOldValue = false) const {
++    return false;
++  }
++
+   virtual bool isUnconditionalBranch(const MCInst &Inst) const {
+     return Analysis->isUnconditionalBranch(Inst) && !isTailCall(Inst);
+   }
+diff --git a/bolt/include/bolt/Passes/CMOVGroupConversion.h b/bolt/include/bolt/Passes/CMOVGroupConversion.h
+new file mode 100755
+index 0000000..75af6ae
+--- /dev/null
++++ b/bolt/include/bolt/Passes/CMOVGroupConversion.h
+@@ -0,0 +1,22 @@
++// Part of the LLVM Project, under the Apache License v2.0 with LLVM Exceptions.
++// See https://llvm.org/LICENSE.txt for license information.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++
++#ifndef BOLT_PASSES_CMOVGROUPCONVERSION_H
++#define BOLT_PASSES_CMOVGROUPCONVERSION_H
++#include "bolt/Passes/BinaryPasses.h"
++namespace llvm {
++namespace bolt {
++/// Discover loop-carried CMOV groups or rewrite one explicitly selected group.
++/// Measured admission and unguarded research probes have separate entry options.
++class CMOVGroupConversion : public BinaryFunctionPass {
++  void runOnFunction(BinaryFunction &Function);
++public:
++  CMOVGroupConversion() : BinaryFunctionPass(false) {}
++  const char *getName() const override { return "CMOV group conversion"; }
++  static bool isRequested();
++  Error runOnFunctions(BinaryContext &BC) override;
++};
++} // namespace bolt
++} // namespace llvm
++#endif
+diff --git a/bolt/lib/Core/BinaryFunction.cpp b/bolt/lib/Core/BinaryFunction.cpp
+index 2b31409..c8f61b6 100644
+--- a/bolt/lib/Core/BinaryFunction.cpp
++++ b/bolt/lib/Core/BinaryFunction.cpp
+@@ -62,6 +62,7 @@ extern cl::OptionCategory BoltCategory;
+ extern cl::OptionCategory BoltOptCategory;
+ 
+ extern cl::opt<bool> EnableBAT;
++extern cl::opt<bool> CMOVGroupDiscover;
+ extern cl::opt<bool> Instrument;
+ extern cl::list<std::string> PrintOnly;
+ extern cl::opt<std::string> PrintOnlyFile;
+@@ -2567,7 +2568,10 @@ void BinaryFunction::postProcessCFG() {
+   // in the pipeline, but the IO address map that is derived from these offsets
+   // does add non-trivial overhead and can get expensive -- that's why we don't
+   // add offsets to every single instruction.
+-  if (!requiresPreciseAddressMap() && !opts::Instrument) {
++  // Candidate discovery reports original loop edge offsets for exact
++  // instrumentation. Keep existing annotations for this read-only mode.
++  if (!requiresPreciseAddressMap() && !opts::Instrument &&
++      !opts::CMOVGroupDiscover) {
+     for (BinaryBasicBlock &BB : blocks())
+       for (MCInst &Inst : BB)
+         BC.MIB->clearOffset(Inst);
+diff --git a/bolt/lib/Passes/CMOVGroupConversion.cpp b/bolt/lib/Passes/CMOVGroupConversion.cpp
+new file mode 100755
+index 0000000..6ce826d
+--- /dev/null
++++ b/bolt/lib/Passes/CMOVGroupConversion.cpp
+@@ -0,0 +1,371 @@
++// Part of the LLVM Project, under the Apache License v2.0 with LLVM Exceptions.
++// See https://llvm.org/LICENSE.txt for license information.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++
++#include "bolt/Passes/CMOVGroupConversion.h"
++#include "bolt/Core/BinaryBasicBlock.h"
++#include "bolt/Core/BinaryContext.h"
++#include "llvm/ADT/SmallVector.h"
++#include "llvm/ADT/StringExtras.h"
++#include "llvm/Support/CommandLine.h"
++#include "llvm/Support/JSON.h"
++#include "llvm/Support/MemoryBuffer.h"
++#include "llvm/Support/SHA256.h"
++using namespace llvm;
++namespace opts {
++extern cl::OptionCategory BoltOptCategory;
++static cl::opt<std::string> CMOVGroupFunction(
++    "cmov-group-function", cl::init(""), cl::Hidden);
++static cl::opt<unsigned> CMOVGroupBlock(
++    "cmov-group-block", cl::init(~0U), cl::Hidden);
++static cl::opt<unsigned> CMOVGroupFirst(
++    "cmov-group-first", cl::init(~0U), cl::Hidden);
++static cl::opt<unsigned> CMOVGroupLast(
++    "cmov-group-last", cl::init(~0U), cl::Hidden);
++static cl::opt<bool> CMOVGroupKeepFallthrough(
++    "cmov-group-keep-fallthrough", cl::init(true), cl::Hidden);
++static cl::opt<std::string> CMOVGroupMissBound(
++    "cmov-group-miss-bound", cl::init(""),
++    cl::desc("guard a selected loop CMOV group with exact replay counts and global branch-miss bounds"));
++
++cl::opt<bool> CMOVGroupDiscover(
++    "cmov-group-discover", cl::init(false),
++    cl::desc("report structurally eligible loop CMOV groups without converting them"),
++    cl::cat(BoltOptCategory));
++
++static cl::opt<bool> CMOVGroupConversionFlag(
++    "cmov-group-conversion", cl::init(false), cl::cat(BoltOptCategory),
++    cl::desc("convert a selected loop CMOV group using measured admission evidence"));
++static cl::opt<bool> CMOVGroupProbe(
++    "cmov-group-probe", cl::init(false), cl::Hidden,
++    cl::desc("research only: rewrite a selected CMOV group without a profitability guard"));
++} // namespace opts
++namespace llvm {
++namespace bolt {
++bool CMOVGroupConversion::isRequested() {
++  return opts::CMOVGroupDiscover || opts::CMOVGroupConversionFlag ||
++         opts::CMOVGroupProbe || !opts::CMOVGroupFunction.empty() ||
++         !opts::CMOVGroupMissBound.empty() || opts::CMOVGroupBlock != ~0U ||
++         opts::CMOVGroupFirst != ~0U || opts::CMOVGroupLast != ~0U;
++}
++Error CMOVGroupConversion::runOnFunctions(BinaryContext &BC) {
++  const unsigned Modes = unsigned(opts::CMOVGroupDiscover) +
++                         unsigned(opts::CMOVGroupConversionFlag) +
++                         unsigned(opts::CMOVGroupProbe);
++  if (Modes != 1)
++    return createFatalBOLTError("select exactly one CMOV group mode: discover, conversion, or probe");
++  if (!BC.isX86())
++    return createFatalBOLTError("CMOV group conversion is specific to X86");
++  if (opts::CMOVGroupDiscover) {
++    if (!opts::CMOVGroupFunction.empty() || !opts::CMOVGroupMissBound.empty() ||
++        opts::CMOVGroupFirst != ~0U || opts::CMOVGroupLast != ~0U ||
++        opts::CMOVGroupBlock != ~0U)
++      return createFatalBOLTError("CMOV discovery cannot be combined with rewrite selectors");
++  } else {
++    if (opts::CMOVGroupFunction.empty() || opts::CMOVGroupBlock == ~0U ||
++        opts::CMOVGroupFirst == ~0U || opts::CMOVGroupLast == ~0U)
++      return createFatalBOLTError("CMOV group rewriting requires complete region selectors");
++    if (opts::CMOVGroupConversionFlag && opts::CMOVGroupMissBound.empty())
++      return createFatalBOLTError("CMOV group conversion requires measured admission evidence");
++    if (opts::CMOVGroupProbe && !opts::CMOVGroupMissBound.empty())
++      return createFatalBOLTError("CMOV group probe cannot consume admission evidence");
++  }
++  for (auto &Entry : BC.getBinaryFunctions())
++    if (shouldOptimize(Entry.second))
++      runOnFunction(Entry.second);
++  return Error::success();
++}
++void CMOVGroupConversion::runOnFunction(BinaryFunction &Function) {
++  BinaryContext &BC = Function.getBinaryContext();
++  // Shared by read-only discovery and measured-profile admission. Structural
++  // eligibility alone is deliberately not a profitability decision.
++  auto IsGuardedGroup = [&](BinaryBasicBlock &BB, unsigned First,
++                            unsigned Last) {
++    if (First >= Last || Last >= BB.size() || Last + 1 >= BB.size() ||
++        Last - First > 31 || BB.succ_size() != 2 || BB.hasJumpTable())
++      return false;
++    bool Loop = false;
++    for (auto *Successor : BB.successors())
++      Loop |= Successor == &BB;
++    if (!Loop)
++      return false;
++    auto Begin = std::next(BB.begin(), First);
++    auto End = std::next(BB.begin(), Last + 1);
++    BitVector Incoming(BC.MRI->getNumRegs(), false);
++    std::optional<unsigned> CC;
++    for (auto II = Begin; II != End; ++II) {
++      if (!BC.MIB->isConditionalMove(*II))
++        return false;
++      const unsigned Dest = II->getOperand(0).getReg();
++      const unsigned Condition = II->getOperand(3).getImm();
++      if (BC.MIB->getRegSize(Dest) != 8 ||
++          BC.MIB->getAliases(BC.MIB->getStackPointer()).test(Dest) ||
++          BC.MIB->getAliases(BC.MIB->getFramePointer()).test(Dest) ||
++          (CC && *CC != Condition))
++        return false;
++      CC = Condition;
++      Incoming |= BC.MIB->getAliases(Dest);
++    }
++    for (auto II = End; II != BB.end(); ++II) {
++      if (BC.MIB->isCall(*II))
++        return false;
++      BitVector Written(BC.MRI->getNumRegs(), false);
++      BC.MIB->getWrittenRegs(*II, Written);
++      for (int Reg : Written.set_bits())
++        Incoming.reset(BC.MIB->getAliases(Reg));
++    }
++    bool CarriedLoad = false;
++    for (auto II = BB.begin(); II != Begin; ++II) {
++      if (BC.MIB->isCall(*II))
++        return false;
++      if (BC.MIB->mayLoad(*II)) {
++        if (auto Memory = BC.MIB->evaluateX86MemoryOperand(*II))
++          CarriedLoad |= Incoming.test(Memory->BaseRegNum) ||
++                         Incoming.test(Memory->IndexRegNum);
++      }
++      BitVector Written(BC.MRI->getNumRegs(), false);
++      BC.MIB->getWrittenRegs(*II, Written);
++      for (int Reg : Written.set_bits())
++        Incoming.reset(BC.MIB->getAliases(Reg));
++    }
++    return CarriedLoad;
++  };
++
++  if (opts::CMOVGroupDiscover) {
++    for (BinaryBasicBlock &BB : Function) {
++      const MCInst *Terminator = BB.getLastNonPseudoInstr();
++      if (!Terminator || !BC.MIB->isConditionalBranch(*Terminator) ||
++          BB.succ_size() != 2)
++        continue;
++      // Instruction-shortening passes on newer main may drop the original
++      // offset annotation. Candidate discovery is still valid from the CFG;
++      // preserve the offset when present and mark its absence explicitly.
++      const std::optional<uint32_t> LoopBranchOffset =
++          BC.MIB->getOffset(*Terminator);
++      BinaryBasicBlock *Exit = nullptr;
++      bool Loop = false;
++      for (auto *Successor : BB.successors()) {
++        if (Successor == &BB)
++          Loop = true;
++        else
++          Exit = Successor;
++      }
++      if (!Loop || !Exit)
++        continue;
++      unsigned Index = 0;
++      for (auto II = BB.begin(); II != BB.end();) {
++        if (!BC.MIB->isConditionalMove(*II)) {
++          ++II;
++          ++Index;
++          continue;
++        }
++        const unsigned First = Index;
++        const unsigned CC = II->getOperand(3).getImm();
++        do {
++          ++II;
++          ++Index;
++        } while (II != BB.end() && BC.MIB->isConditionalMove(*II) &&
++                 II->getOperand(3).getImm() == CC);
++        const unsigned Last = Index - 1;
++        if (!IsGuardedGroup(BB, First, Last))
++          continue;
++        json::Object Candidate{
++            {"schema", "cmov-group-candidate-v1"},
++            {"function", Function.getOneName()},
++            {"block", BB.getInputOffset()},
++            {"first", First},
++            {"last", Last},
++            {"loop_branch", LoopBranchOffset.value_or(0)},
++            {"loop_branch_offset_known", LoopBranchOffset.has_value()},
++            {"loop_exit", Exit->getInputOffset()},
++            {"profile_count", BB.getKnownExecutionCount()},
++            {"keep_fallthrough", true}};
++        BC.outs() << "CMOV-GROUP-CANDIDATE: "
++                  << json::Value(std::move(Candidate)) << '\n';
++      }
++    }
++    return;
++  }
++
++  // Research-only counterfactual; selectors do not express profitability.
++  if (!opts::CMOVGroupFunction.empty()) {
++    if (!Function.hasNameRegex(opts::CMOVGroupFunction))
++      return;
++    if (!opts::CMOVGroupMissBound.empty()) {
++      auto Reject = [&](StringRef Reason) {
++        BC.outs() << "CMOV-GROUP-REJECT: " << Function << " " << Reason << "\n";
++      };
++      auto Buffer = MemoryBuffer::getFile(opts::CMOVGroupMissBound);
++      if (!Buffer) { Reject("unreadable-profile"); return; }
++      auto Parsed = json::parse((*Buffer)->getBuffer());
++      if (!Parsed) {
++        consumeError(Parsed.takeError());
++        Reject("invalid-json"); return;
++      }
++      const json::Object *Profile = Parsed->getAsObject();
++      if (!Profile) { Reject("invalid-profile"); return; }
++      auto Executions = Profile->getInteger("executions");
++      auto Misses = Profile->getInteger("total_branch_misses");
++      auto Digest = Profile->getString("original_sha256");
++      if (Profile->getString("schema") != "cmov-group-miss-bound-v1" ||
++          Profile->getString("function_regex") != opts::CMOVGroupFunction ||
++          Profile->getInteger("block") != opts::CMOVGroupBlock ||
++          Profile->getInteger("first") != opts::CMOVGroupFirst ||
++          Profile->getInteger("last") != opts::CMOVGroupLast ||
++          Profile->getBoolean("keep_fallthrough") != opts::CMOVGroupKeepFallthrough ||
++          Profile->getBoolean("deterministic_replay_verified") != true ||
++          Profile->getString("count_kind") != "exact-original-loop-edges" ||
++          !Executions || *Executions < 1000 || !Misses || *Misses < 0 || !Digest) {
++        Reject("missing-or-mismatched-profile"); return;
++      }
++      auto Input = MemoryBuffer::getFile(BC.getFilename());
++      if (!Input) { Reject("unreadable-input"); return; }
++      SHA256 Hash;
++      Hash.update((*Input)->getBuffer());
++      if (toHex(Hash.final(), true) != *Digest) {
++        Reject("binary-mismatch"); return;
++      }
++      // One unit of potential loop-carried dependence relief. Charge all
++      // measured user-space branch misses to this one candidate, including
++      // unrelated branches, rather than assuming unobserved misses are zero.
++      // Strict comparison without multiplication overflow. This remains a
++      // target-independent cost heuristic, not a performance proof.
++      if (static_cast<uint64_t>(*Misses) >
++          (static_cast<uint64_t>(*Executions) - 1) / 16) {
++        Reject("miss-budget"); return;
++      }
++    }
++    for (BinaryBasicBlock &BB : Function) {
++      const unsigned First = opts::CMOVGroupFirst;
++      const unsigned Last = opts::CMOVGroupLast;
++      if (BB.getInputOffset() != opts::CMOVGroupBlock || First > Last ||
++          Last >= BB.size() || Last + 1 >= BB.size() || Last - First > 31 ||
++          !BB.getKnownExecutionCount())
++        continue;
++      auto Begin = std::next(BB.begin(), First);
++      auto End = std::next(BB.begin(), Last + 1);
++      if (!BC.MIB->isConditionalMove(*Begin) ||
++          !BC.MIB->isConditionalMove(*std::prev(End)))
++        continue;
++      const unsigned CC = Begin->getOperand(3).getImm();
++      if (!opts::CMOVGroupMissBound.empty()) {
++        const bool Shape = IsGuardedGroup(BB, First, Last);
++        if (!Shape) {
++          BC.outs() << "CMOV-GROUP-REJECT: " << Function << " loop-shape\n";
++          return;
++        }
++      }
++      SmallVector<MCInst, 16> TrueCode, FalseCode;
++      unsigned NumCMOV = 0;
++      unsigned NumZeroExtensions = 0;
++      bool Supported = true;
++      for (auto II = Begin; II != End; ++II) {
++        const MCInst &Inst = *II;
++        if (BC.MIB->isPseudo(Inst) || BC.MIB->isCFI(Inst)) {
++          Supported = false;
++          break;
++        }
++        if (BC.MIB->isConditionalMove(Inst)) {
++          const auto Dest = Inst.getOperand(0).getReg();
++          const unsigned Width = BC.MIB->getRegSize(Dest);
++          if ((Width != 4 && Width != 8) ||
++              Inst.getOperand(3).getImm() != CC ||
++              BC.MIB->getAliases(BC.MIB->getStackPointer()).test(Dest) ||
++              BC.MIB->getAliases(BC.MIB->getFramePointer()).test(Dest)) {
++            Supported = false;
++            break;
++          }
++          MCInst Move;
++          if (!BC.MIB->createMoveFromConditionalMove(Inst, Move)) {
++            Supported = false;
++            break;
++          }
++          TrueCode.push_back(Move);
++          // A false CMOV32 still clears the upper half. Preserve that effect
++          // at the original position, including between loads and stores.
++          if (Width == 4) {
++            if (!BC.MIB->createMoveFromConditionalMove(Inst, Move,
++                                                       /*KeepOldValue=*/true)) {
++              Supported = false;
++              break;
++            }
++            FalseCode.push_back(Move);
++            ++NumZeroExtensions;
++          }
++          ++NumCMOV;
++          continue;
++        }
++        // Duplicate only ordinary flag-preserving MOVs. Both paths execute
++        // the same intervening loads and stores in the same order. No load
++        // is introduced on a path where it was previously absent.
++        const StringRef Name = BC.MII->getName(Inst.getOpcode());
++        if (Name != "MOV32rr" && Name != "MOV64rr" && Name != "MOV32rm" &&
++            Name != "MOV64rm" && Name != "MOV32mr" && Name != "MOV64mr") {
++          Supported = false;
++          break;
++        }
++        if (BC.MIB->hasDefOfPhysReg(Inst, BC.MIB->getStackPointer()) ||
++            BC.MIB->hasDefOfPhysReg(Inst, BC.MIB->getFramePointer())) {
++          Supported = false;
++          break;
++        }
++        TrueCode.push_back(Inst);
++        FalseCode.push_back(Inst);
++      }
++      if (!Supported || !NumCMOV)
++        continue;
++      const uint64_t Count = BB.getKnownExecutionCount();
++      BinaryBasicBlock *TrueBB = BB.splitAt(Begin);
++      BinaryBasicBlock *After =
++          TrueBB->splitAt(std::next(TrueBB->begin(), Last - First + 1));
++      BinaryBasicBlock *FalseBB = Function.addBasicBlock();
++      FalseBB->setCFIState(TrueBB->getCFIState());
++      TrueBB->clear();
++      TrueBB->addInstructions(TrueCode);
++      FalseBB->addInstructions(FalseCode);
++      for (BinaryBasicBlock *Block : {TrueBB, FalseBB, After})
++        Block->setFragmentNum(BB.getFragmentNum());
++      // These weights are layout placeholders, not measured branch outcomes.
++      BB.removeAllSuccessors();
++      TrueBB->removeAllSuccessors();
++      const bool KeepFallthrough = opts::CMOVGroupKeepFallthrough;
++      BB.addSuccessor(KeepFallthrough ? TrueBB : FalseBB, Count / 2,
++                      BinaryBasicBlock::COUNT_INFERRED);
++      BB.addSuccessor(KeepFallthrough ? FalseBB : TrueBB, Count - Count / 2,
++                      BinaryBasicBlock::COUNT_INFERRED);
++      TrueBB->addSuccessor(After, Count / 2, 0);
++      FalseBB->addSuccessor(After, Count - Count / 2, 0);
++      TrueBB->setExecutionCount(Count / 2);
++      FalseBB->setExecutionCount(Count - Count / 2);
++      MCInst Branch;
++      BC.MIB->createCondBranch(
++          Branch, (KeepFallthrough ? TrueBB : FalseBB)->getLabel(),
++          KeepFallthrough ? CC : BC.MIB->getInvertedCondCode(CC), BC.Ctx.get());
++      BB.addInstruction(Branch);
++      std::vector<BinaryBasicBlock *> Order;
++      for (BinaryBasicBlock *Block : Function.getLayout().blocks()) {
++        if (Block == TrueBB || Block == FalseBB || Block == After)
++          continue;
++        Order.push_back(Block);
++        if (Block == &BB) {
++          Order.push_back(KeepFallthrough ? FalseBB : TrueBB);
++          Order.push_back(After);
++        }
++      }
++      auto LastInFragment = llvm::find_if(llvm::reverse(Order), [&](auto *Block) {
++        return Block->getFragmentNum() == BB.getFragmentNum();
++      });
++      Order.insert(LastInFragment.base(), KeepFallthrough ? TrueBB : FalseBB);
++      Function.getLayout().update(Order);
++      Function.recomputeLandingPads();
++      assert(Function.validateCFG() && "Invalid CMOV group CFG");
++      BC.outs() << "CMOV-GROUP: " << Function << " count=" << NumCMOV
++                << " zero-extensions=" << NumZeroExtensions
++                << " first=" << First << " last=" << Last << "\n";
++      return;
++    }
++    return;
++  }
++}
++} // namespace bolt
++} // namespace llvm
+diff --git a/bolt/lib/Passes/CMakeLists.txt b/bolt/lib/Passes/CMakeLists.txt
+index a7514d4..fd47e31 100644
+--- a/bolt/lib/Passes/CMakeLists.txt
++++ b/bolt/lib/Passes/CMakeLists.txt
+@@ -6,6 +6,7 @@ add_llvm_library(LLVMBOLTPasses
+   BinaryPasses.cpp
+   BranchLivenessUtils.cpp
+   CMOVConversion.cpp
++  CMOVGroupConversion.cpp
+   CacheMetrics.cpp
+   DataflowAnalysis.cpp
+   DataflowInfoManager.cpp
+diff --git a/bolt/lib/Rewrite/BinaryPassManager.cpp b/bolt/lib/Rewrite/BinaryPassManager.cpp
+index 3d77ff1..b401551 100644
+--- a/bolt/lib/Rewrite/BinaryPassManager.cpp
++++ b/bolt/lib/Rewrite/BinaryPassManager.cpp
+@@ -12,6 +12,7 @@
+ #include "bolt/Passes/AllocCombiner.h"
+ #include "bolt/Passes/AsmDump.h"
+ #include "bolt/Passes/CMOVConversion.h"
++#include "bolt/Passes/CMOVGroupConversion.h"
+ #include "bolt/Passes/FixRISCVCallsPass.h"
+ #include "bolt/Passes/FixRelaxationPass.h"
+ #include "bolt/Passes/FrameOptimizer.h"
+@@ -369,6 +370,8 @@ Error BinaryFunctionPassManager::runPasses() {
+ }
+ 
+ Error BinaryFunctionPassManager::runAllPasses(BinaryContext &BC) {
++  if (CMOVGroupConversion::isRequested() && opts::CMOVConversionFlag)
++    return createFatalBOLTError("CMOV group modes cannot be combined with --cmov-conversion");
+   BinaryFunctionPassManager Manager(BC);
+ 
+   if (BC.isAArch64())
+@@ -473,6 +476,9 @@ Error BinaryFunctionPassManager::runAllPasses(BinaryContext &BC) {
+ 
+   Manager.registerPass(std::make_unique<TailDuplication>());
+ 
++  Manager.registerPass(std::make_unique<CMOVGroupConversion>(),
++                       CMOVGroupConversion::isRequested());
++
+   Manager.registerPass(std::make_unique<CMOVConversion>(),
+                        opts::CMOVConversionFlag);
+ 
+diff --git a/bolt/lib/Target/X86/X86MCPlusBuilder.cpp b/bolt/lib/Target/X86/X86MCPlusBuilder.cpp
+index f2a52e1..ae4ab40 100644
+--- a/bolt/lib/Target/X86/X86MCPlusBuilder.cpp
++++ b/bolt/lib/Target/X86/X86MCPlusBuilder.cpp
+@@ -2954,6 +2954,21 @@ public:
+     Seq.emplace_back(Inst);
+   }
+ 
++  bool createMoveFromConditionalMove(const MCInst &Inst, MCInst &Move,
++                                     bool KeepOldValue = false) const override {
++    unsigned Opcode;
++    switch (Inst.getOpcode()) {
++    case X86::CMOV32rr: Opcode = X86::MOV32rr; break;
++    case X86::CMOV64rr: Opcode = X86::MOV64rr; break;
++    default: return false;
++    }
++    Move = MCInst();
++    Move.setOpcode(Opcode);
++    Move.addOperand(Inst.getOperand(0));
++    Move.addOperand(Inst.getOperand(KeepOldValue ? 0 : 2));
++    return true;
++  }
++
+   bool isConditionalMove(const MCInst &Inst) const override {
+     unsigned OpCode = Inst.getOpcode();
+     return (OpCode == X86::CMOV16rr || OpCode == X86::CMOV32rr ||

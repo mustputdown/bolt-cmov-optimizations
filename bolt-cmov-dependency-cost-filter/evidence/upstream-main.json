@@ -1,0 +1,209 @@
+{
+  "sha": "b86056e175f63cb99c5ca7c4139244c60b1056aa",
+  "node_id": "C_kwDOBITxeNoAKGI4NjA1NmUxNzVmNjNjYjk5YzVjYTdjNDEzOTI0NGM2MGIxMDU2YWE",
+  "commit": {
+    "author": {
+      "name": "Lang Hames",
+      "email": "redacted@example.invalid",
+      "date": "2026-11-19T05:48:17Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "redacted@example.invalid",
+      "date": "2026-11-19T05:48:17Z"
+    },
+    "message": "[orc-rt] Make NativeDylibManager's test dylib a shared input. (#244105)\n\nThe shared library added for the NativeDylibManager unit tests isn't\nactually NativeDylibManager-specific. Move it to test/Inputs as\norc-rt-test-dylib, so that it can be reused by other unit and regression\ntests. Unit tests find it through the ORC_RT_TEST_DYLIB_PATH compile\ndefinition (previously NDM_TEST_LIB_PATH), and regression tests through\na new %{test-dylib} substitution.\n\nThe library is now written in C, defines its own export macro rather\nthan using the unit tests' TestVisibility.h, and its functions are\nrenamed to orc_rt_test_dylib_return42 and orc_rt_test_dylib_return7.",
+    "tree": {
+      "sha": "6b8d56bf33199048202f3b480fb01045f0ed3309",
+      "url": "https://api.github.com/repos/llvm/llvm-project/git/trees/6b8d56bf33199048202f3b480fb01045f0ed3309"
+    },
+    "url": "https://api.github.com/repos/llvm/llvm-project/git/commits/b86056e175f63cb99c5ca7c4139244c60b1056aa",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/o2hCRC1aQ7uu5UhlAAAJpMQAJtami/C1w8XTc/HzFRzIeHa\nP18/GqKqSDU7xsAqXWjRTzmNu+Xu1S4mB9gswVcZutkpzNScXSQhewhr/fznRdn/\nbhH87iPFNqjq6xcFvnnr9eve9lB4wFVmRPY+ZWxB7VOyKFQ5/NIZ0H0FWSa0rO4X\n4jgVpas8AuhmirUevQRyshVBL4Xv431m+uaTw5J2cuOCEwGKR3SxPfMFTR8qCrXx\nwZr/vc+kEfwQqSh3Yynppq7XLzmzqMn/q/LTEyBFRIBdAqsxK3DI48ETRBq9XlQI\n7/7BSFUQO9Ey+HEJisZNZhc2OyJV1rqfzLgmzTQj2/rqPTxgiiR05fnc60qPXldA\nlfbhWLRbAHgOpIoJjXZTsZVWn5qRc/Byj9F41HeBmjyjmnJC3huh1Rbs7qmWKyyq\nqXLJ96IEfFV9khP/fB/zC1VB9y/cNASEQKd0SzXK/Z4I6VMqlYBXRL8fHbyuhCiS\n2c8dvchU2m1MWuYhxZK/ubRRudTQgD0e1bfZJnWrF/8xWDFg/zpfllNPKuXUCzky\nJeT2tSPMCLEftV8jFE36OcIqRWo9wsBAwnKaG+/XuF/VgDnUSNtm0SifOUoPKOLN\n+mfByawo7MeKEZ666j3VpVpqvkRHXPySo7Esnkrr1CwQrD/LIuvQWGr67tPZVPz+\nOJDwrKsldLOOz5ciAzk5\n=CwB3\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 6b8d56bf33199048202f3b480fb01045f0ed3309\nparent bbaa688cdee7ec6105f4b1968d7161ad1e033bce\nauthor Lang Hames <redacted@example.invalid> 1795067297 +1100\ncommitter GitHub <redacted@example.invalid> 1795067297 +1100\n\n[orc-rt] Make NativeDylibManager's test dylib a shared input. (#244105)\n\nThe shared library added for the NativeDylibManager unit tests isn't\nactually NativeDylibManager-specific. Move it to test/Inputs as\norc-rt-test-dylib, so that it can be reused by other unit and regression\ntests. Unit tests find it through the ORC_RT_TEST_DYLIB_PATH compile\ndefinition (previously NDM_TEST_LIB_PATH), and regression tests through\na new %{test-dylib} substitution.\n\nThe library is now written in C, defines its own export macro rather\nthan using the unit tests' TestVisibility.h, and its functions are\nrenamed to orc_rt_test_dylib_return42 and orc_rt_test_dylib_return7.",
+      "verified_at": "2026-11-19T05:48:17Z"
+    }
+  },
+  "url": "https://api.github.com/repos/llvm/llvm-project/commits/b86056e175f63cb99c5ca7c4139244c60b1056aa",
+  "html_url": "https://github.com/llvm/llvm-project/commit/b86056e175f63cb99c5ca7c4139244c60b1056aa",
+  "comments_url": "https://api.github.com/repos/llvm/llvm-project/commits/b86056e175f63cb99c5ca7c4139244c60b1056aa/comments",
+  "author": {
+    "login": "lhames",
+    "id": 117673,
+    "node_id": "MDQ6VXNlcjExNzY3Mw==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/117673?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/USER",
+    "html_url": "https://github.com/lhames",
+    "followers_url": "https://api.github.com/users/USER/followers",
+    "following_url": "https://api.github.com/users/USER/following{/other_user}",
+    "gists_url": "https://api.github.com/users/USER/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/USER/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/USER/subscriptions",
+    "organizations_url": "https://api.github.com/users/USER/orgs",
+    "repos_url": "https://api.github.com/users/USER/repos",
+    "events_url": "https://api.github.com/users/USER/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/USER/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/USER",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/USER/followers",
+    "following_url": "https://api.github.com/users/USER/following{/other_user}",
+    "gists_url": "https://api.github.com/users/USER/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/USER/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/USER/subscriptions",
+    "organizations_url": "https://api.github.com/users/USER/orgs",
+    "repos_url": "https://api.github.com/users/USER/repos",
+    "events_url": "https://api.github.com/users/USER/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/USER/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "bbaa688cdee7ec6105f4b1968d7161ad1e033bce",
+      "url": "https://api.github.com/repos/llvm/llvm-project/commits/bbaa688cdee7ec6105f4b1968d7161ad1e033bce",
+      "html_url": "https://github.com/llvm/llvm-project/commit/bbaa688cdee7ec6105f4b1968d7161ad1e033bce"
+    }
+  ],
+  "stats": {
+    "total": 130,
+    "additions": 87,
+    "deletions": 43
+  },
+  "files": [
+    {
+      "sha": "70eb37bae6593d6e74ec62636cfa3eca349e8b2b",
+      "filename": "orc-rt/test/CMakeLists.txt",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2FCMakeLists.txt",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2FCMakeLists.txt",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2FCMakeLists.txt?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -1,5 +1,8 @@\n include(OrcRTTesting)\n \n+# Inputs shared by the unit and regression tests.\n+add_subdirectory(Inputs)\n+\n if (ORC_RT_LLVM_TOOLS_AVAILABLE)\n   configure_lit_site_cfg(\n     ${CMAKE_CURRENT_SOURCE_DIR}/regression/lit.site.cfg.py.in\n@@ -16,6 +19,7 @@ if (ORC_RT_LLVM_TOOLS_AVAILABLE)\n     orc-rt-log-check\n     orc-rt-process-info-check\n     orc-rt-smoke-check\n+    orc-rt-test-dylib\n   )\n \n   add_custom_target(orc-rt-test-depends DEPENDS ${ORC_RT_TEST_DEPS})"
+    },
+    {
+      "sha": "23765bdfe9ac45cab7bb8dff32de541b5a23a9af",
+      "filename": "orc-rt/test/Inputs/CMakeLists.txt",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "changes": 21,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2FInputs%2FCMakeLists.txt",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2FInputs%2FCMakeLists.txt",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2FInputs%2FCMakeLists.txt?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -0,0 +1,21 @@\n+# Inputs shared by the unit and regression tests.\n+\n+# A minimal shared library, for tests that load, search, and close a host\n+# library. Unit tests find it through the ORC_RT_TEST_DYLIB_PATH compile\n+# definition, and regression tests through the %{test-dylib} substitution.\n+add_library(orc-rt-test-dylib SHARED orc-rt-test-dylib.c)\n+\n+# Build it at a path known at configure time, so that it can be written into\n+# the regression tests' lit.site.cfg.py. Wrapping the directory in a generator\n+# expression stops multi-config generators from appending a per-config\n+# subdirectory. RUNTIME_OUTPUT_DIRECTORY places the DLL on Windows.\n+set(ORC_RT_TEST_DYLIB_DIR ${CMAKE_CURRENT_BINARY_DIR})\n+set_target_properties(orc-rt-test-dylib PROPERTIES\n+  PREFIX \"\"\n+  LIBRARY_OUTPUT_DIRECTORY \"$<1:${ORC_RT_TEST_DYLIB_DIR}>\"\n+  RUNTIME_OUTPUT_DIRECTORY \"$<1:${ORC_RT_TEST_DYLIB_DIR}>\"\n+  FOLDER \"orc-rt/Tests\")\n+\n+set(ORC_RT_TEST_DYLIB_PATH\n+  \"${ORC_RT_TEST_DYLIB_DIR}/orc-rt-test-dylib${CMAKE_SHARED_LIBRARY_SUFFIX}\"\n+  PARENT_SCOPE)"
+    },
+    {
+      "sha": "5ed403580cc8073f920a03e0171126cf40d54306",
+      "filename": "orc-rt/test/Inputs/orc-rt-test-dylib.c",
+      "status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2FInputs%2Forc-rt-test-dylib.c",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2FInputs%2Forc-rt-test-dylib.c",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2FInputs%2Forc-rt-test-dylib.c?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -0,0 +1,26 @@\n+/*===- orc-rt-test-dylib.c - Shared library for testing -----------*- C -*-===*\\\n+|*                                                                            *|\n+|* Part of the LLVM Project, under the Apache License v2.0 with LLVM          *|\n+|* Exceptions.                                                                *|\n+|* See https://llvm.org/LICENSE.txt for license information.                  *|\n+|* SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception                    *|\n+|*                                                                            *|\n+|*===----------------------------------------------------------------------===*|\n+|*                                                                            *|\n+|* A minimal shared library, for tests that load, search, and close a host    *|\n+|* library. Each function returns a distinct value, so that a test can check  *|\n+|* that a lookup found the function it asked for.                             *|\n+|*                                                                            *|\n+|* The functions are found by lookup (e.g. dlsym), not by linking against the *|\n+|* library, so there is no header to declare them.                            *|\n+|*                                                                            *|\n+\\*===----------------------------------------------------------------------===*/\n+\n+#if defined(_WIN32)\n+#define ORC_RT_TEST_DYLIB_EXPORT __declspec(dllexport)\n+#else\n+#define ORC_RT_TEST_DYLIB_EXPORT __attribute__((visibility(\"default\")))\n+#endif\n+\n+ORC_RT_TEST_DYLIB_EXPORT int orc_rt_test_dylib_return42(void) { return 42; }\n+ORC_RT_TEST_DYLIB_EXPORT int orc_rt_test_dylib_return7(void) { return 7; }"
+    },
+    {
+      "sha": "370bb5a8d7b8841c4ca975be2ac501a5e4865bc4",
+      "filename": "orc-rt/test/regression/README.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Fregression%2FREADME.md",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Fregression%2FREADME.md",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Fregression%2FREADME.md?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -133,6 +133,10 @@ int main(void) {\n * **`%{obj-jit}`**: Links and runs its inputs under ogre, using `llvm-jitlink`\n   as the controller. Pass `-show-jit-result` to print `JIT result: <value>`.\n * **`%{ogre}`**: Path to the ogre executable.\n+* **`%{test-dylib}`**: Path to a minimal shared library\n+  (`test/Inputs/orc-rt-test-dylib.c`), for tests that load, search, and close\n+  a host library. Its functions return distinct values, so that a test can\n+  check that a lookup found the right one.\n \n Don't spell out a target triple or connection method in a test unless that's\n what the test is about: the substitutions provide these, so that the same"
+    },
+    {
+      "sha": "b63cb6a9d3541367263b29b553ac57801565b2be",
+      "filename": "orc-rt/test/regression/lit.cfg.py",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Fregression%2Flit.cfg.py",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Fregression%2Flit.cfg.py",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Fregression%2Flit.cfg.py?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -40,6 +40,10 @@\n # controller. Tests that use it must be gated on the llvm-jitlink feature.\n ogre = os.path.join(config.orc_rt_obj_root, \"tools\", \"ogre\", \"ogre\")\n config.substitutions.append((\"%{ogre}\", ogre))\n+\n+# %{test-dylib} is the path to a minimal shared library (test/Inputs/\n+# orc-rt-test-dylib.c), for tests that load, search, and close a host library.\n+config.substitutions.append((\"%{test-dylib}\", config.orc_rt_test_dylib))\n llvm_jitlink = llvm_config.use_llvm_tool(\"llvm-jitlink\")\n if llvm_jitlink:\n     config.available_features.add(\"llvm-jitlink\")"
+    },
+    {
+      "sha": "80942e5756415aee4fe683a9c707bd6ff7318566",
+      "filename": "orc-rt/test/regression/lit.site.cfg.py.in",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Fregression%2Flit.site.cfg.py.in",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Fregression%2Flit.site.cfg.py.in",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Fregression%2Flit.site.cfg.py.in?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -9,6 +9,7 @@ config.host_triple = \"@LLVM_HOST_TRIPLE@\"\n config.target_triple = \"@LLVM_TARGET_TRIPLE@\"\n config.llvm_tools_dir = \"@ORC_RT_LLVM_TOOLS_DIR@\"\n config.orc_rt_sysroot = \"@ORC_RT_TEST_SYSROOT@\"\n+config.orc_rt_test_dylib = \"@ORC_RT_TEST_DYLIB_PATH@\"\n \n \n import lit.llvm"
+    },
+    {
+      "sha": "d19128ce8e18ccd3d1e33d568943387697ddd005",
+      "filename": "orc-rt/test/unit/CMakeLists.txt",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 11,
+      "changes": 14,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Funit%2FCMakeLists.txt",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Funit%2FCMakeLists.txt",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Funit%2FCMakeLists.txt?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -176,18 +176,10 @@ if (ORC_RT_TARGET_POSIX)\n     )\n endif()\n \n-# Build a shared library for NativeDylibManager tests.\n-add_library(NativeDylibManagerTestLib SHARED\n-  Inputs/NativeDylibManagerTestLib.cpp)\n-set_target_properties(NativeDylibManagerTestLib PROPERTIES\n-  PREFIX \"\"\n-  DEFINE_SYMBOL ORC_RT_TEST_DLL_EXPORTS\n-  FOLDER \"orc-rt/Tests\")\n-target_compile_options(NativeDylibManagerTestLib PRIVATE\n-  ${ORC_RT_COMPILE_FLAGS})\n+# The shared test library, built in test/Inputs.\n target_compile_definitions(BedrockTests PRIVATE\n-  \"NDM_TEST_LIB_PATH=\\\"$<TARGET_FILE:NativeDylibManagerTestLib>\\\"\")\n-add_dependencies(BedrockTests NativeDylibManagerTestLib)\n+  \"ORC_RT_TEST_DYLIB_PATH=\\\"$<TARGET_FILE:orc-rt-test-dylib>\\\"\")\n+add_dependencies(BedrockTests orc-rt-test-dylib)\n \n # Build a shared library for RTTICrossDylibTest. It links its own copy of the\n # runtime objects, giving it a LibraryID distinct from SupportTests's, so the"
+    },
+    {
+      "sha": "5e750fa17e90259b5ea1e5b66234ec9ea06de886",
+      "filename": "orc-rt/test/unit/Inputs/NativeDylibManagerTestLib.cpp",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 6,
+      "changes": 6,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/bbaa688cdee7ec6105f4b1968d7161ad1e033bce/orc-rt%2Ftest%2Funit%2FInputs%2FNativeDylibManagerTestLib.cpp",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/bbaa688cdee7ec6105f4b1968d7161ad1e033bce/orc-rt%2Ftest%2Funit%2FInputs%2FNativeDylibManagerTestLib.cpp",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Funit%2FInputs%2FNativeDylibManagerTestLib.cpp?ref=bbaa688cdee7ec6105f4b1968d7161ad1e033bce",
+      "patch": "@@ -1,6 +0,0 @@\n-// A minimal shared library for NativeDylibManager tests.\n-\n-#include \"TestVisibility.h\"\n-\n-extern \"C\" TEST_EXPORT int NativeDylibManagerTestFunc() { return 42; }\n-extern \"C\" TEST_EXPORT int NativeDylibManagerTestFunc2() { return 7; }"
+    },
+    {
+      "sha": "e29119031d853b0ca1fe1c809c3a3d4c59252bcb",
+      "filename": "orc-rt/test/unit/bedrock/NativeDylibManagerTest.cpp",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 13,
+      "changes": 25,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Funit%2Fbedrock%2FNativeDylibManagerTest.cpp",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Funit%2Fbedrock%2FNativeDylibManagerTest.cpp",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Funit%2Fbedrock%2FNativeDylibManagerTest.cpp?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -41,9 +41,8 @@ constexpr auto Weak = SymbolLookupFlags::WeaklyReferencedSymbol;\n #define MANGLED(name) name\n #endif\n \n-#ifndef NDM_TEST_LIB_PATH\n-#error                                                                         \\\n-    \"NDM_TEST_LIB_PATH must be defined to the path of the test shared library\"\n+#ifndef ORC_RT_TEST_DYLIB_PATH\n+#error \"ORC_RT_TEST_DYLIB_PATH must be defined to the path of the test dylib\"\n #endif\n \n // Helper: synchronously run load and return result.\n@@ -75,7 +74,7 @@ TEST(NativeDylibManagerTest, Load) {\n   auto NDM = NativeDylibManager::Create(S, ST);\n   ASSERT_THAT_EXPECTED(NDM, Succeeded());\n \n-  EXPECT_THAT_EXPECTED(syncLoad(**NDM, NDM_TEST_LIB_PATH),\n+  EXPECT_THAT_EXPECTED(syncLoad(**NDM, ORC_RT_TEST_DYLIB_PATH),\n                        HasValue(Ne(nullptr)));\n }\n \n@@ -113,11 +112,11 @@ TEST(NativeDylibManagerTest, LookupSingleSymbol) {\n   auto NDM = NativeDylibManager::Create(S, ST);\n   ASSERT_THAT_EXPECTED(NDM, Succeeded());\n \n-  auto Handle = syncLoad(**NDM, NDM_TEST_LIB_PATH);\n+  auto Handle = syncLoad(**NDM, ORC_RT_TEST_DYLIB_PATH);\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n \n   auto Result = syncLookup(**NDM, *Handle,\n-                           {{MANGLED(\"NativeDylibManagerTestFunc\"), Req}});\n+                           {{MANGLED(\"orc_rt_test_dylib_return42\"), Req}});\n   ASSERT_THAT_EXPECTED(Result, Succeeded());\n   ASSERT_EQ(Result->size(), 1U);\n   ASSERT_TRUE((*Result)[0].has_value());\n@@ -134,12 +133,12 @@ TEST(NativeDylibManagerTest, LookupMultipleSymbols) {\n   auto NDM = NativeDylibManager::Create(S, ST);\n   ASSERT_THAT_EXPECTED(NDM, Succeeded());\n \n-  auto Handle = syncLoad(**NDM, NDM_TEST_LIB_PATH);\n+  auto Handle = syncLoad(**NDM, ORC_RT_TEST_DYLIB_PATH);\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n \n   auto Result = syncLookup(**NDM, *Handle,\n-                           {{MANGLED(\"NativeDylibManagerTestFunc\"), Req},\n-                            {MANGLED(\"NativeDylibManagerTestFunc2\"), Req}});\n+                           {{MANGLED(\"orc_rt_test_dylib_return42\"), Req},\n+                            {MANGLED(\"orc_rt_test_dylib_return7\"), Req}});\n   ASSERT_THAT_EXPECTED(Result, Succeeded());\n   ASSERT_EQ(Result->size(), 2U);\n   ASSERT_TRUE((*Result)[0].has_value());\n@@ -159,7 +158,7 @@ TEST(NativeDylibManagerTest, LookupWeakMissingSymbol) {\n   auto NDM = NativeDylibManager::Create(S, ST);\n   ASSERT_THAT_EXPECTED(NDM, Succeeded());\n \n-  auto Handle = syncLoad(**NDM, NDM_TEST_LIB_PATH);\n+  auto Handle = syncLoad(**NDM, ORC_RT_TEST_DYLIB_PATH);\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n \n   auto Result = syncLookup(**NDM, *Handle, {{MANGLED(\"no_such_symbol\"), Weak}});\n@@ -176,7 +175,7 @@ TEST(NativeDylibManagerTest, LookupRequiredMissingSymbol) {\n   auto NDM = NativeDylibManager::Create(S, ST);\n   ASSERT_THAT_EXPECTED(NDM, Succeeded());\n \n-  auto Handle = syncLoad(**NDM, NDM_TEST_LIB_PATH);\n+  auto Handle = syncLoad(**NDM, ORC_RT_TEST_DYLIB_PATH);\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n \n   auto Result = syncLookup(**NDM, *Handle, {{MANGLED(\"no_such_symbol\"), Req}});\n@@ -192,11 +191,11 @@ TEST(NativeDylibManagerTest, LookupMixedRequiredAndWeak) {\n   auto NDM = NativeDylibManager::Create(S, ST);\n   ASSERT_THAT_EXPECTED(NDM, Succeeded());\n \n-  auto Handle = syncLoad(**NDM, NDM_TEST_LIB_PATH);\n+  auto Handle = syncLoad(**NDM, ORC_RT_TEST_DYLIB_PATH);\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n \n   auto Result = syncLookup(**NDM, *Handle,\n-                           {{MANGLED(\"NativeDylibManagerTestFunc\"), Req},\n+                           {{MANGLED(\"orc_rt_test_dylib_return42\"), Req},\n                             {MANGLED(\"no_such_symbol\"), Weak}});\n   ASSERT_THAT_EXPECTED(Result, Succeeded());\n   ASSERT_EQ(Result->size(), 2U);"
+    },
+    {
+      "sha": "d06b82810dd39cd9d151d20ebbf5ee2676d9e31a",
+      "filename": "orc-rt/test/unit/bedrock/sps/NativeDylibManagerSPSCITest.cpp",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 13,
+      "changes": 25,
+      "blob_url": "https://github.com/llvm/llvm-project/blob/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Funit%2Fbedrock%2Fsps%2FNativeDylibManagerSPSCITest.cpp",
+      "raw_url": "https://github.com/llvm/llvm-project/raw/b86056e175f63cb99c5ca7c4139244c60b1056aa/orc-rt%2Ftest%2Funit%2Fbedrock%2Fsps%2FNativeDylibManagerSPSCITest.cpp",
+      "contents_url": "https://api.github.com/repos/llvm/llvm-project/contents/orc-rt%2Ftest%2Funit%2Fbedrock%2Fsps%2FNativeDylibManagerSPSCITest.cpp?ref=b86056e175f63cb99c5ca7c4139244c60b1056aa",
+      "patch": "@@ -43,9 +43,8 @@ constexpr auto Weak = SymbolLookupFlags::WeaklyReferencedSymbol;\n #define MANGLED(name) name\n #endif\n \n-#ifndef NDM_TEST_LIB_PATH\n-#error                                                                         \\\n-    \"NDM_TEST_LIB_PATH must be defined to the path of the test shared library\"\n+#ifndef ORC_RT_TEST_DYLIB_PATH\n+#error \"ORC_RT_TEST_DYLIB_PATH must be defined to the path of the test dylib\"\n #endif\n \n static DirectCaller caller(orc_rt_WrapperFunction Fn) { return {nullptr, Fn}; }\n@@ -93,7 +92,7 @@ TEST_F(NativeDylibManagerSPSCITest, Registration) {\n \n TEST_F(NativeDylibManagerSPSCITest, Load) {\n   std::future<Expected<Expected<void *>>> LoadResult;\n-  spsLoad(waitFor(LoadResult), NDM_TEST_LIB_PATH);\n+  spsLoad(waitFor(LoadResult), ORC_RT_TEST_DYLIB_PATH);\n   auto HandleOrErr = LoadResult.get();\n   ASSERT_THAT_EXPECTED(HandleOrErr, Succeeded());\n   EXPECT_THAT_EXPECTED(*HandleOrErr, HasValue(Ne(nullptr)));\n@@ -130,14 +129,14 @@ TEST_F(NativeDylibManagerSPSCITest, LoadEmptyPathReturnsGlobalHandle) {\n \n TEST_F(NativeDylibManagerSPSCITest, LookupSingleSymbol) {\n   std::future<Expected<Expected<void *>>> LoadResult;\n-  spsLoad(waitFor(LoadResult), NDM_TEST_LIB_PATH);\n+  spsLoad(waitFor(LoadResult), ORC_RT_TEST_DYLIB_PATH);\n   auto Handle = LoadResult.get();\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n   ASSERT_THAT_EXPECTED(*Handle, Succeeded());\n \n   std::future<Expected<Expected<SymbolLookupResult>>> LookupResult;\n   spsLookup(waitFor(LookupResult), **Handle,\n-            {{MANGLED(\"NativeDylibManagerTestFunc\"), Req}});\n+            {{MANGLED(\"orc_rt_test_dylib_return42\"), Req}});\n   auto AddrsOrErr = LookupResult.get();\n   ASSERT_THAT_EXPECTED(AddrsOrErr, Succeeded());\n   ASSERT_THAT_EXPECTED(*AddrsOrErr, Succeeded());\n@@ -152,15 +151,15 @@ TEST_F(NativeDylibManagerSPSCITest, LookupSingleSymbol) {\n \n TEST_F(NativeDylibManagerSPSCITest, LookupMultipleSymbols) {\n   std::future<Expected<Expected<void *>>> LoadResult;\n-  spsLoad(waitFor(LoadResult), NDM_TEST_LIB_PATH);\n+  spsLoad(waitFor(LoadResult), ORC_RT_TEST_DYLIB_PATH);\n   auto Handle = LoadResult.get();\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n   ASSERT_THAT_EXPECTED(*Handle, Succeeded());\n \n   std::future<Expected<Expected<SymbolLookupResult>>> LookupResult;\n   spsLookup(waitFor(LookupResult), **Handle,\n-            {{MANGLED(\"NativeDylibManagerTestFunc\"), Req},\n-             {MANGLED(\"NativeDylibManagerTestFunc2\"), Req}});\n+            {{MANGLED(\"orc_rt_test_dylib_return42\"), Req},\n+             {MANGLED(\"orc_rt_test_dylib_return7\"), Req}});\n   auto AddrsOrErr = LookupResult.get();\n   ASSERT_THAT_EXPECTED(AddrsOrErr, Succeeded());\n   ASSERT_THAT_EXPECTED(*AddrsOrErr, Succeeded());\n@@ -179,7 +178,7 @@ TEST_F(NativeDylibManagerSPSCITest, LookupMultipleSymbols) {\n \n TEST_F(NativeDylibManagerSPSCITest, LookupWeakMissingSymbol) {\n   std::future<Expected<Expected<void *>>> LoadResult;\n-  spsLoad(waitFor(LoadResult), NDM_TEST_LIB_PATH);\n+  spsLoad(waitFor(LoadResult), ORC_RT_TEST_DYLIB_PATH);\n   auto Handle = LoadResult.get();\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n   ASSERT_THAT_EXPECTED(*Handle, Succeeded());\n@@ -199,7 +198,7 @@ TEST_F(NativeDylibManagerSPSCITest, LookupWeakMissingSymbol) {\n \n TEST_F(NativeDylibManagerSPSCITest, LookupRequiredMissingSymbol) {\n   std::future<Expected<Expected<void *>>> LoadResult;\n-  spsLoad(waitFor(LoadResult), NDM_TEST_LIB_PATH);\n+  spsLoad(waitFor(LoadResult), ORC_RT_TEST_DYLIB_PATH);\n   auto Handle = LoadResult.get();\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n   ASSERT_THAT_EXPECTED(*Handle, Succeeded());\n@@ -218,14 +217,14 @@ TEST_F(NativeDylibManagerSPSCITest, LookupRequiredMissingSymbol) {\n \n TEST_F(NativeDylibManagerSPSCITest, LookupMixedRequiredAndWeak) {\n   std::future<Expected<Expected<void *>>> LoadResult;\n-  spsLoad(waitFor(LoadResult), NDM_TEST_LIB_PATH);\n+  spsLoad(waitFor(LoadResult), ORC_RT_TEST_DYLIB_PATH);\n   auto Handle = LoadResult.get();\n   ASSERT_THAT_EXPECTED(Handle, Succeeded());\n   ASSERT_THAT_EXPECTED(*Handle, Succeeded());\n \n   std::future<Expected<Expected<SymbolLookupResult>>> LookupResult;\n   spsLookup(waitFor(LookupResult), **Handle,\n-            {{MANGLED(\"NativeDylibManagerTestFunc\"), Req},\n+            {{MANGLED(\"orc_rt_test_dylib_return42\"), Req},\n              {MANGLED(\"no_such_symbol\"), Weak}});\n   auto AddrsOrErr = LookupResult.get();\n   ASSERT_THAT_EXPECTED(AddrsOrErr, Succeeded());"
+    }
+  ]
+}

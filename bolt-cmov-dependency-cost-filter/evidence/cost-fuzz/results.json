@@ -1,0 +1,13 @@
+{
+  "seed": 20261119,
+  "functions": 128,
+  "cases_per_variant": 131072,
+  "variants": [
+    "off",
+    "legacy",
+    "cost"
+  ],
+  "equal": true,
+  "reference": "validated=131072 checksum=18276469490922605585\n",
+  "profile": "synthetic for coverage, not performance evidence"
+}

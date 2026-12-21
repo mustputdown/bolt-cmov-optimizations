@@ -1,0 +1,16 @@
+{
+  "tag": "bolt-cmov-study:2026-11-18",
+  "image_id": "sha256:8b2ee9bde6e026bd2ac4e52ae4dfc9b38372b4f53333a3495c55980336703160",
+  "full_validation_image_id": "sha256:8b2ee9bde6e026bd2ac4e52ae4dfc9b38372b4f53333a3495c55980336703160",
+  "final_runtime_matches_fully_tested_image": true,
+  "runtime_fingerprint": {
+    "sha256": "e9c6b824000dca5e85e52a59862fdf5e21df8aba3b796f8288533c4e5f80fd7e",
+    "files": 163
+  },
+  "archive": "docker/bolt-cmov-study-image.tar",
+  "archive_bytes": 229165056,
+  "archive_sha256": "1c78976d9dd856dd212d9828e7fe10d4eb310761ba8a2167a3561526d3954bf3",
+  "docker_load_verified": true,
+  "final_sanity_passed": true,
+  "network_during_tests": "none"
+}

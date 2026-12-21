@@ -1,0 +1,9 @@
+{
+  "image_id": "sha256:fc45bad8a251810707f3a3b711d4cbf0fd8b0d20e886e368fecb183632a70898",
+  "network": "none",
+  "all_workloads_passed": true,
+  "fuzz_passed": true,
+  "timer_smoke_passed": true,
+  "binary_sha256": "ed5392cfc6649ee8ab04d1362899485f7d977b63201d7ca351e73c54fc0947ba",
+  "scope": "offline profile replay; container PMU collection not tested"
+}

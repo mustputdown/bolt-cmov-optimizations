@@ -1,0 +1,126 @@
+{
+  "baseline_commit": "3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6",
+  "source_archive_sha256": "d55f765a0a57830a47cf6966deb49430c68e8d8c6f5d281aad7feb0b883f76b6",
+  "binaries": {
+    "llvm-bolt": "ed5392cfc6649ee8ab04d1362899485f7d977b63201d7ca351e73c54fc0947ba",
+    "llvm-bolt.baseline": "d0f7e5ef3218bddfdd80e2ba65fed3771e7e0497ebdf96ba3077c107aac98a9b",
+    "llvm-bolt.bias-fixed": "f8c45242d914255183bc296f5bc02b9a0f3ceabee4b6d1d838a1ffcd4c119e01"
+  },
+  "aggregates": [
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-experiment/independent-20.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe4-independent-20.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "be4a59b86f9384e418694a1253db5062715c47627cf87a3509b6311e3a3ee41d"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-experiment/independent-50.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe4-independent-50.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "1ba4112092564ee740b91fc528d25e888c204cf988df68c23425d76ed88d3779"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-experiment/chain-20.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe4-chain-20.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "75193751c41f8af4a60b7c8be16833b74d75aad28465eb94f10be3f65326964f"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-experiment/chain-50.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe4-chain-50.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "d7adfa7bd2c0484acd15a25a7b620410cf2c235ec7b2460c92fe9137b2422ea6"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe-16/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-wide-experiment/independent-50.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe16-independent-50.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "dac644061ae78049e28d352463101f8c1424ba3690a92bf4f9d9dd49f2465b73"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe-16/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-wide-experiment-replicate/independent-50.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe16-independent-50-replicate.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "2d621cb0f726277b6c7754a872084dda95f79d405f29632fa188788bae11d74a"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe-16/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-wide-experiment/chain-50.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe16-chain-50.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "cd928cad8317c2124b4fa0aa5efe2621ba70acb1af952bf90776ee00c4027aba"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/native-probe-16/probe",
+        "-p",
+        "/home/USER/cmov-study/bias-fixed-wide-experiment-replicate/chain-50.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/probe16-chain-50-replicate.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "083d79cdf1dc4b19b343f4a41d6454f13e5481714864770dc36b630097e8f505"
+    },
+    {
+      "command": [
+        "/home/USER/cmov-study/build-baseline/bin/perf2bolt",
+        "/home/USER/cmov-study/real-workloads/llvm-tblgen.reloc",
+        "-p",
+        "/home/USER/cmov-study/tblgen-reloc-audit/tblgen.perf.data",
+        "-o",
+        "/mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/tablegen.fdata"
+      ],
+      "exit_code": 0,
+      "profile_sha256": "535eb37db48279458189751137a8824f5176e6889184e01957f5ea1c5b894bfa"
+    }
+  ],
+  "patch_apply_check": true,
+  "algorithm_parameters": {
+    "branch_recovery_cost": 16,
+    "minimum_profile_count": 100,
+    "minimum_gain": 0
+  },
+  "method": "unit-latency physical-register dependency DAG plus measured branch-miss budget; experimental profitability filter"
+}

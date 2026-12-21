@@ -1,0 +1,84 @@
+{
+  "purpose": "scale and logical-CPU robustness of one fixed formally admitted candidate",
+  "scope": "self-developed record-query; generated data; warm page cache; no fsync",
+  "rounds": 15,
+  "seed": 2026121501,
+  "queries": 2097152,
+  "index_sizes": [
+    256,
+    4096,
+    65536,
+    262144
+  ],
+  "modes": [
+    "single",
+    "sorted",
+    "uniform"
+  ],
+  "cpus": [
+    3,
+    0
+  ],
+  "cases": [
+    {
+      "cpu": 3,
+      "size": 256,
+      "mode": "single"
+    },
+    {
+      "cpu": 3,
+      "size": 256,
+      "mode": "sorted"
+    },
+    {
+      "cpu": 3,
+      "size": 256,
+      "mode": "uniform"
+    },
+    {
+      "cpu": 3,
+      "size": 4096,
+      "mode": "single"
+    },
+    {
+      "cpu": 3,
+      "size": 4096,
+      "mode": "sorted"
+    },
+    {
+      "cpu": 3,
+      "size": 4096,
+      "mode": "uniform"
+    },
+    {
+      "cpu": 3,
+      "size": 262144,
+      "mode": "single"
+    },
+    {
+      "cpu": 3,
+      "size": 262144,
+      "mode": "sorted"
+    },
+    {
+      "cpu": 3,
+      "size": 262144,
+      "mode": "uniform"
+    },
+    {
+      "cpu": 0,
+      "size": 65536,
+      "mode": "single"
+    },
+    {
+      "cpu": 0,
+      "size": 65536,
+      "mode": "sorted"
+    },
+    {
+      "cpu": 0,
+      "size": 65536,
+      "mode": "uniform"
+    }
+  ]
+}

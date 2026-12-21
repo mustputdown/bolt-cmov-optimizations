@@ -1,0 +1,40 @@
+BOLT-INFO: shared object or position-independent executable detected
+BOLT-INFO: Target architecture: x86_64
+BOLT-INFO: BOLT version: <unknown>
+BOLT-INFO: first alloc address is 0x0
+BOLT-INFO: creating new program header table at address 0x600000, offset 0x600000
+BOLT-INFO: enabling relocation mode
+BOLT-INFO: enabling strict relocation mode for aggregation purposes
+BOLT-INFO: pre-processing profile using perf data aggregator
+PERF2BOLT: Starting data aggregation job for /home/USER/cmov-study/tblgen-reloc-audit/tblgen.perf.data
+PERF2BOLT: spawning perf job to read branch events
+PERF2BOLT: spawning perf job to read mem events
+PERF2BOLT: spawning perf job to read process events
+PERF2BOLT: spawning perf job to read task events
+PERF2BOLT: spawning perf job to read buildid list
+BOLT-INFO: binary build-id is:     a361eb8c681b533685dd9ca227442b0cb7f85d75
+PERF2BOLT: waiting for perf buildid collection to finish...
+PERF2BOLT: matched build-id and file name
+PERF2BOLT: waiting for perf mmap events collection to finish...
+PERF2BOLT: parsing perf-script mmap events output
+PERF2BOLT: waiting for perf task events collection to finish...
+PERF2BOLT: parsing perf-script task events output
+PERF2BOLT: input binary is associated with 1 PID(s)
+PERF2BOLT: waiting for perf events collection to finish...
+PERF2BOLT: parse branch events...
+PERF2BOLT: read 40727 samples and 1302479 brstack entries
+PERF2BOLT: ignored samples: 0 (0.0%)
+PERF2BOLT: waiting for perf mem events collection to finish...
+PERF2BOLT: parsing memory events...
+BOLT-INFO: forcing -jump-tables=move as PIC jump table was detected in function _ZN12_GLOBAL__N_116IntrinsicEmitter14EmitAttributesERKN4llvm21CodeGenIntrinsicTableERNS1_11raw_ostreamE.isra.0/1(*2)
+PERF2BOLT: processing branch events...
+PERF2BOLT: traces mismatching disassembled function contents: 0 (0.0%)
+PERF2BOLT: out of range traces involving unknown regions: 129156 (10.2%)
+PERF2BOLT: wrote 15208 objects and 0 memory objects to /mnt/c/Users/USER/.codex/visualizations/2026/11/09/01a1bec2-aab8-7ab1-b160-5dd78032f941/cmov-delivery/profiles/tablegen.fdata
+BOLT-INFO: 697 out of 7569 functions in the binary (9.2%) have non-empty execution profile
+BOLT-INFO: profile for 728 objects was ignored
+BOLT-INFO: 2 functions have instructions with unknown control flow. Use -print-unknown to see the list.
+BOLT-INFO: Functions with density >= 3.5 account for 99.00% total sample counts.
+BOLT-WARNING: split function detected on input : _ZN4llvm15SmallVectorImplIcEaSEOS1_.isra.0.cold. The support is limited in relocation mode
+BOLT-WARNING: Failed to analyze 100 relocations
+BOLT-WARNING: BOLT is estimated to optimize better with 17.3x more samples. Please consider increasing sampling rate or profiling for longer duration to get more samples.

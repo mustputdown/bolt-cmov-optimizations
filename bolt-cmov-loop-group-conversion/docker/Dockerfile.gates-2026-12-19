@@ -1,0 +1,3 @@
+FROM bolt-cmov-pass:2026-12-19
+COPY scripts/ /opt/cmov-pass/scripts/
+ENTRYPOINT ["python3", "/opt/cmov-pass/scripts/replay-cmov-pass-container.py"]

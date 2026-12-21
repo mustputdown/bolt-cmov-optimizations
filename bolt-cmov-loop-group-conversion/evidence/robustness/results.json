@@ -1,0 +1,6302 @@
+[
+  {
+    "cpu": 3,
+    "size": 256,
+    "mode": "single",
+    "samples": [
+      {
+        "legacy": {
+          "wall_ns": 150874642,
+          "cycles": 148314628,
+          "instructions": 310351271,
+          "branches": 29738449,
+          "branch-misses": 19419
+        },
+        "candidate": {
+          "wall_ns": 1224762651,
+          "cycles": 126825422,
+          "instructions": 348099985,
+          "branches": 67487184,
+          "branch-misses": 20019
+        },
+        "original": {
+          "wall_ns": 169200967,
+          "cycles": 180944529,
+          "instructions": 312447518,
+          "branches": 29738298,
+          "branch-misses": 19921
+        },
+        "control": {
+          "wall_ns": 65059669,
+          "cycles": 145713792,
+          "instructions": 310351279,
+          "branches": 29738450,
+          "branch-misses": 19492
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 51020292,
+          "cycles": 99991770,
+          "instructions": 348099983,
+          "branches": 67487182,
+          "branch-misses": 17905
+        },
+        "control": {
+          "wall_ns": 58473666,
+          "cycles": 136537918,
+          "instructions": 310351274,
+          "branches": 29738445,
+          "branch-misses": 18013
+        },
+        "original": {
+          "wall_ns": 66578569,
+          "cycles": 145346335,
+          "instructions": 312447504,
+          "branches": 29738284,
+          "branch-misses": 18765
+        },
+        "legacy": {
+          "wall_ns": 62248212,
+          "cycles": 141032984,
+          "instructions": 310351268,
+          "branches": 29738446,
+          "branch-misses": 20068
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 106730310,
+          "cycles": 98631065,
+          "instructions": 348099980,
+          "branches": 67487179,
+          "branch-misses": 16987
+        },
+        "control": {
+          "wall_ns": 58658702,
+          "cycles": 136677430,
+          "instructions": 310351279,
+          "branches": 29738450,
+          "branch-misses": 17634
+        },
+        "legacy": {
+          "wall_ns": 59959760,
+          "cycles": 141398789,
+          "instructions": 310351268,
+          "branches": 29738446,
+          "branch-misses": 18092
+        },
+        "original": {
+          "wall_ns": 58545080,
+          "cycles": 136082853,
+          "instructions": 312447505,
+          "branches": 29738285,
+          "branch-misses": 17964
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 123093648,
+          "cycles": 137202838,
+          "instructions": 310351272,
+          "branches": 29738450,
+          "branch-misses": 18333
+        },
+        "candidate": {
+          "wall_ns": 1170755669,
+          "cycles": 116546919,
+          "instructions": 348099985,
+          "branches": 67487184,
+          "branch-misses": 18227
+        },
+        "control": {
+          "wall_ns": 153913543,
+          "cycles": 170136440,
+          "instructions": 310351282,
+          "branches": 29738453,
+          "branch-misses": 20028
+        },
+        "original": {
+          "wall_ns": 81233668,
+          "cycles": 159391999,
+          "instructions": 312447586,
+          "branches": 29738291,
+          "branch-misses": 19907
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 64934744,
+          "cycles": 121410374,
+          "instructions": 348099984,
+          "branches": 67487183,
+          "branch-misses": 20156
+        },
+        "original": {
+          "wall_ns": 72616563,
+          "cycles": 152235988,
+          "instructions": 312447503,
+          "branches": 29738283,
+          "branch-misses": 20511
+        },
+        "legacy": {
+          "wall_ns": 65048767,
+          "cycles": 151075194,
+          "instructions": 310351271,
+          "branches": 29738449,
+          "branch-misses": 18595
+        },
+        "control": {
+          "wall_ns": 65932041,
+          "cycles": 147318885,
+          "instructions": 310351281,
+          "branches": 29738452,
+          "branch-misses": 18815
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 76533138,
+          "cycles": 135370358,
+          "instructions": 310351269,
+          "branches": 29738447,
+          "branch-misses": 18294
+        },
+        "original": {
+          "wall_ns": 69123072,
+          "cycles": 154191948,
+          "instructions": 312447511,
+          "branches": 29738291,
+          "branch-misses": 19490
+        },
+        "control": {
+          "wall_ns": 70423129,
+          "cycles": 156616564,
+          "instructions": 310351283,
+          "branches": 29738454,
+          "branch-misses": 19492
+        },
+        "candidate": {
+          "wall_ns": 87585724,
+          "cycles": 123249852,
+          "instructions": 348099986,
+          "branches": 67487185,
+          "branch-misses": 19727
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 132727253,
+          "cycles": 155492147,
+          "instructions": 310351281,
+          "branches": 29738452,
+          "branch-misses": 18869
+        },
+        "candidate": {
+          "wall_ns": 1238080285,
+          "cycles": 139264463,
+          "instructions": 348099985,
+          "branches": 67487184,
+          "branch-misses": 25972
+        },
+        "legacy": {
+          "wall_ns": 86112933,
+          "cycles": 162665451,
+          "instructions": 310351271,
+          "branches": 29738449,
+          "branch-misses": 20233
+        },
+        "original": {
+          "wall_ns": 98774537,
+          "cycles": 163368099,
+          "instructions": 312447510,
+          "branches": 29738290,
+          "branch-misses": 20390
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 276403571,
+          "cycles": 156208216,
+          "instructions": 310351275,
+          "branches": 29738453,
+          "branch-misses": 20934
+        },
+        "candidate": {
+          "wall_ns": 85977005,
+          "cycles": 120846047,
+          "instructions": 348099988,
+          "branches": 67487187,
+          "branch-misses": 18870
+        },
+        "control": {
+          "wall_ns": 128509819,
+          "cycles": 167624681,
+          "instructions": 310351291,
+          "branches": 29738462,
+          "branch-misses": 22295
+        },
+        "original": {
+          "wall_ns": 128676452,
+          "cycles": 162997682,
+          "instructions": 312447519,
+          "branches": 29738299,
+          "branch-misses": 21434
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 104903997,
+          "cycles": 161838072,
+          "instructions": 310351276,
+          "branches": 29738454,
+          "branch-misses": 20327
+        },
+        "candidate": {
+          "wall_ns": 102275311,
+          "cycles": 132101395,
+          "instructions": 348099989,
+          "branches": 67487188,
+          "branch-misses": 21217
+        },
+        "original": {
+          "wall_ns": 110089363,
+          "cycles": 160028234,
+          "instructions": 312447513,
+          "branches": 29738293,
+          "branch-misses": 20395
+        },
+        "control": {
+          "wall_ns": 99404441,
+          "cycles": 148619363,
+          "instructions": 310351285,
+          "branches": 29738456,
+          "branch-misses": 20300
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 86896357,
+          "cycles": 155195037,
+          "instructions": 312447513,
+          "branches": 29738293,
+          "branch-misses": 19548
+        },
+        "control": {
+          "wall_ns": 87844545,
+          "cycles": 150252257,
+          "instructions": 310351283,
+          "branches": 29738454,
+          "branch-misses": 19448
+        },
+        "candidate": {
+          "wall_ns": 268298281,
+          "cycles": 148156892,
+          "instructions": 348099995,
+          "branches": 67487194,
+          "branch-misses": 20129
+        },
+        "legacy": {
+          "wall_ns": 91248521,
+          "cycles": 140361913,
+          "instructions": 310351272,
+          "branches": 29738450,
+          "branch-misses": 19430
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 83695922,
+          "cycles": 139463776,
+          "instructions": 310351284,
+          "branches": 29738455,
+          "branch-misses": 18676
+        },
+        "original": {
+          "wall_ns": 72266752,
+          "cycles": 143400387,
+          "instructions": 312447508,
+          "branches": 29738288,
+          "branch-misses": 18589
+        },
+        "legacy": {
+          "wall_ns": 73299257,
+          "cycles": 144512077,
+          "instructions": 310351269,
+          "branches": 29738447,
+          "branch-misses": 18816
+        },
+        "candidate": {
+          "wall_ns": 68249354,
+          "cycles": 107713346,
+          "instructions": 348099981,
+          "branches": 67487180,
+          "branch-misses": 18178
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 1181721980,
+          "cycles": 157784910,
+          "instructions": 312447511,
+          "branches": 29738291,
+          "branch-misses": 20518
+        },
+        "candidate": {
+          "wall_ns": 52686064,
+          "cycles": 99900365,
+          "instructions": 348099980,
+          "branches": 67487179,
+          "branch-misses": 17907
+        },
+        "legacy": {
+          "wall_ns": 68291962,
+          "cycles": 148810431,
+          "instructions": 310351273,
+          "branches": 29738451,
+          "branch-misses": 19349
+        },
+        "control": {
+          "wall_ns": 65318372,
+          "cycles": 138876652,
+          "instructions": 310351281,
+          "branches": 29738452,
+          "branch-misses": 18468
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 68329970,
+          "cycles": 145216185,
+          "instructions": 310351271,
+          "branches": 29738449,
+          "branch-misses": 19616
+        },
+        "candidate": {
+          "wall_ns": 662092486,
+          "cycles": 119919412,
+          "instructions": 348099982,
+          "branches": 67487181,
+          "branch-misses": 19420
+        },
+        "original": {
+          "wall_ns": 527255309,
+          "cycles": 145790242,
+          "instructions": 312447508,
+          "branches": 29738288,
+          "branch-misses": 19101
+        },
+        "control": {
+          "wall_ns": 62995010,
+          "cycles": 138134749,
+          "instructions": 310351281,
+          "branches": 29738452,
+          "branch-misses": 19030
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 88817838,
+          "cycles": 140871726,
+          "instructions": 310351278,
+          "branches": 29738449,
+          "branch-misses": 18983
+        },
+        "candidate": {
+          "wall_ns": 145493994,
+          "cycles": 107130240,
+          "instructions": 348099984,
+          "branches": 67487183,
+          "branch-misses": 17583
+        },
+        "legacy": {
+          "wall_ns": 58974412,
+          "cycles": 137730782,
+          "instructions": 310351266,
+          "branches": 29738444,
+          "branch-misses": 17899
+        },
+        "original": {
+          "wall_ns": 58164351,
+          "cycles": 137723614,
+          "instructions": 312447507,
+          "branches": 29738287,
+          "branch-misses": 18245
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 1236913641,
+          "cycles": 100015993,
+          "instructions": 348099982,
+          "branches": 67487181,
+          "branch-misses": 18082
+        },
+        "legacy": {
+          "wall_ns": 73617920,
+          "cycles": 149859824,
+          "instructions": 310351272,
+          "branches": 29738450,
+          "branch-misses": 19667
+        },
+        "control": {
+          "wall_ns": 96639792,
+          "cycles": 155341182,
+          "instructions": 310351278,
+          "branches": 29738449,
+          "branch-misses": 19172
+        },
+        "original": {
+          "wall_ns": 96077080,
+          "cycles": 159007776,
+          "instructions": 312447510,
+          "branches": 29738290,
+          "branch-misses": 21768
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.63811681612876,
+          "upper_candidate_over_control": 10.510237017185965,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7723392345263905,
+          "upper_candidate_over_control": 0.8888572278431849,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.2670982562812023,
+          "upper_candidate_over_control": 12.534407374645552,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7511370663176802,
+          "upper_candidate_over_control": 0.825488051064789,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.7800323083347898,
+          "upper_candidate_over_control": 9.689635250827711,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.8036420194833575,
+          "upper_candidate_over_control": 0.8561403920983811,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 86896357,
+        "cycles": 155195037,
+        "instructions": 312447510,
+        "branches": 29738290,
+        "branch-misses": 19907
+      },
+      "control": {
+        "wall_ns": 83695922,
+        "cycles": 147318885,
+        "instructions": 310351281,
+        "branches": 29738452,
+        "branch-misses": 19030
+      },
+      "legacy": {
+        "wall_ns": 73617920,
+        "cycles": 145216185,
+        "instructions": 310351271,
+        "branches": 29738449,
+        "branch-misses": 19419
+      },
+      "candidate": {
+        "wall_ns": 106730310,
+        "cycles": 119919412,
+        "instructions": 348099984,
+        "branches": 67487183,
+        "branch-misses": 18870
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 256,
+    "mode": "sorted",
+    "samples": [
+      {
+        "original": {
+          "wall_ns": 111129369,
+          "cycles": 127916868,
+          "instructions": 283785685,
+          "branches": 27130003,
+          "branch-misses": 20687
+        },
+        "candidate": {
+          "wall_ns": 59697756,
+          "cycles": 100755760,
+          "instructions": 290157269,
+          "branches": 52340258,
+          "branch-misses": 24852
+        },
+        "legacy": {
+          "wall_ns": 74265548,
+          "cycles": 132744826,
+          "instructions": 281689448,
+          "branches": 27130164,
+          "branch-misses": 21213
+        },
+        "control": {
+          "wall_ns": 124543133,
+          "cycles": 140542064,
+          "instructions": 281689462,
+          "branches": 27130171,
+          "branch-misses": 21520
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 80089565,
+          "cycles": 138797313,
+          "instructions": 281689452,
+          "branches": 27130168,
+          "branch-misses": 21546
+        },
+        "original": {
+          "wall_ns": 126917498,
+          "cycles": 152322915,
+          "instructions": 283785685,
+          "branches": 27130003,
+          "branch-misses": 21354
+        },
+        "candidate": {
+          "wall_ns": 69150420,
+          "cycles": 96909075,
+          "instructions": 290157268,
+          "branches": 52340257,
+          "branch-misses": 24958
+        },
+        "control": {
+          "wall_ns": 262562716,
+          "cycles": 129277297,
+          "instructions": 281689460,
+          "branches": 27130169,
+          "branch-misses": 21034
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 95062924,
+          "cycles": 132793122,
+          "instructions": 281689454,
+          "branches": 27130170,
+          "branch-misses": 21199
+        },
+        "original": {
+          "wall_ns": 116589164,
+          "cycles": 139008409,
+          "instructions": 283785691,
+          "branches": 27130009,
+          "branch-misses": 22660
+        },
+        "candidate": {
+          "wall_ns": 146391835,
+          "cycles": 117438479,
+          "instructions": 290157277,
+          "branches": 52340266,
+          "branch-misses": 27075
+        },
+        "control": {
+          "wall_ns": 126481813,
+          "cycles": 139965959,
+          "instructions": 281689464,
+          "branches": 27130173,
+          "branch-misses": 22839
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 119386715,
+          "cycles": 115357838,
+          "instructions": 290157277,
+          "branches": 52340266,
+          "branch-misses": 27442
+        },
+        "original": {
+          "wall_ns": 148947938,
+          "cycles": 156437068,
+          "instructions": 283785695,
+          "branches": 27130013,
+          "branch-misses": 21978
+        },
+        "legacy": {
+          "wall_ns": 153051647,
+          "cycles": 159037321,
+          "instructions": 281689456,
+          "branches": 27130172,
+          "branch-misses": 23213
+        },
+        "control": {
+          "wall_ns": 97127431,
+          "cycles": 135593926,
+          "instructions": 281689463,
+          "branches": 27130172,
+          "branch-misses": 22014
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 134597912,
+          "cycles": 147902928,
+          "instructions": 283785693,
+          "branches": 27130011,
+          "branch-misses": 23988
+        },
+        "candidate": {
+          "wall_ns": 72847749,
+          "cycles": 105102408,
+          "instructions": 290157270,
+          "branches": 52340259,
+          "branch-misses": 30076
+        },
+        "control": {
+          "wall_ns": 97927789,
+          "cycles": 145383765,
+          "instructions": 281689462,
+          "branches": 27130171,
+          "branch-misses": 21790
+        },
+        "legacy": {
+          "wall_ns": 71359655,
+          "cycles": 118952160,
+          "instructions": 281689449,
+          "branches": 27130165,
+          "branch-misses": 19447
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 64804264,
+          "cycles": 93953557,
+          "instructions": 290157270,
+          "branches": 52340259,
+          "branch-misses": 24624
+        },
+        "control": {
+          "wall_ns": 69046400,
+          "cycles": 123599985,
+          "instructions": 281689460,
+          "branches": 27130169,
+          "branch-misses": 20011
+        },
+        "original": {
+          "wall_ns": 161773664,
+          "cycles": 122873195,
+          "instructions": 283785686,
+          "branches": 27130004,
+          "branch-misses": 20042
+        },
+        "legacy": {
+          "wall_ns": 1633488645,
+          "cycles": 122916999,
+          "instructions": 281689446,
+          "branches": 27130162,
+          "branch-misses": 19508
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 1662560171,
+          "cycles": 105508354,
+          "instructions": 290157270,
+          "branches": 52340259,
+          "branch-misses": 26906
+        },
+        "control": {
+          "wall_ns": 55062346,
+          "cycles": 118374172,
+          "instructions": 281689455,
+          "branches": 27130164,
+          "branch-misses": 19078
+        },
+        "legacy": {
+          "wall_ns": 62382788,
+          "cycles": 119326335,
+          "instructions": 281689448,
+          "branches": 27130164,
+          "branch-misses": 20012
+        },
+        "original": {
+          "wall_ns": 52603762,
+          "cycles": 116158389,
+          "instructions": 283785683,
+          "branches": 27130001,
+          "branch-misses": 19088
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 61288972,
+          "cycles": 116816089,
+          "instructions": 281689458,
+          "branches": 27130167,
+          "branch-misses": 19900
+        },
+        "legacy": {
+          "wall_ns": 57053638,
+          "cycles": 118877202,
+          "instructions": 281689448,
+          "branches": 27130164,
+          "branch-misses": 18708
+        },
+        "original": {
+          "wall_ns": 54352306,
+          "cycles": 118481727,
+          "instructions": 283785682,
+          "branches": 27130000,
+          "branch-misses": 19330
+        },
+        "candidate": {
+          "wall_ns": 52013845,
+          "cycles": 93313379,
+          "instructions": 290157265,
+          "branches": 52340254,
+          "branch-misses": 23553
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 59162353,
+          "cycles": 117028594,
+          "instructions": 281689454,
+          "branches": 27130163,
+          "branch-misses": 19008
+        },
+        "legacy": {
+          "wall_ns": 55481328,
+          "cycles": 125691541,
+          "instructions": 281689524,
+          "branches": 27130165,
+          "branch-misses": 19579
+        },
+        "candidate": {
+          "wall_ns": 51203085,
+          "cycles": 90094885,
+          "instructions": 290157266,
+          "branches": 52340255,
+          "branch-misses": 22851
+        },
+        "original": {
+          "wall_ns": 51355115,
+          "cycles": 115545864,
+          "instructions": 283785682,
+          "branches": 27130000,
+          "branch-misses": 18871
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 51436931,
+          "cycles": 117783228,
+          "instructions": 281689447,
+          "branches": 27130163,
+          "branch-misses": 18848
+        },
+        "control": {
+          "wall_ns": 65893079,
+          "cycles": 116012059,
+          "instructions": 281689456,
+          "branches": 27130165,
+          "branch-misses": 18927
+        },
+        "original": {
+          "wall_ns": 55476627,
+          "cycles": 119216696,
+          "instructions": 283785687,
+          "branches": 27130005,
+          "branch-misses": 19561
+        },
+        "candidate": {
+          "wall_ns": 44161399,
+          "cycles": 89758729,
+          "instructions": 290157268,
+          "branches": 52340257,
+          "branch-misses": 23228
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 53427023,
+          "cycles": 117258656,
+          "instructions": 283785680,
+          "branches": 27129998,
+          "branch-misses": 19452
+        },
+        "legacy": {
+          "wall_ns": 58851992,
+          "cycles": 116235390,
+          "instructions": 281689447,
+          "branches": 27130163,
+          "branch-misses": 18614
+        },
+        "control": {
+          "wall_ns": 59827984,
+          "cycles": 122104782,
+          "instructions": 281689458,
+          "branches": 27130167,
+          "branch-misses": 19540
+        },
+        "candidate": {
+          "wall_ns": 43732959,
+          "cycles": 89223248,
+          "instructions": 290157266,
+          "branches": 52340255,
+          "branch-misses": 23780
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 42660356,
+          "cycles": 90152164,
+          "instructions": 290157264,
+          "branches": 52340253,
+          "branch-misses": 22430
+        },
+        "legacy": {
+          "wall_ns": 49718989,
+          "cycles": 115899608,
+          "instructions": 281689447,
+          "branches": 27130163,
+          "branch-misses": 18411
+        },
+        "control": {
+          "wall_ns": 47845835,
+          "cycles": 116466220,
+          "instructions": 281689457,
+          "branches": 27130166,
+          "branch-misses": 17813
+        },
+        "original": {
+          "wall_ns": 50419122,
+          "cycles": 116323141,
+          "instructions": 283785684,
+          "branches": 27130002,
+          "branch-misses": 18581
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 49864217,
+          "cycles": 116024015,
+          "instructions": 283785685,
+          "branches": 27130003,
+          "branch-misses": 18778
+        },
+        "control": {
+          "wall_ns": 92744315,
+          "cycles": 116633007,
+          "instructions": 281689456,
+          "branches": 27130165,
+          "branch-misses": 18170
+        },
+        "candidate": {
+          "wall_ns": 1245817275,
+          "cycles": 94412144,
+          "instructions": 290157267,
+          "branches": 52340256,
+          "branch-misses": 24272
+        },
+        "legacy": {
+          "wall_ns": 57038772,
+          "cycles": 118195952,
+          "instructions": 281689449,
+          "branches": 27130165,
+          "branch-misses": 19552
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 62550813,
+          "cycles": 117608595,
+          "instructions": 283785683,
+          "branches": 27130001,
+          "branch-misses": 18707
+        },
+        "control": {
+          "wall_ns": 52158250,
+          "cycles": 117214576,
+          "instructions": 281689453,
+          "branches": 27130162,
+          "branch-misses": 18963
+        },
+        "legacy": {
+          "wall_ns": 50559448,
+          "cycles": 116373981,
+          "instructions": 281689446,
+          "branches": 27130162,
+          "branch-misses": 18378
+        },
+        "candidate": {
+          "wall_ns": 45029004,
+          "cycles": 92513185,
+          "instructions": 290157267,
+          "branches": 52340256,
+          "branch-misses": 24015
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 53294565,
+          "cycles": 90835298,
+          "instructions": 290157291,
+          "branches": 52340253,
+          "branch-misses": 22304
+        },
+        "original": {
+          "wall_ns": 53760153,
+          "cycles": 119772050,
+          "instructions": 283785683,
+          "branches": 27130001,
+          "branch-misses": 19057
+        },
+        "control": {
+          "wall_ns": 60808884,
+          "cycles": 118988503,
+          "instructions": 281689458,
+          "branches": 27130167,
+          "branch-misses": 21652
+        },
+        "legacy": {
+          "wall_ns": 55729024,
+          "cycles": 128861484,
+          "instructions": 281689447,
+          "branches": 27130163,
+          "branch-misses": 19227
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8654673521859416,
+          "upper_candidate_over_control": 1.2291760810599428,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.773701714922584,
+          "upper_candidate_over_control": 0.8390502936503297,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.818555040957457,
+          "upper_candidate_over_control": 1.255621277119716,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.775014869999083,
+          "upper_candidate_over_control": 0.8137293300873961,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8906150241197254,
+          "upper_candidate_over_control": 1.5399466883640145,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7676082817806178,
+          "upper_candidate_over_control": 0.8835687220812132,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 55476627,
+        "cycles": 119216696,
+        "instructions": 283785685,
+        "branches": 27130003,
+        "branch-misses": 19452
+      },
+      "control": {
+        "wall_ns": 65893079,
+        "cycles": 118988503,
+        "instructions": 281689458,
+        "branches": 27130167,
+        "branch-misses": 19900
+      },
+      "legacy": {
+        "wall_ns": 58851992,
+        "cycles": 119326335,
+        "instructions": 281689448,
+        "branches": 27130164,
+        "branch-misses": 19508
+      },
+      "candidate": {
+        "wall_ns": 59697756,
+        "cycles": 93953557,
+        "instructions": 290157268,
+        "branches": 52340257,
+        "branch-misses": 24272
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 256,
+    "mode": "uniform",
+    "samples": [
+      {
+        "candidate": {
+          "wall_ns": 133066430,
+          "cycles": 367701394,
+          "instructions": 290143167,
+          "branches": 52335628,
+          "branch-misses": 10578308
+        },
+        "original": {
+          "wall_ns": 60960212,
+          "cycles": 155249476,
+          "instructions": 283782671,
+          "branches": 27129085,
+          "branch-misses": 625352
+        },
+        "legacy": {
+          "wall_ns": 62718344,
+          "cycles": 157461116,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 618237
+        },
+        "control": {
+          "wall_ns": 63091215,
+          "cycles": 156352007,
+          "instructions": 281686441,
+          "branches": 27129246,
+          "branch-misses": 620863
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 62803461,
+          "cycles": 154836442,
+          "instructions": 281686441,
+          "branches": 27129246,
+          "branch-misses": 625004
+        },
+        "legacy": {
+          "wall_ns": 58382425,
+          "cycles": 154022165,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 622849
+        },
+        "original": {
+          "wall_ns": 57677392,
+          "cycles": 153775906,
+          "instructions": 283782671,
+          "branches": 27129085,
+          "branch-misses": 625095
+        },
+        "candidate": {
+          "wall_ns": 112285405,
+          "cycles": 364961349,
+          "instructions": 290143160,
+          "branches": 52335621,
+          "branch-misses": 10597499
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 1604346384,
+          "cycles": 156797184,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 621706
+        },
+        "original": {
+          "wall_ns": 63342762,
+          "cycles": 155101543,
+          "instructions": 283782699,
+          "branches": 27129085,
+          "branch-misses": 619076
+        },
+        "control": {
+          "wall_ns": 64242732,
+          "cycles": 160395906,
+          "instructions": 281686443,
+          "branches": 27129248,
+          "branch-misses": 614706
+        },
+        "candidate": {
+          "wall_ns": 115888385,
+          "cycles": 364944178,
+          "instructions": 290143166,
+          "branches": 52335627,
+          "branch-misses": 10602465
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 58473043,
+          "cycles": 155225560,
+          "instructions": 281686441,
+          "branches": 27129246,
+          "branch-misses": 625391
+        },
+        "candidate": {
+          "wall_ns": 118874950,
+          "cycles": 364979934,
+          "instructions": 290143162,
+          "branches": 52335623,
+          "branch-misses": 10609694
+        },
+        "original": {
+          "wall_ns": 64329949,
+          "cycles": 154415606,
+          "instructions": 283782672,
+          "branches": 27129086,
+          "branch-misses": 632987
+        },
+        "legacy": {
+          "wall_ns": 62833466,
+          "cycles": 154805962,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 623288
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 61446904,
+          "cycles": 154819470,
+          "instructions": 283782668,
+          "branches": 27129082,
+          "branch-misses": 633352
+        },
+        "legacy": {
+          "wall_ns": 61160250,
+          "cycles": 155453471,
+          "instructions": 281686431,
+          "branches": 27129243,
+          "branch-misses": 621857
+        },
+        "candidate": {
+          "wall_ns": 118272336,
+          "cycles": 365319924,
+          "instructions": 290143164,
+          "branches": 52335625,
+          "branch-misses": 10590101
+        },
+        "control": {
+          "wall_ns": 64345851,
+          "cycles": 156053357,
+          "instructions": 281686444,
+          "branches": 27129249,
+          "branch-misses": 621506
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 61241465,
+          "cycles": 155167241,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 621975
+        },
+        "control": {
+          "wall_ns": 65302033,
+          "cycles": 159379022,
+          "instructions": 281686445,
+          "branches": 27129250,
+          "branch-misses": 615929
+        },
+        "candidate": {
+          "wall_ns": 115745359,
+          "cycles": 366148009,
+          "instructions": 290143164,
+          "branches": 52335625,
+          "branch-misses": 10585171
+        },
+        "original": {
+          "wall_ns": 160302273,
+          "cycles": 155854706,
+          "instructions": 283782672,
+          "branches": 27129086,
+          "branch-misses": 623665
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 1228381271,
+          "cycles": 155975313,
+          "instructions": 283782669,
+          "branches": 27129083,
+          "branch-misses": 621927
+        },
+        "legacy": {
+          "wall_ns": 1204379314,
+          "cycles": 156300022,
+          "instructions": 281686433,
+          "branches": 27129245,
+          "branch-misses": 616846
+        },
+        "control": {
+          "wall_ns": 69940519,
+          "cycles": 157511713,
+          "instructions": 281686444,
+          "branches": 27129249,
+          "branch-misses": 619029
+        },
+        "candidate": {
+          "wall_ns": 125958626,
+          "cycles": 368771481,
+          "instructions": 290143162,
+          "branches": 52335623,
+          "branch-misses": 10591909
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 61296635,
+          "cycles": 155980558,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 621600
+        },
+        "original": {
+          "wall_ns": 60818843,
+          "cycles": 155820791,
+          "instructions": 283782671,
+          "branches": 27129085,
+          "branch-misses": 624252
+        },
+        "control": {
+          "wall_ns": 60949768,
+          "cycles": 155488202,
+          "instructions": 281686442,
+          "branches": 27129247,
+          "branch-misses": 624037
+        },
+        "candidate": {
+          "wall_ns": 182302898,
+          "cycles": 398743691,
+          "instructions": 290143167,
+          "branches": 52335628,
+          "branch-misses": 10449427
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 76066812,
+          "cycles": 162405224,
+          "instructions": 281686467,
+          "branches": 27129245,
+          "branch-misses": 614203
+        },
+        "candidate": {
+          "wall_ns": 116652915,
+          "cycles": 364642775,
+          "instructions": 290143165,
+          "branches": 52335626,
+          "branch-misses": 10601509
+        },
+        "legacy": {
+          "wall_ns": 69440422,
+          "cycles": 154625687,
+          "instructions": 281686462,
+          "branches": 27129246,
+          "branch-misses": 624756
+        },
+        "original": {
+          "wall_ns": 61374151,
+          "cycles": 159741578,
+          "instructions": 283782668,
+          "branches": 27129082,
+          "branch-misses": 617919
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 59466279,
+          "cycles": 153914988,
+          "instructions": 283782669,
+          "branches": 27129083,
+          "branch-misses": 628812
+        },
+        "control": {
+          "wall_ns": 59609807,
+          "cycles": 155426701,
+          "instructions": 281686440,
+          "branches": 27129245,
+          "branch-misses": 623268
+        },
+        "candidate": {
+          "wall_ns": 114331762,
+          "cycles": 366583117,
+          "instructions": 290143161,
+          "branches": 52335622,
+          "branch-misses": 10565938
+        },
+        "legacy": {
+          "wall_ns": 63251016,
+          "cycles": 155734606,
+          "instructions": 281686435,
+          "branches": 27129247,
+          "branch-misses": 622382
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 68663170,
+          "cycles": 155737284,
+          "instructions": 283782667,
+          "branches": 27129081,
+          "branch-misses": 622720
+        },
+        "legacy": {
+          "wall_ns": 59101808,
+          "cycles": 156261599,
+          "instructions": 281686433,
+          "branches": 27129245,
+          "branch-misses": 621416
+        },
+        "candidate": {
+          "wall_ns": 123011353,
+          "cycles": 371868990,
+          "instructions": 290143164,
+          "branches": 52335625,
+          "branch-misses": 10565277
+        },
+        "control": {
+          "wall_ns": 66319214,
+          "cycles": 157887923,
+          "instructions": 281686443,
+          "branches": 27129248,
+          "branch-misses": 620139
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 68479434,
+          "cycles": 158507319,
+          "instructions": 283782669,
+          "branches": 27129083,
+          "branch-misses": 626772
+        },
+        "control": {
+          "wall_ns": 62762521,
+          "cycles": 154309708,
+          "instructions": 281686439,
+          "branches": 27129244,
+          "branch-misses": 625065
+        },
+        "legacy": {
+          "wall_ns": 60194021,
+          "cycles": 156908415,
+          "instructions": 281686432,
+          "branches": 27129244,
+          "branch-misses": 620836
+        },
+        "candidate": {
+          "wall_ns": 118503575,
+          "cycles": 366607221,
+          "instructions": 290143166,
+          "branches": 52335627,
+          "branch-misses": 10566046
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 60030189,
+          "cycles": 154451157,
+          "instructions": 281686439,
+          "branches": 27129244,
+          "branch-misses": 624195
+        },
+        "candidate": {
+          "wall_ns": 118784929,
+          "cycles": 367815924,
+          "instructions": 290143163,
+          "branches": 52335624,
+          "branch-misses": 10547439
+        },
+        "original": {
+          "wall_ns": 67902022,
+          "cycles": 162990712,
+          "instructions": 283782669,
+          "branches": 27129083,
+          "branch-misses": 607041
+        },
+        "legacy": {
+          "wall_ns": 411892203,
+          "cycles": 154759224,
+          "instructions": 281686431,
+          "branches": 27129243,
+          "branch-misses": 626014
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 788220780,
+          "cycles": 158704799,
+          "instructions": 281686434,
+          "branches": 27129246,
+          "branch-misses": 616185
+        },
+        "candidate": {
+          "wall_ns": 116013390,
+          "cycles": 366041022,
+          "instructions": 290143162,
+          "branches": 52335623,
+          "branch-misses": 10610230
+        },
+        "control": {
+          "wall_ns": 60126908,
+          "cycles": 155599602,
+          "instructions": 281686441,
+          "branches": 27129246,
+          "branch-misses": 623728
+        },
+        "original": {
+          "wall_ns": 62040081,
+          "cycles": 155052591,
+          "instructions": 283782667,
+          "branches": 27129081,
+          "branch-misses": 627642
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 135774538,
+          "cycles": 364774088,
+          "instructions": 290143164,
+          "branches": 52335625,
+          "branch-misses": 10591268
+        },
+        "control": {
+          "wall_ns": 123004852,
+          "cycles": 156324603,
+          "instructions": 281686441,
+          "branches": 27129246,
+          "branch-misses": 618773
+        },
+        "original": {
+          "wall_ns": 55276763,
+          "cycles": 152871304,
+          "instructions": 283782721,
+          "branches": 27129079,
+          "branch-misses": 624172
+        },
+        "legacy": {
+          "wall_ns": 60995977,
+          "cycles": 154236819,
+          "instructions": 281686433,
+          "branches": 27129245,
+          "branch-misses": 625182
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.854837317583408,
+          "upper_candidate_over_control": 2.0329872348186155,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 2.35175359149691,
+          "upper_candidate_over_control": 2.375788443589045,
+          "passed": false
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.8699748312707716,
+          "upper_candidate_over_control": 2.182840669911056,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 2.3636207728900147,
+          "upper_candidate_over_control": 2.3861514781086712,
+          "passed": false
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.8919050239883313,
+          "upper_candidate_over_control": 2.1216508841496196,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 2.3582289726544596,
+          "upper_candidate_over_control": 2.3766979084878326,
+          "passed": false
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 62040081,
+        "cycles": 155249476,
+        "instructions": 283782669,
+        "branches": 27129083,
+        "branch-misses": 624252
+      },
+      "control": {
+        "wall_ns": 63091215,
+        "cycles": 156053357,
+        "instructions": 281686441,
+        "branches": 27129246,
+        "branch-misses": 621506
+      },
+      "legacy": {
+        "wall_ns": 62718344,
+        "cycles": 155734606,
+        "instructions": 281686434,
+        "branches": 27129246,
+        "branch-misses": 621857
+      },
+      "candidate": {
+        "wall_ns": 118503575,
+        "cycles": 366148009,
+        "instructions": 290143164,
+        "branches": 52335625,
+        "branch-misses": 10590101
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 4096,
+    "mode": "single",
+    "samples": [
+      {
+        "legacy": {
+          "wall_ns": 86865814,
+          "cycles": 218393023,
+          "instructions": 419448792,
+          "branches": 38142417,
+          "branch-misses": 18621
+        },
+        "original": {
+          "wall_ns": 78311348,
+          "cycles": 215265022,
+          "instructions": 421545030,
+          "branches": 38142257,
+          "branch-misses": 18122
+        },
+        "control": {
+          "wall_ns": 78987981,
+          "cycles": 218230977,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 18583
+        },
+        "candidate": {
+          "wall_ns": 57357168,
+          "cycles": 144502461,
+          "instructions": 473974718,
+          "branches": 92668364,
+          "branch-misses": 19468
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 56246252,
+          "cycles": 144898975,
+          "instructions": 473974718,
+          "branches": 92668364,
+          "branch-misses": 18802
+        },
+        "original": {
+          "wall_ns": 76031404,
+          "cycles": 213708479,
+          "instructions": 421545026,
+          "branches": 38142253,
+          "branch-misses": 18196
+        },
+        "control": {
+          "wall_ns": 79111304,
+          "cycles": 219373661,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 19384
+        },
+        "legacy": {
+          "wall_ns": 82212609,
+          "cycles": 219389083,
+          "instructions": 419448791,
+          "branches": 38142416,
+          "branch-misses": 19020
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 61495774,
+          "cycles": 146876147,
+          "instructions": 473974720,
+          "branches": 92668366,
+          "branch-misses": 19904
+        },
+        "legacy": {
+          "wall_ns": 83658241,
+          "cycles": 221802004,
+          "instructions": 419448793,
+          "branches": 38142418,
+          "branch-misses": 18859
+        },
+        "original": {
+          "wall_ns": 74631061,
+          "cycles": 213598166,
+          "instructions": 421545026,
+          "branches": 38142253,
+          "branch-misses": 18154
+        },
+        "control": {
+          "wall_ns": 88317750,
+          "cycles": 217551842,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 18683
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 76039238,
+          "cycles": 218355902,
+          "instructions": 419448801,
+          "branches": 38142419,
+          "branch-misses": 18654
+        },
+        "legacy": {
+          "wall_ns": 75157664,
+          "cycles": 217431387,
+          "instructions": 419448791,
+          "branches": 38142416,
+          "branch-misses": 18349
+        },
+        "original": {
+          "wall_ns": 608658771,
+          "cycles": 221849477,
+          "instructions": 421545026,
+          "branches": 38142253,
+          "branch-misses": 19450
+        },
+        "candidate": {
+          "wall_ns": 598093795,
+          "cycles": 150652238,
+          "instructions": 473974717,
+          "branches": 92668363,
+          "branch-misses": 19372
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 81227557,
+          "cycles": 218379556,
+          "instructions": 419448791,
+          "branches": 38142416,
+          "branch-misses": 19438
+        },
+        "candidate": {
+          "wall_ns": 62699818,
+          "cycles": 146970573,
+          "instructions": 473974717,
+          "branches": 92668363,
+          "branch-misses": 19229
+        },
+        "original": {
+          "wall_ns": 74150067,
+          "cycles": 214279340,
+          "instructions": 421545024,
+          "branches": 38142251,
+          "branch-misses": 18365
+        },
+        "control": {
+          "wall_ns": 74017841,
+          "cycles": 218042866,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 18714
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 74347806,
+          "cycles": 213539422,
+          "instructions": 421545026,
+          "branches": 38142253,
+          "branch-misses": 17826
+        },
+        "candidate": {
+          "wall_ns": 58898471,
+          "cycles": 146433135,
+          "instructions": 473974714,
+          "branches": 92668360,
+          "branch-misses": 18648
+        },
+        "legacy": {
+          "wall_ns": 77754074,
+          "cycles": 219313357,
+          "instructions": 419448789,
+          "branches": 38142414,
+          "branch-misses": 18894
+        },
+        "control": {
+          "wall_ns": 80873887,
+          "cycles": 220924174,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 19257
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 78049833,
+          "cycles": 214996914,
+          "instructions": 421545027,
+          "branches": 38142254,
+          "branch-misses": 18352
+        },
+        "control": {
+          "wall_ns": 74995033,
+          "cycles": 218210353,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 18643
+        },
+        "legacy": {
+          "wall_ns": 75772685,
+          "cycles": 219258237,
+          "instructions": 419448791,
+          "branches": 38142416,
+          "branch-misses": 18632
+        },
+        "candidate": {
+          "wall_ns": 55006506,
+          "cycles": 143823035,
+          "instructions": 473974718,
+          "branches": 92668364,
+          "branch-misses": 18537
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 79118042,
+          "cycles": 219734956,
+          "instructions": 421545027,
+          "branches": 38142254,
+          "branch-misses": 18753
+        },
+        "candidate": {
+          "wall_ns": 60028393,
+          "cycles": 145249312,
+          "instructions": 473974718,
+          "branches": 92668364,
+          "branch-misses": 19018
+        },
+        "control": {
+          "wall_ns": 81220656,
+          "cycles": 220893187,
+          "instructions": 419448803,
+          "branches": 38142421,
+          "branch-misses": 18551
+        },
+        "legacy": {
+          "wall_ns": 98321615,
+          "cycles": 225680302,
+          "instructions": 419448793,
+          "branches": 38142418,
+          "branch-misses": 19535
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 95111084,
+          "cycles": 225468302,
+          "instructions": 421545026,
+          "branches": 38142253,
+          "branch-misses": 19115
+        },
+        "legacy": {
+          "wall_ns": 92204713,
+          "cycles": 221016107,
+          "instructions": 419448819,
+          "branches": 38142416,
+          "branch-misses": 19812
+        },
+        "control": {
+          "wall_ns": 81857781,
+          "cycles": 218304724,
+          "instructions": 419448801,
+          "branches": 38142419,
+          "branch-misses": 19823
+        },
+        "candidate": {
+          "wall_ns": 78183059,
+          "cycles": 144357648,
+          "instructions": 473974719,
+          "branches": 92668365,
+          "branch-misses": 18676
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 155796706,
+          "cycles": 216739246,
+          "instructions": 419448789,
+          "branches": 38142414,
+          "branch-misses": 18799
+        },
+        "original": {
+          "wall_ns": 72791400,
+          "cycles": 213755949,
+          "instructions": 421545102,
+          "branches": 38142254,
+          "branch-misses": 18523
+        },
+        "candidate": {
+          "wall_ns": 55419687,
+          "cycles": 143875846,
+          "instructions": 473974719,
+          "branches": 92668365,
+          "branch-misses": 18458
+        },
+        "control": {
+          "wall_ns": 74908516,
+          "cycles": 216374335,
+          "instructions": 419448801,
+          "branches": 38142419,
+          "branch-misses": 18623
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 56538907,
+          "cycles": 143660304,
+          "instructions": 473974714,
+          "branches": 92668360,
+          "branch-misses": 18027
+        },
+        "control": {
+          "wall_ns": 75561044,
+          "cycles": 217933192,
+          "instructions": 419448799,
+          "branches": 38142417,
+          "branch-misses": 18240
+        },
+        "original": {
+          "wall_ns": 73341407,
+          "cycles": 214571865,
+          "instructions": 421545026,
+          "branches": 38142253,
+          "branch-misses": 18275
+        },
+        "legacy": {
+          "wall_ns": 75990528,
+          "cycles": 217703019,
+          "instructions": 419448788,
+          "branches": 38142413,
+          "branch-misses": 18683
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 76390507,
+          "cycles": 215205304,
+          "instructions": 421545025,
+          "branches": 38142252,
+          "branch-misses": 18519
+        },
+        "legacy": {
+          "wall_ns": 77803684,
+          "cycles": 217488807,
+          "instructions": 419448789,
+          "branches": 38142414,
+          "branch-misses": 18825
+        },
+        "candidate": {
+          "wall_ns": 58439680,
+          "cycles": 145505723,
+          "instructions": 473974717,
+          "branches": 92668363,
+          "branch-misses": 18225
+        },
+        "control": {
+          "wall_ns": 78975315,
+          "cycles": 219095045,
+          "instructions": 419448798,
+          "branches": 38142416,
+          "branch-misses": 19221
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 74646164,
+          "cycles": 216826468,
+          "instructions": 419448790,
+          "branches": 38142415,
+          "branch-misses": 18292
+        },
+        "candidate": {
+          "wall_ns": 256212533,
+          "cycles": 146636997,
+          "instructions": 473974718,
+          "branches": 92668364,
+          "branch-misses": 19393
+        },
+        "control": {
+          "wall_ns": 1019772134,
+          "cycles": 243698558,
+          "instructions": 419448801,
+          "branches": 38142419,
+          "branch-misses": 21681
+        },
+        "original": {
+          "wall_ns": 90782034,
+          "cycles": 218935320,
+          "instructions": 421545027,
+          "branches": 38142254,
+          "branch-misses": 19161
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 61716824,
+          "cycles": 145038188,
+          "instructions": 473974718,
+          "branches": 92668364,
+          "branch-misses": 18872
+        },
+        "legacy": {
+          "wall_ns": 87326556,
+          "cycles": 229997249,
+          "instructions": 419448793,
+          "branches": 38142418,
+          "branch-misses": 19682
+        },
+        "control": {
+          "wall_ns": 1411775297,
+          "cycles": 241796856,
+          "instructions": 419448805,
+          "branches": 38142423,
+          "branch-misses": 21002
+        },
+        "original": {
+          "wall_ns": 108216332,
+          "cycles": 230394884,
+          "instructions": 421545029,
+          "branches": 38142256,
+          "branch-misses": 20197
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 90996975,
+          "cycles": 227258493,
+          "instructions": 421545031,
+          "branches": 38142258,
+          "branch-misses": 20737
+        },
+        "control": {
+          "wall_ns": 105232040,
+          "cycles": 222995933,
+          "instructions": 419448804,
+          "branches": 38142422,
+          "branch-misses": 19894
+        },
+        "legacy": {
+          "wall_ns": 87500983,
+          "cycles": 225229424,
+          "instructions": 419448791,
+          "branches": 38142416,
+          "branch-misses": 19706
+        },
+        "candidate": {
+          "wall_ns": 63023444,
+          "cycles": 155120407,
+          "instructions": 473974720,
+          "branches": 92668366,
+          "branch-misses": 19909
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7334686551841373,
+          "upper_candidate_over_control": 0.8470906088709073,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.6621537555596426,
+          "upper_candidate_over_control": 0.6751317095260448,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7650123332732953,
+          "upper_candidate_over_control": 0.8455800586127589,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.6730846400911162,
+          "upper_candidate_over_control": 0.6857428648467542,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7350832776892835,
+          "upper_candidate_over_control": 0.8479290966395612,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.6621948600608676,
+          "upper_candidate_over_control": 0.6762873479080976,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 78049833,
+        "cycles": 215205304,
+        "instructions": 421545026,
+        "branches": 38142253,
+        "branch-misses": 18519
+      },
+      "control": {
+        "wall_ns": 79111304,
+        "cycles": 218355902,
+        "instructions": 419448799,
+        "branches": 38142417,
+        "branch-misses": 18714
+      },
+      "legacy": {
+        "wall_ns": 82212609,
+        "cycles": 219258237,
+        "instructions": 419448791,
+        "branches": 38142416,
+        "branch-misses": 18859
+      },
+      "candidate": {
+        "wall_ns": 60028393,
+        "cycles": 145249312,
+        "instructions": 473974718,
+        "branches": 92668364,
+        "branch-misses": 18872
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 4096,
+    "mode": "sorted",
+    "samples": [
+      {
+        "control": {
+          "wall_ns": 96733560,
+          "cycles": 204794500,
+          "instructions": 390625104,
+          "branches": 35521767,
+          "branch-misses": 29845
+        },
+        "original": {
+          "wall_ns": 76998509,
+          "cycles": 191698893,
+          "instructions": 392721329,
+          "branches": 35521601,
+          "branch-misses": 27738
+        },
+        "candidate": {
+          "wall_ns": 72835819,
+          "cycles": 158011059,
+          "instructions": 403226033,
+          "branches": 73277806,
+          "branch-misses": 78495
+        },
+        "legacy": {
+          "wall_ns": 79223904,
+          "cycles": 199716217,
+          "instructions": 390625117,
+          "branches": 35521760,
+          "branch-misses": 29620
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 84041692,
+          "cycles": 208945059,
+          "instructions": 390625096,
+          "branches": 35521766,
+          "branch-misses": 31763
+        },
+        "original": {
+          "wall_ns": 95416664,
+          "cycles": 224281882,
+          "instructions": 392721332,
+          "branches": 35521604,
+          "branch-misses": 29962
+        },
+        "candidate": {
+          "wall_ns": 73989017,
+          "cycles": 158476138,
+          "instructions": 403226032,
+          "branches": 73277805,
+          "branch-misses": 77551
+        },
+        "control": {
+          "wall_ns": 77192209,
+          "cycles": 195945266,
+          "instructions": 390625103,
+          "branches": 35521766,
+          "branch-misses": 28346
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 176236264,
+          "cycles": 212594908,
+          "instructions": 390625100,
+          "branches": 35521770,
+          "branch-misses": 32333
+        },
+        "original": {
+          "wall_ns": 126497887,
+          "cycles": 219696284,
+          "instructions": 392721341,
+          "branches": 35521613,
+          "branch-misses": 31481
+        },
+        "candidate": {
+          "wall_ns": 76155812,
+          "cycles": 148747394,
+          "instructions": 403226037,
+          "branches": 73277810,
+          "branch-misses": 77541
+        },
+        "control": {
+          "wall_ns": 75075214,
+          "cycles": 196181674,
+          "instructions": 390625102,
+          "branches": 35521765,
+          "branch-misses": 28418
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 79333604,
+          "cycles": 199576748,
+          "instructions": 390625105,
+          "branches": 35521768,
+          "branch-misses": 28913
+        },
+        "candidate": {
+          "wall_ns": 70789525,
+          "cycles": 145761764,
+          "instructions": 403226031,
+          "branches": 73277804,
+          "branch-misses": 76439
+        },
+        "legacy": {
+          "wall_ns": 92926570,
+          "cycles": 213423463,
+          "instructions": 390625095,
+          "branches": 35521765,
+          "branch-misses": 32847
+        },
+        "original": {
+          "wall_ns": 230675429,
+          "cycles": 214231925,
+          "instructions": 392721335,
+          "branches": 35521607,
+          "branch-misses": 31917
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 89491979,
+          "cycles": 211022960,
+          "instructions": 390625107,
+          "branches": 35521770,
+          "branch-misses": 33156
+        },
+        "original": {
+          "wall_ns": 122602796,
+          "cycles": 204372392,
+          "instructions": 392721328,
+          "branches": 35521600,
+          "branch-misses": 30131
+        },
+        "legacy": {
+          "wall_ns": 90920075,
+          "cycles": 208635787,
+          "instructions": 390625096,
+          "branches": 35521766,
+          "branch-misses": 31287
+        },
+        "candidate": {
+          "wall_ns": 67960232,
+          "cycles": 147117565,
+          "instructions": 403226035,
+          "branches": 73277808,
+          "branch-misses": 79644
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 66946734,
+          "cycles": 146408125,
+          "instructions": 403226031,
+          "branches": 73277804,
+          "branch-misses": 79325
+        },
+        "control": {
+          "wall_ns": 91849073,
+          "cycles": 213152787,
+          "instructions": 390625105,
+          "branches": 35521768,
+          "branch-misses": 33207
+        },
+        "original": {
+          "wall_ns": 78498406,
+          "cycles": 199648044,
+          "instructions": 392721330,
+          "branches": 35521602,
+          "branch-misses": 27685
+        },
+        "legacy": {
+          "wall_ns": 80860300,
+          "cycles": 199798123,
+          "instructions": 390625097,
+          "branches": 35521767,
+          "branch-misses": 30804
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 1255015992,
+          "cycles": 220908101,
+          "instructions": 392721333,
+          "branches": 35521605,
+          "branch-misses": 32906
+        },
+        "legacy": {
+          "wall_ns": 164976783,
+          "cycles": 217605406,
+          "instructions": 390625099,
+          "branches": 35521769,
+          "branch-misses": 34695
+        },
+        "control": {
+          "wall_ns": 94614299,
+          "cycles": 208251222,
+          "instructions": 390625107,
+          "branches": 35521770,
+          "branch-misses": 32347
+        },
+        "candidate": {
+          "wall_ns": 78163599,
+          "cycles": 149967601,
+          "instructions": 403226031,
+          "branches": 73277804,
+          "branch-misses": 78369
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 139068843,
+          "cycles": 209074491,
+          "instructions": 390625092,
+          "branches": 35521762,
+          "branch-misses": 32120
+        },
+        "original": {
+          "wall_ns": 103317391,
+          "cycles": 215935616,
+          "instructions": 392721335,
+          "branches": 35521607,
+          "branch-misses": 34278
+        },
+        "candidate": {
+          "wall_ns": 69817776,
+          "cycles": 150566030,
+          "instructions": 403226034,
+          "branches": 73277807,
+          "branch-misses": 77895
+        },
+        "control": {
+          "wall_ns": 336729879,
+          "cycles": 194615728,
+          "instructions": 390625104,
+          "branches": 35521767,
+          "branch-misses": 28199
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 1297145437,
+          "cycles": 199546511,
+          "instructions": 390625101,
+          "branches": 35521764,
+          "branch-misses": 30895
+        },
+        "candidate": {
+          "wall_ns": 69838881,
+          "cycles": 149855561,
+          "instructions": 403226030,
+          "branches": 73277803,
+          "branch-misses": 79585
+        },
+        "original": {
+          "wall_ns": 96499065,
+          "cycles": 216602088,
+          "instructions": 392721332,
+          "branches": 35521604,
+          "branch-misses": 32782
+        },
+        "legacy": {
+          "wall_ns": 134686490,
+          "cycles": 236505321,
+          "instructions": 390625101,
+          "branches": 35521771,
+          "branch-misses": 36183
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 143572280,
+          "cycles": 214619264,
+          "instructions": 390625108,
+          "branches": 35521771,
+          "branch-misses": 32724
+        },
+        "legacy": {
+          "wall_ns": 85083619,
+          "cycles": 205325897,
+          "instructions": 390625095,
+          "branches": 35521765,
+          "branch-misses": 31825
+        },
+        "original": {
+          "wall_ns": 86866253,
+          "cycles": 202587170,
+          "instructions": 392721331,
+          "branches": 35521603,
+          "branch-misses": 29378
+        },
+        "candidate": {
+          "wall_ns": 77777253,
+          "cycles": 151499866,
+          "instructions": 403226032,
+          "branches": 73277805,
+          "branch-misses": 81068
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 79937157,
+          "cycles": 203811467,
+          "instructions": 390625095,
+          "branches": 35521765,
+          "branch-misses": 30659
+        },
+        "candidate": {
+          "wall_ns": 71325945,
+          "cycles": 154166924,
+          "instructions": 403226031,
+          "branches": 73277804,
+          "branch-misses": 82263
+        },
+        "original": {
+          "wall_ns": 1846792340,
+          "cycles": 199114907,
+          "instructions": 392721329,
+          "branches": 35521601,
+          "branch-misses": 28849
+        },
+        "control": {
+          "wall_ns": 1864558564,
+          "cycles": 236502629,
+          "instructions": 390625114,
+          "branches": 35521777,
+          "branch-misses": 36671
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 107720555,
+          "cycles": 225734437,
+          "instructions": 392721335,
+          "branches": 35521607,
+          "branch-misses": 34920
+        },
+        "candidate": {
+          "wall_ns": 87505272,
+          "cycles": 158387578,
+          "instructions": 403226113,
+          "branches": 73277811,
+          "branch-misses": 84057
+        },
+        "control": {
+          "wall_ns": 81224098,
+          "cycles": 202210299,
+          "instructions": 390625105,
+          "branches": 35521768,
+          "branch-misses": 30579
+        },
+        "legacy": {
+          "wall_ns": 81220496,
+          "cycles": 203744214,
+          "instructions": 390625095,
+          "branches": 35521765,
+          "branch-misses": 30605
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 83555633,
+          "cycles": 200489973,
+          "instructions": 392721329,
+          "branches": 35521601,
+          "branch-misses": 29776
+        },
+        "control": {
+          "wall_ns": 92102733,
+          "cycles": 206687984,
+          "instructions": 390625101,
+          "branches": 35521764,
+          "branch-misses": 31093
+        },
+        "legacy": {
+          "wall_ns": 87977961,
+          "cycles": 208738539,
+          "instructions": 390625096,
+          "branches": 35521766,
+          "branch-misses": 30920
+        },
+        "candidate": {
+          "wall_ns": 82696973,
+          "cycles": 146071006,
+          "instructions": 403226109,
+          "branches": 73277807,
+          "branch-misses": 76383
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 78601307,
+          "cycles": 195273514,
+          "instructions": 392721331,
+          "branches": 35521603,
+          "branch-misses": 28711
+        },
+        "legacy": {
+          "wall_ns": 82192578,
+          "cycles": 197868933,
+          "instructions": 390625094,
+          "branches": 35521764,
+          "branch-misses": 29208
+        },
+        "control": {
+          "wall_ns": 75014136,
+          "cycles": 198090332,
+          "instructions": 390625103,
+          "branches": 35521766,
+          "branch-misses": 29646
+        },
+        "candidate": {
+          "wall_ns": 59763482,
+          "cycles": 147632523,
+          "instructions": 403226031,
+          "branches": 73277804,
+          "branch-misses": 77023
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 80328929,
+          "cycles": 199151490,
+          "instructions": 390625102,
+          "branches": 35521765,
+          "branch-misses": 28869
+        },
+        "legacy": {
+          "wall_ns": 95270225,
+          "cycles": 212607244,
+          "instructions": 390625097,
+          "branches": 35521767,
+          "branch-misses": 31404
+        },
+        "candidate": {
+          "wall_ns": 71367754,
+          "cycles": 152646021,
+          "instructions": 403226035,
+          "branches": 73277808,
+          "branch-misses": 78484
+        },
+        "original": {
+          "wall_ns": 477366317,
+          "cycles": 203749206,
+          "instructions": 392721332,
+          "branches": 35521604,
+          "branch-misses": 29577
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7966962653545726,
+          "upper_candidate_over_control": 0.9585036878527469,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7452787902844243,
+          "upper_candidate_over_control": 0.7736580776246409,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7237259863605933,
+          "upper_candidate_over_control": 0.895367882392717,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7198504825446286,
+          "upper_candidate_over_control": 0.7560294275238986,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7617791660662823,
+          "upper_candidate_over_control": 0.9193666977078029,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7201549518539782,
+          "upper_candidate_over_control": 0.7584584137019483,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 103317391,
+        "cycles": 204372392,
+        "instructions": 392721332,
+        "branches": 35521604,
+        "branch-misses": 29962
+      },
+      "control": {
+        "wall_ns": 91849073,
+        "cycles": 202210299,
+        "instructions": 390625104,
+        "branches": 35521767,
+        "branch-misses": 30579
+      },
+      "legacy": {
+        "wall_ns": 87977961,
+        "cycles": 208738539,
+        "instructions": 390625096,
+        "branches": 35521766,
+        "branch-misses": 31404
+      },
+      "candidate": {
+        "wall_ns": 71367754,
+        "cycles": 149967601,
+        "instructions": 403226032,
+        "branches": 73277805,
+        "branch-misses": 78484
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 4096,
+    "mode": "uniform",
+    "samples": [
+      {
+        "legacy": {
+          "wall_ns": 105860238,
+          "cycles": 250282625,
+          "instructions": 390626600,
+          "branches": 35522086,
+          "branch-misses": 650377
+        },
+        "candidate": {
+          "wall_ns": 181464506,
+          "cycles": 561387928,
+          "instructions": 403227589,
+          "branches": 73278236,
+          "branch-misses": 15495517
+        },
+        "original": {
+          "wall_ns": 95416373,
+          "cycles": 244714066,
+          "instructions": 392722835,
+          "branches": 35521923,
+          "branch-misses": 568972
+        },
+        "control": {
+          "wall_ns": 285786826,
+          "cycles": 274667084,
+          "instructions": 390626615,
+          "branches": 35522094,
+          "branch-misses": 616542
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 96445587,
+          "cycles": 254048399,
+          "instructions": 392722838,
+          "branches": 35521926,
+          "branch-misses": 568673
+        },
+        "legacy": {
+          "wall_ns": 99312881,
+          "cycles": 256877320,
+          "instructions": 390626600,
+          "branches": 35522086,
+          "branch-misses": 641834
+        },
+        "candidate": {
+          "wall_ns": 201800121,
+          "cycles": 551949539,
+          "instructions": 403227590,
+          "branches": 73278237,
+          "branch-misses": 15509312
+        },
+        "control": {
+          "wall_ns": 96121820,
+          "cycles": 259066647,
+          "instructions": 390626606,
+          "branches": 35522085,
+          "branch-misses": 634380
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 85367991,
+          "cycles": 240978035,
+          "instructions": 392722837,
+          "branches": 35521925,
+          "branch-misses": 567390
+        },
+        "control": {
+          "wall_ns": 91515465,
+          "cycles": 254148181,
+          "instructions": 390626610,
+          "branches": 35522089,
+          "branch-misses": 644236
+        },
+        "candidate": {
+          "wall_ns": 167812277,
+          "cycles": 535654921,
+          "instructions": 403227586,
+          "branches": 73278233,
+          "branch-misses": 15553302
+        },
+        "legacy": {
+          "wall_ns": 83560917,
+          "cycles": 249210821,
+          "instructions": 390626624,
+          "branches": 35522083,
+          "branch-misses": 653681
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 171315303,
+          "cycles": 545379440,
+          "instructions": 403227586,
+          "branches": 73278233,
+          "branch-misses": 15512475
+        },
+        "original": {
+          "wall_ns": 91348231,
+          "cycles": 249115714,
+          "instructions": 392722838,
+          "branches": 35521926,
+          "branch-misses": 567695
+        },
+        "legacy": {
+          "wall_ns": 791088443,
+          "cycles": 259192488,
+          "instructions": 390626602,
+          "branches": 35522088,
+          "branch-misses": 636485
+        },
+        "control": {
+          "wall_ns": 548659502,
+          "cycles": 257444947,
+          "instructions": 390626611,
+          "branches": 35522090,
+          "branch-misses": 640638
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 99363091,
+          "cycles": 265805329,
+          "instructions": 390626609,
+          "branches": 35522088,
+          "branch-misses": 626059
+        },
+        "legacy": {
+          "wall_ns": 158151975,
+          "cycles": 267786891,
+          "instructions": 390626603,
+          "branches": 35522089,
+          "branch-misses": 622685
+        },
+        "candidate": {
+          "wall_ns": 262177833,
+          "cycles": 582507853,
+          "instructions": 403227591,
+          "branches": 73278238,
+          "branch-misses": 15417221
+        },
+        "original": {
+          "wall_ns": 159505556,
+          "cycles": 304804850,
+          "instructions": 392722847,
+          "branches": 35521935,
+          "branch-misses": 567048
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 158052655,
+          "cycles": 311515692,
+          "instructions": 390626667,
+          "branches": 35522097,
+          "branch-misses": 571930
+        },
+        "candidate": {
+          "wall_ns": 230444757,
+          "cycles": 612463137,
+          "instructions": 403227595,
+          "branches": 73278242,
+          "branch-misses": 15321659
+        },
+        "control": {
+          "wall_ns": 122720732,
+          "cycles": 286435460,
+          "instructions": 390626670,
+          "branches": 35522093,
+          "branch-misses": 597759
+        },
+        "original": {
+          "wall_ns": 108631212,
+          "cycles": 273445705,
+          "instructions": 392722840,
+          "branches": 35521928,
+          "branch-misses": 564967
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 113662555,
+          "cycles": 273401816,
+          "instructions": 390626615,
+          "branches": 35522094,
+          "branch-misses": 610934
+        },
+        "legacy": {
+          "wall_ns": 122410968,
+          "cycles": 286842873,
+          "instructions": 390626603,
+          "branches": 35522089,
+          "branch-misses": 593682
+        },
+        "original": {
+          "wall_ns": 120314533,
+          "cycles": 289698182,
+          "instructions": 392722841,
+          "branches": 35521929,
+          "branch-misses": 566380
+        },
+        "candidate": {
+          "wall_ns": 247269043,
+          "cycles": 622872548,
+          "instructions": 403227598,
+          "branches": 73278245,
+          "branch-misses": 15309197
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 209271969,
+          "cycles": 584539747,
+          "instructions": 403227594,
+          "branches": 73278241,
+          "branch-misses": 15407607
+        },
+        "legacy": {
+          "wall_ns": 505240996,
+          "cycles": 276388607,
+          "instructions": 390626601,
+          "branches": 35522087,
+          "branch-misses": 614148
+        },
+        "control": {
+          "wall_ns": 757039177,
+          "cycles": 279049128,
+          "instructions": 390626613,
+          "branches": 35522092,
+          "branch-misses": 608150
+        },
+        "original": {
+          "wall_ns": 135313022,
+          "cycles": 297403733,
+          "instructions": 392722847,
+          "branches": 35521935,
+          "branch-misses": 568254
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 126225577,
+          "cycles": 286421447,
+          "instructions": 390626606,
+          "branches": 35522092,
+          "branch-misses": 596757
+        },
+        "candidate": {
+          "wall_ns": 195260193,
+          "cycles": 562163380,
+          "instructions": 403227588,
+          "branches": 73278235,
+          "branch-misses": 15467700
+        },
+        "original": {
+          "wall_ns": 101481991,
+          "cycles": 255937921,
+          "instructions": 392722843,
+          "branches": 35521931,
+          "branch-misses": 568057
+        },
+        "control": {
+          "wall_ns": 110531626,
+          "cycles": 270161759,
+          "instructions": 390626612,
+          "branches": 35522091,
+          "branch-misses": 618338
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 181108341,
+          "cycles": 556029652,
+          "instructions": 403227590,
+          "branches": 73278237,
+          "branch-misses": 15473055
+        },
+        "control": {
+          "wall_ns": 111391848,
+          "cycles": 282192364,
+          "instructions": 390626613,
+          "branches": 35522092,
+          "branch-misses": 591990
+        },
+        "legacy": {
+          "wall_ns": 142631910,
+          "cycles": 288680047,
+          "instructions": 390626607,
+          "branches": 35522093,
+          "branch-misses": 591082
+        },
+        "original": {
+          "wall_ns": 172751984,
+          "cycles": 296453709,
+          "instructions": 392722843,
+          "branches": 35521931,
+          "branch-misses": 566013
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 171247996,
+          "cycles": 298195450,
+          "instructions": 390626619,
+          "branches": 35522098,
+          "branch-misses": 579813
+        },
+        "legacy": {
+          "wall_ns": 204462268,
+          "cycles": 310924477,
+          "instructions": 390626615,
+          "branches": 35522101,
+          "branch-misses": 570340
+        },
+        "original": {
+          "wall_ns": 115573528,
+          "cycles": 268268815,
+          "instructions": 392722838,
+          "branches": 35521926,
+          "branch-misses": 566933
+        },
+        "candidate": {
+          "wall_ns": 216007047,
+          "cycles": 595871785,
+          "instructions": 403227595,
+          "branches": 73278242,
+          "branch-misses": 15361094
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 279323488,
+          "cycles": 276547564,
+          "instructions": 390626680,
+          "branches": 35522091,
+          "branch-misses": 605362
+        },
+        "candidate": {
+          "wall_ns": 1286344480,
+          "cycles": 611816734,
+          "instructions": 403227599,
+          "branches": 73278246,
+          "branch-misses": 15307345
+        },
+        "original": {
+          "wall_ns": 98893623,
+          "cycles": 259287967,
+          "instructions": 392722837,
+          "branches": 35521925,
+          "branch-misses": 568579
+        },
+        "control": {
+          "wall_ns": 120946313,
+          "cycles": 276387802,
+          "instructions": 390626616,
+          "branches": 35522095,
+          "branch-misses": 616313
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 99802157,
+          "cycles": 259281881,
+          "instructions": 390626611,
+          "branches": 35522090,
+          "branch-misses": 634180
+        },
+        "original": {
+          "wall_ns": 117473518,
+          "cycles": 266021658,
+          "instructions": 392722838,
+          "branches": 35521926,
+          "branch-misses": 566198
+        },
+        "candidate": {
+          "wall_ns": 241237759,
+          "cycles": 577604190,
+          "instructions": 403227603,
+          "branches": 73278250,
+          "branch-misses": 15417450
+        },
+        "legacy": {
+          "wall_ns": 177888809,
+          "cycles": 270540508,
+          "instructions": 390626606,
+          "branches": 35522092,
+          "branch-misses": 619391
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 117662966,
+          "cycles": 263436454,
+          "instructions": 390626613,
+          "branches": 35522092,
+          "branch-misses": 629858
+        },
+        "original": {
+          "wall_ns": 110937231,
+          "cycles": 251741651,
+          "instructions": 392722838,
+          "branches": 35521926,
+          "branch-misses": 568057
+        },
+        "legacy": {
+          "wall_ns": 114596875,
+          "cycles": 260833778,
+          "instructions": 390626606,
+          "branches": 35522092,
+          "branch-misses": 633476
+        },
+        "candidate": {
+          "wall_ns": 212167456,
+          "cycles": 554220410,
+          "instructions": 403227595,
+          "branches": 73278242,
+          "branch-misses": 15499617
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 338552774,
+          "cycles": 551098438,
+          "instructions": 403227590,
+          "branches": 73278237,
+          "branch-misses": 15510188
+        },
+        "original": {
+          "wall_ns": 1053113094,
+          "cycles": 244857890,
+          "instructions": 392722837,
+          "branches": 35521925,
+          "branch-misses": 567213
+        },
+        "legacy": {
+          "wall_ns": 87099446,
+          "cycles": 249184248,
+          "instructions": 390626598,
+          "branches": 35522084,
+          "branch-misses": 653392
+        },
+        "control": {
+          "wall_ns": 87629860,
+          "cycles": 252171090,
+          "instructions": 390626607,
+          "branches": 35522086,
+          "branch-misses": 650975
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.8337040302423202,
+          "upper_candidate_over_control": 2.638583707103073,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 2.1184313242706603,
+          "upper_candidate_over_control": 2.213616988784476,
+          "passed": false
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.9125000154366572,
+          "upper_candidate_over_control": 2.092372780104496,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 2.1964833417553624,
+          "upper_candidate_over_control": 2.2506868698411147,
+          "passed": false
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.6577588297585282,
+          "upper_candidate_over_control": 2.0319632153255127,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 2.1350007592947966,
+          "upper_candidate_over_control": 2.211610253951526,
+          "passed": false
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 110937231,
+        "cycles": 259287967,
+        "instructions": 392722838,
+        "branches": 35521926,
+        "branch-misses": 567390
+      },
+      "control": {
+        "wall_ns": 113662555,
+        "cycles": 270161759,
+        "instructions": 390626613,
+        "branches": 35522092,
+        "branch-misses": 618338
+      },
+      "legacy": {
+        "wall_ns": 142631910,
+        "cycles": 270540508,
+        "instructions": 390626606,
+        "branches": 35522089,
+        "branch-misses": 619391
+      },
+      "candidate": {
+        "wall_ns": 212167456,
+        "cycles": 562163380,
+        "instructions": 403227591,
+        "branches": 73278238,
+        "branch-misses": 15467700
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 262144,
+    "mode": "single",
+    "samples": [
+      {
+        "control": {
+          "wall_ns": 135513755,
+          "cycles": 422156247,
+          "instructions": 586124387,
+          "branches": 51758574,
+          "branch-misses": 20250
+        },
+        "original": {
+          "wall_ns": 139639734,
+          "cycles": 414197257,
+          "instructions": 588220654,
+          "branches": 51758415,
+          "branch-misses": 20714
+        },
+        "legacy": {
+          "wall_ns": 132886296,
+          "cycles": 417157978,
+          "instructions": 586124384,
+          "branches": 51758571,
+          "branch-misses": 20228
+        },
+        "candidate": {
+          "wall_ns": 108510706,
+          "cycles": 285221878,
+          "instructions": 665816136,
+          "branches": 131450344,
+          "branch-misses": 1414845
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 169066000,
+          "cycles": 441884825,
+          "instructions": 586124392,
+          "branches": 51758579,
+          "branch-misses": 22649
+        },
+        "control": {
+          "wall_ns": 128643292,
+          "cycles": 414975708,
+          "instructions": 586124385,
+          "branches": 51758572,
+          "branch-misses": 19980
+        },
+        "candidate": {
+          "wall_ns": 97996267,
+          "cycles": 295193640,
+          "instructions": 665816134,
+          "branches": 131450342,
+          "branch-misses": 1878896
+        },
+        "original": {
+          "wall_ns": 127742001,
+          "cycles": 411098749,
+          "instructions": 588220625,
+          "branches": 51758414,
+          "branch-misses": 19521
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 132015110,
+          "cycles": 417384461,
+          "instructions": 586124390,
+          "branches": 51758577,
+          "branch-misses": 20138
+        },
+        "original": {
+          "wall_ns": 150983550,
+          "cycles": 435632641,
+          "instructions": 588220627,
+          "branches": 51758416,
+          "branch-misses": 22543
+        },
+        "candidate": {
+          "wall_ns": 103882520,
+          "cycles": 276131359,
+          "instructions": 665816133,
+          "branches": 131450341,
+          "branch-misses": 1399004
+        },
+        "control": {
+          "wall_ns": 154703242,
+          "cycles": 432410477,
+          "instructions": 586124394,
+          "branches": 51758581,
+          "branch-misses": 22807
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 1177754784,
+          "cycles": 446168214,
+          "instructions": 586124423,
+          "branches": 51758610,
+          "branch-misses": 22776
+        },
+        "legacy": {
+          "wall_ns": 1484669735,
+          "cycles": 449342846,
+          "instructions": 586124424,
+          "branches": 51758611,
+          "branch-misses": 23893
+        },
+        "original": {
+          "wall_ns": 189474345,
+          "cycles": 442928663,
+          "instructions": 588220659,
+          "branches": 51758448,
+          "branch-misses": 24826
+        },
+        "candidate": {
+          "wall_ns": 123960996,
+          "cycles": 285999399,
+          "instructions": 665816156,
+          "branches": 131450364,
+          "branch-misses": 1289159
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 178556621,
+          "cycles": 443635848,
+          "instructions": 586124424,
+          "branches": 51758611,
+          "branch-misses": 22405
+        },
+        "legacy": {
+          "wall_ns": 181347815,
+          "cycles": 439917665,
+          "instructions": 586124424,
+          "branches": 51758611,
+          "branch-misses": 23395
+        },
+        "candidate": {
+          "wall_ns": 131370873,
+          "cycles": 286218692,
+          "instructions": 665816159,
+          "branches": 131450367,
+          "branch-misses": 1257474
+        },
+        "original": {
+          "wall_ns": 227603464,
+          "cycles": 467095992,
+          "instructions": 588220663,
+          "branches": 51758452,
+          "branch-misses": 24844
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 209628437,
+          "cycles": 467317879,
+          "instructions": 588220664,
+          "branches": 51758453,
+          "branch-misses": 24363
+        },
+        "candidate": {
+          "wall_ns": 125536331,
+          "cycles": 284771640,
+          "instructions": 665816159,
+          "branches": 131450367,
+          "branch-misses": 1220620
+        },
+        "control": {
+          "wall_ns": 225912404,
+          "cycles": 460379928,
+          "instructions": 586124431,
+          "branches": 51758618,
+          "branch-misses": 23159
+        },
+        "legacy": {
+          "wall_ns": 231289149,
+          "cycles": 486158348,
+          "instructions": 586124430,
+          "branches": 51758617,
+          "branch-misses": 25441
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 196199129,
+          "cycles": 300630039,
+          "instructions": 665816139,
+          "branches": 131450347,
+          "branch-misses": 1222481
+        },
+        "legacy": {
+          "wall_ns": 350440549,
+          "cycles": 536473386,
+          "instructions": 586124419,
+          "branches": 51758606,
+          "branch-misses": 26253
+        },
+        "original": {
+          "wall_ns": 149814072,
+          "cycles": 419391647,
+          "instructions": 588220629,
+          "branches": 51758418,
+          "branch-misses": 20974
+        },
+        "control": {
+          "wall_ns": 156917305,
+          "cycles": 434364874,
+          "instructions": 586124393,
+          "branches": 51758580,
+          "branch-misses": 21549
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 171776875,
+          "cycles": 448470642,
+          "instructions": 586124395,
+          "branches": 51758582,
+          "branch-misses": 23326
+        },
+        "original": {
+          "wall_ns": 211031390,
+          "cycles": 444995696,
+          "instructions": 588220635,
+          "branches": 51758424,
+          "branch-misses": 24330
+        },
+        "candidate": {
+          "wall_ns": 128711194,
+          "cycles": 277805094,
+          "instructions": 665816139,
+          "branches": 131450347,
+          "branch-misses": 1227619
+        },
+        "control": {
+          "wall_ns": 173795682,
+          "cycles": 429560635,
+          "instructions": 586124395,
+          "branches": 51758582,
+          "branch-misses": 22060
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 162861554,
+          "cycles": 423990362,
+          "instructions": 586124392,
+          "branches": 51758579,
+          "branch-misses": 21336
+        },
+        "candidate": {
+          "wall_ns": 109561422,
+          "cycles": 279173112,
+          "instructions": 665816138,
+          "branches": 131450346,
+          "branch-misses": 1344073
+        },
+        "original": {
+          "wall_ns": 155490509,
+          "cycles": 416574757,
+          "instructions": 588220624,
+          "branches": 51758413,
+          "branch-misses": 20520
+        },
+        "control": {
+          "wall_ns": 179934830,
+          "cycles": 425527101,
+          "instructions": 586124396,
+          "branches": 51758583,
+          "branch-misses": 21535
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 160041213,
+          "cycles": 421925217,
+          "instructions": 586124392,
+          "branches": 51758579,
+          "branch-misses": 20102
+        },
+        "control": {
+          "wall_ns": 161642177,
+          "cycles": 423263173,
+          "instructions": 586124393,
+          "branches": 51758580,
+          "branch-misses": 21433
+        },
+        "original": {
+          "wall_ns": 170084870,
+          "cycles": 436766433,
+          "instructions": 588220633,
+          "branches": 51758422,
+          "branch-misses": 22073
+        },
+        "candidate": {
+          "wall_ns": 115538421,
+          "cycles": 262586188,
+          "instructions": 665816134,
+          "branches": 131450342,
+          "branch-misses": 659127
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 166764260,
+          "cycles": 433473187,
+          "instructions": 586124396,
+          "branches": 51758583,
+          "branch-misses": 21025
+        },
+        "legacy": {
+          "wall_ns": 178278381,
+          "cycles": 426115713,
+          "instructions": 586124393,
+          "branches": 51758580,
+          "branch-misses": 21884
+        },
+        "original": {
+          "wall_ns": 194952843,
+          "cycles": 453112998,
+          "instructions": 588220632,
+          "branches": 51758421,
+          "branch-misses": 23360
+        },
+        "candidate": {
+          "wall_ns": 162164761,
+          "cycles": 313538331,
+          "instructions": 665816143,
+          "branches": 131450351,
+          "branch-misses": 1486526
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 174960839,
+          "cycles": 427048852,
+          "instructions": 588220637,
+          "branches": 51758426,
+          "branch-misses": 22600
+        },
+        "control": {
+          "wall_ns": 152256122,
+          "cycles": 418473582,
+          "instructions": 586124393,
+          "branches": 51758580,
+          "branch-misses": 20194
+        },
+        "legacy": {
+          "wall_ns": 144590231,
+          "cycles": 418720699,
+          "instructions": 586124391,
+          "branches": 51758578,
+          "branch-misses": 20428
+        },
+        "candidate": {
+          "wall_ns": 1159379665,
+          "cycles": 297004102,
+          "instructions": 665816137,
+          "branches": 131450345,
+          "branch-misses": 1327724
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 1368187889,
+          "cycles": 500718143,
+          "instructions": 588220646,
+          "branches": 51758435,
+          "branch-misses": 27393
+        },
+        "control": {
+          "wall_ns": 502956554,
+          "cycles": 464243505,
+          "instructions": 586124397,
+          "branches": 51758584,
+          "branch-misses": 23501
+        },
+        "candidate": {
+          "wall_ns": 1175730223,
+          "cycles": 321441241,
+          "instructions": 665816140,
+          "branches": 131450348,
+          "branch-misses": 1541027
+        },
+        "legacy": {
+          "wall_ns": 186360107,
+          "cycles": 470339500,
+          "instructions": 586124399,
+          "branches": 51758586,
+          "branch-misses": 25586
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 144330715,
+          "cycles": 316565993,
+          "instructions": 665816141,
+          "branches": 131450349,
+          "branch-misses": 1629133
+        },
+        "control": {
+          "wall_ns": 181534958,
+          "cycles": 461712473,
+          "instructions": 586124398,
+          "branches": 51758585,
+          "branch-misses": 23350
+        },
+        "legacy": {
+          "wall_ns": 174088014,
+          "cycles": 456776856,
+          "instructions": 586124397,
+          "branches": 51758584,
+          "branch-misses": 24228
+        },
+        "original": {
+          "wall_ns": 165634285,
+          "cycles": 446925300,
+          "instructions": 588220630,
+          "branches": 51758419,
+          "branch-misses": 22341
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 165023458,
+          "cycles": 439271330,
+          "instructions": 586124398,
+          "branches": 51758585,
+          "branch-misses": 22258
+        },
+        "candidate": {
+          "wall_ns": 340108263,
+          "cycles": 300678530,
+          "instructions": 665816136,
+          "branches": 131450344,
+          "branch-misses": 1500816
+        },
+        "legacy": {
+          "wall_ns": 198225050,
+          "cycles": 449435163,
+          "instructions": 586124405,
+          "branches": 51758592,
+          "branch-misses": 23495
+        },
+        "original": {
+          "wall_ns": 212150032,
+          "cycles": 454893398,
+          "instructions": 588220640,
+          "branches": 51758429,
+          "branch-misses": 22460
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7617674071960161,
+          "upper_candidate_over_control": 2.060969192634419,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.6756310726819589,
+          "upper_candidate_over_control": 0.7097320231794226,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7671421007410084,
+          "upper_candidate_over_control": 1.3096174904050402,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.660986796735177,
+          "upper_candidate_over_control": 0.7083196968262929,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7492929068595525,
+          "upper_candidate_over_control": 1.715768329986548,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.6615755611467289,
+          "upper_candidate_over_control": 0.6930429789551334,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 174960839,
+        "cycles": 442928663,
+        "instructions": 588220635,
+        "branches": 51758422,
+        "branch-misses": 22543
+      },
+      "control": {
+        "wall_ns": 166764260,
+        "cycles": 433473187,
+        "instructions": 586124396,
+        "branches": 51758583,
+        "branch-misses": 22060
+      },
+      "legacy": {
+        "wall_ns": 174088014,
+        "cycles": 441884825,
+        "instructions": 586124395,
+        "branches": 51758582,
+        "branch-misses": 23326
+      },
+      "candidate": {
+        "wall_ns": 128711194,
+        "cycles": 286218692,
+        "instructions": 665816139,
+        "branches": 131450347,
+        "branch-misses": 1344073
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 262144,
+    "mode": "sorted",
+    "samples": [
+      {
+        "original": {
+          "wall_ns": 225862544,
+          "cycles": 455276471,
+          "instructions": 559387375,
+          "branches": 49137794,
+          "branch-misses": 413136
+        },
+        "control": {
+          "wall_ns": 197769529,
+          "cycles": 446447960,
+          "instructions": 557291136,
+          "branches": 49137953,
+          "branch-misses": 395674
+        },
+        "candidate": {
+          "wall_ns": 164991777,
+          "cycles": 326659890,
+          "instructions": 576174028,
+          "branches": 105763918,
+          "branch-misses": 2702367
+        },
+        "legacy": {
+          "wall_ns": 189642899,
+          "cycles": 446295780,
+          "instructions": 557291137,
+          "branches": 49137954,
+          "branch-misses": 395919
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 190493279,
+          "cycles": 449622622,
+          "instructions": 557291137,
+          "branches": 49137954,
+          "branch-misses": 394292
+        },
+        "candidate": {
+          "wall_ns": 152504412,
+          "cycles": 318804856,
+          "instructions": 576174026,
+          "branches": 105763916,
+          "branch-misses": 2701883
+        },
+        "control": {
+          "wall_ns": 181887017,
+          "cycles": 438943482,
+          "instructions": 557291130,
+          "branches": 49137947,
+          "branch-misses": 395345
+        },
+        "original": {
+          "wall_ns": 184846392,
+          "cycles": 445591000,
+          "instructions": 559387367,
+          "branches": 49137786,
+          "branch-misses": 409390
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 197022656,
+          "cycles": 450299267,
+          "instructions": 559387374,
+          "branches": 49137793,
+          "branch-misses": 412028
+        },
+        "candidate": {
+          "wall_ns": 661426530,
+          "cycles": 313478201,
+          "instructions": 576174021,
+          "branches": 105763911,
+          "branch-misses": 2703904
+        },
+        "control": {
+          "wall_ns": 848824017,
+          "cycles": 448278999,
+          "instructions": 557291128,
+          "branches": 49137945,
+          "branch-misses": 393847
+        },
+        "legacy": {
+          "wall_ns": 154035587,
+          "cycles": 441993162,
+          "instructions": 557291152,
+          "branches": 49137969,
+          "branch-misses": 395729
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 123703042,
+          "cycles": 321356398,
+          "instructions": 576174039,
+          "branches": 105763929,
+          "branch-misses": 2692717
+        },
+        "original": {
+          "wall_ns": 151644036,
+          "cycles": 439026297,
+          "instructions": 559387388,
+          "branches": 49137807,
+          "branch-misses": 413816
+        },
+        "control": {
+          "wall_ns": 160700728,
+          "cycles": 447169627,
+          "instructions": 557291160,
+          "branches": 49137977,
+          "branch-misses": 394411
+        },
+        "legacy": {
+          "wall_ns": 211281361,
+          "cycles": 466359593,
+          "instructions": 557291162,
+          "branches": 49137979,
+          "branch-misses": 399001
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 162684576,
+          "cycles": 335688968,
+          "instructions": 576174042,
+          "branches": 105763932,
+          "branch-misses": 2681688
+        },
+        "legacy": {
+          "wall_ns": 187871828,
+          "cycles": 444434492,
+          "instructions": 557291136,
+          "branches": 49137953,
+          "branch-misses": 395226
+        },
+        "control": {
+          "wall_ns": 239857459,
+          "cycles": 463885407,
+          "instructions": 557291139,
+          "branches": 49137956,
+          "branch-misses": 399658
+        },
+        "original": {
+          "wall_ns": 235981248,
+          "cycles": 467376216,
+          "instructions": 559387379,
+          "branches": 49137798,
+          "branch-misses": 408784
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 225198261,
+          "cycles": 467581605,
+          "instructions": 557291140,
+          "branches": 49137957,
+          "branch-misses": 399302
+        },
+        "original": {
+          "wall_ns": 192367874,
+          "cycles": 448867264,
+          "instructions": 559387371,
+          "branches": 49137790,
+          "branch-misses": 411467
+        },
+        "candidate": {
+          "wall_ns": 142313048,
+          "cycles": 314650204,
+          "instructions": 576174028,
+          "branches": 105763918,
+          "branch-misses": 2672167
+        },
+        "control": {
+          "wall_ns": 516022094,
+          "cycles": 441148113,
+          "instructions": 557291125,
+          "branches": 49137942,
+          "branch-misses": 395397
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 999367911,
+          "cycles": 474337293,
+          "instructions": 559387399,
+          "branches": 49137790,
+          "branch-misses": 404526
+        },
+        "legacy": {
+          "wall_ns": 160963864,
+          "cycles": 444294487,
+          "instructions": 557291131,
+          "branches": 49137948,
+          "branch-misses": 394801
+        },
+        "candidate": {
+          "wall_ns": 110176199,
+          "cycles": 308075052,
+          "instructions": 576174023,
+          "branches": 105763913,
+          "branch-misses": 2678876
+        },
+        "control": {
+          "wall_ns": 149249226,
+          "cycles": 437009005,
+          "instructions": 557291124,
+          "branches": 49137941,
+          "branch-misses": 395004
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 167119199,
+          "cycles": 455322181,
+          "instructions": 557291129,
+          "branches": 49137946,
+          "branch-misses": 393951
+        },
+        "control": {
+          "wall_ns": 190377065,
+          "cycles": 447942369,
+          "instructions": 557291136,
+          "branches": 49137953,
+          "branch-misses": 397208
+        },
+        "candidate": {
+          "wall_ns": 221516660,
+          "cycles": 320023566,
+          "instructions": 576174024,
+          "branches": 105763914,
+          "branch-misses": 2695257
+        },
+        "original": {
+          "wall_ns": 172387285,
+          "cycles": 441290279,
+          "instructions": 559387369,
+          "branches": 49137788,
+          "branch-misses": 412644
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 183986117,
+          "cycles": 447699915,
+          "instructions": 559387369,
+          "branches": 49137788,
+          "branch-misses": 412678
+        },
+        "candidate": {
+          "wall_ns": 158807147,
+          "cycles": 321885214,
+          "instructions": 576174027,
+          "branches": 105763917,
+          "branch-misses": 2684749
+        },
+        "control": {
+          "wall_ns": 192295270,
+          "cycles": 446168326,
+          "instructions": 557291135,
+          "branches": 49137952,
+          "branch-misses": 398279
+        },
+        "legacy": {
+          "wall_ns": 186874374,
+          "cycles": 447725849,
+          "instructions": 557291136,
+          "branches": 49137953,
+          "branch-misses": 395932
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 165861330,
+          "cycles": 438825746,
+          "instructions": 559387361,
+          "branches": 49137780,
+          "branch-misses": 413950
+        },
+        "candidate": {
+          "wall_ns": 1375259987,
+          "cycles": 329227247,
+          "instructions": 576174022,
+          "branches": 105763912,
+          "branch-misses": 2676249
+        },
+        "legacy": {
+          "wall_ns": 161106079,
+          "cycles": 442244500,
+          "instructions": 557291129,
+          "branches": 49137946,
+          "branch-misses": 394971
+        },
+        "control": {
+          "wall_ns": 146902334,
+          "cycles": 435039126,
+          "instructions": 557291123,
+          "branches": 49137940,
+          "branch-misses": 393269
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 150791507,
+          "cycles": 441658874,
+          "instructions": 559387362,
+          "branches": 49137781,
+          "branch-misses": 412500
+        },
+        "control": {
+          "wall_ns": 170090499,
+          "cycles": 447014493,
+          "instructions": 557291127,
+          "branches": 49137944,
+          "branch-misses": 396983
+        },
+        "candidate": {
+          "wall_ns": 143247617,
+          "cycles": 317966585,
+          "instructions": 576174053,
+          "branches": 105763943,
+          "branch-misses": 2675919
+        },
+        "legacy": {
+          "wall_ns": 204308801,
+          "cycles": 458367662,
+          "instructions": 557291165,
+          "branches": 49137982,
+          "branch-misses": 393545
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 154478917,
+          "cycles": 312906224,
+          "instructions": 576174053,
+          "branches": 105763943,
+          "branch-misses": 2683857
+        },
+        "original": {
+          "wall_ns": 220603654,
+          "cycles": 458476478,
+          "instructions": 559387404,
+          "branches": 49137823,
+          "branch-misses": 413037
+        },
+        "control": {
+          "wall_ns": 231719976,
+          "cycles": 466157880,
+          "instructions": 557291176,
+          "branches": 49137993,
+          "branch-misses": 395908
+        },
+        "legacy": {
+          "wall_ns": 247105199,
+          "cycles": 459975576,
+          "instructions": 557291168,
+          "branches": 49137985,
+          "branch-misses": 396558
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 232362456,
+          "cycles": 443221922,
+          "instructions": 559387400,
+          "branches": 49137819,
+          "branch-misses": 414861
+        },
+        "legacy": {
+          "wall_ns": 187250290,
+          "cycles": 438526701,
+          "instructions": 557291166,
+          "branches": 49137983,
+          "branch-misses": 395272
+        },
+        "control": {
+          "wall_ns": 198300424,
+          "cycles": 444313854,
+          "instructions": 557291158,
+          "branches": 49137975,
+          "branch-misses": 395918
+        },
+        "candidate": {
+          "wall_ns": 213559963,
+          "cycles": 337894086,
+          "instructions": 576174051,
+          "branches": 105763941,
+          "branch-misses": 2697052
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 1156327098,
+          "cycles": 329786698,
+          "instructions": 576174050,
+          "branches": 105763940,
+          "branch-misses": 2694580
+        },
+        "legacy": {
+          "wall_ns": 239542012,
+          "cycles": 440358050,
+          "instructions": 557291146,
+          "branches": 49137963,
+          "branch-misses": 395996
+        },
+        "control": {
+          "wall_ns": 177586262,
+          "cycles": 447900172,
+          "instructions": 557291145,
+          "branches": 49137962,
+          "branch-misses": 395184
+        },
+        "original": {
+          "wall_ns": 163383216,
+          "cycles": 434616620,
+          "instructions": 559387369,
+          "branches": 49137788,
+          "branch-misses": 418544
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 164344293,
+          "cycles": 439182593,
+          "instructions": 559387364,
+          "branches": 49137783,
+          "branch-misses": 414135
+        },
+        "control": {
+          "wall_ns": 171987802,
+          "cycles": 442363639,
+          "instructions": 557291131,
+          "branches": 49137948,
+          "branch-misses": 396939
+        },
+        "candidate": {
+          "wall_ns": 127644510,
+          "cycles": 310988552,
+          "instructions": 576174022,
+          "branches": 105763912,
+          "branch-misses": 2688292
+        },
+        "legacy": {
+          "wall_ns": 165505363,
+          "cycles": 434633485,
+          "instructions": 557291127,
+          "branches": 49137944,
+          "branch-misses": 397841
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8258505110396112,
+          "upper_candidate_over_control": 1.1635679959663208,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7186454056728678,
+          "upper_candidate_over_control": 0.7362950912195676,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8250332091956656,
+          "upper_candidate_over_control": 3.3571089915669394,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7182414434199621,
+          "upper_candidate_over_control": 0.7502459689318229,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8498069778149464,
+          "upper_candidate_over_control": 4.293985194473275,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7092376714189981,
+          "upper_candidate_over_control": 0.7489058006320084,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 184846392,
+        "cycles": 445591000,
+        "instructions": 559387371,
+        "branches": 49137790,
+        "branch-misses": 412678
+      },
+      "control": {
+        "wall_ns": 190377065,
+        "cycles": 446447960,
+        "instructions": 557291135,
+        "branches": 49137952,
+        "branch-misses": 395674
+      },
+      "legacy": {
+        "wall_ns": 187871828,
+        "cycles": 446295780,
+        "instructions": 557291137,
+        "branches": 49137954,
+        "branch-misses": 395729
+      },
+      "candidate": {
+        "wall_ns": 158807147,
+        "cycles": 320023566,
+        "instructions": 576174028,
+        "branches": 105763918,
+        "branch-misses": 2688292
+      }
+    }
+  },
+  {
+    "cpu": 3,
+    "size": 262144,
+    "mode": "uniform",
+    "samples": [
+      {
+        "candidate": {
+          "wall_ns": 1244992958,
+          "cycles": 1579904716,
+          "instructions": 576182980,
+          "branches": 105766952,
+          "branch-misses": 21661127
+        },
+        "legacy": {
+          "wall_ns": 405046499,
+          "cycles": 1373935680,
+          "instructions": 557291003,
+          "branches": 49137947,
+          "branch-misses": 593548
+        },
+        "control": {
+          "wall_ns": 375250038,
+          "cycles": 1296353169,
+          "instructions": 557291004,
+          "branches": 49137945,
+          "branch-misses": 590261
+        },
+        "original": {
+          "wall_ns": 355569692,
+          "cycles": 1252720266,
+          "instructions": 559387238,
+          "branches": 49137781,
+          "branch-misses": 594124
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 404546913,
+          "cycles": 1340843589,
+          "instructions": 557291011,
+          "branches": 49137952,
+          "branch-misses": 590478
+        },
+        "legacy": {
+          "wall_ns": 485541034,
+          "cycles": 1557065056,
+          "instructions": 557291024,
+          "branches": 49137968,
+          "branch-misses": 592552
+        },
+        "candidate": {
+          "wall_ns": 417935137,
+          "cycles": 1444089250,
+          "instructions": 576182932,
+          "branches": 105766932,
+          "branch-misses": 21734189
+        },
+        "original": {
+          "wall_ns": 905430815,
+          "cycles": 1478538938,
+          "instructions": 559387257,
+          "branches": 49137800,
+          "branch-misses": 595647
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 1126172502,
+          "cycles": 1400606579,
+          "instructions": 559387247,
+          "branches": 49137790,
+          "branch-misses": 592459
+        },
+        "candidate": {
+          "wall_ns": 434885459,
+          "cycles": 1468313858,
+          "instructions": 576182941,
+          "branches": 105766941,
+          "branch-misses": 21716413
+        },
+        "control": {
+          "wall_ns": 436901603,
+          "cycles": 1494491729,
+          "instructions": 557291019,
+          "branches": 49137960,
+          "branch-misses": 591733
+        },
+        "legacy": {
+          "wall_ns": 418274545,
+          "cycles": 1370035412,
+          "instructions": 557291034,
+          "branches": 49137950,
+          "branch-misses": 595121
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 411155437,
+          "cycles": 1371982554,
+          "instructions": 576182933,
+          "branches": 105766933,
+          "branch-misses": 21757258
+        },
+        "original": {
+          "wall_ns": 501356288,
+          "cycles": 1607038172,
+          "instructions": 559387265,
+          "branches": 49137808,
+          "branch-misses": 597501
+        },
+        "legacy": {
+          "wall_ns": 447103920,
+          "cycles": 1501107530,
+          "instructions": 557291014,
+          "branches": 49137958,
+          "branch-misses": 595431
+        },
+        "control": {
+          "wall_ns": 476834709,
+          "cycles": 1564026180,
+          "instructions": 557291026,
+          "branches": 49137967,
+          "branch-misses": 592908
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 475710428,
+          "cycles": 1600558308,
+          "instructions": 557291023,
+          "branches": 49137967,
+          "branch-misses": 594666
+        },
+        "candidate": {
+          "wall_ns": 471649098,
+          "cycles": 1473091169,
+          "instructions": 576182942,
+          "branches": 105766942,
+          "branch-misses": 21722979
+        },
+        "original": {
+          "wall_ns": 814903401,
+          "cycles": 1347072404,
+          "instructions": 559387244,
+          "branches": 49137787,
+          "branch-misses": 593132
+        },
+        "control": {
+          "wall_ns": 1244370223,
+          "cycles": 1493086277,
+          "instructions": 557291025,
+          "branches": 49137966,
+          "branch-misses": 594749
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 442756094,
+          "cycles": 1489661685,
+          "instructions": 559387258,
+          "branches": 49137801,
+          "branch-misses": 594562
+        },
+        "candidate": {
+          "wall_ns": 459602105,
+          "cycles": 1494912465,
+          "instructions": 576182941,
+          "branches": 105766941,
+          "branch-misses": 21705154
+        },
+        "legacy": {
+          "wall_ns": 371959610,
+          "cycles": 1284556661,
+          "instructions": 557291001,
+          "branches": 49137945,
+          "branch-misses": 590064
+        },
+        "control": {
+          "wall_ns": 387683040,
+          "cycles": 1340667284,
+          "instructions": 557291015,
+          "branches": 49137956,
+          "branch-misses": 592378
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 419052801,
+          "cycles": 1426465767,
+          "instructions": 576182937,
+          "branches": 105766937,
+          "branch-misses": 21741658
+        },
+        "legacy": {
+          "wall_ns": 463665235,
+          "cycles": 1486121651,
+          "instructions": 557291025,
+          "branches": 49137969,
+          "branch-misses": 593915
+        },
+        "original": {
+          "wall_ns": 452929754,
+          "cycles": 1520558240,
+          "instructions": 559387264,
+          "branches": 49137807,
+          "branch-misses": 594691
+        },
+        "control": {
+          "wall_ns": 447402373,
+          "cycles": 1477926448,
+          "instructions": 557291024,
+          "branches": 49137965,
+          "branch-misses": 594716
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 437232446,
+          "cycles": 1484644351,
+          "instructions": 557291022,
+          "branches": 49137963,
+          "branch-misses": 592083
+        },
+        "candidate": {
+          "wall_ns": 414769645,
+          "cycles": 1391155036,
+          "instructions": 576182934,
+          "branches": 105766934,
+          "branch-misses": 21748360
+        },
+        "original": {
+          "wall_ns": 574675710,
+          "cycles": 1344320809,
+          "instructions": 559387248,
+          "branches": 49137791,
+          "branch-misses": 595316
+        },
+        "legacy": {
+          "wall_ns": 1425687680,
+          "cycles": 1668217925,
+          "instructions": 557291037,
+          "branches": 49137981,
+          "branch-misses": 596611
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 466652301,
+          "cycles": 1510103935,
+          "instructions": 557291027,
+          "branches": 49137968,
+          "branch-misses": 593292
+        },
+        "candidate": {
+          "wall_ns": 456580978,
+          "cycles": 1483590283,
+          "instructions": 576182939,
+          "branches": 105766939,
+          "branch-misses": 21722137
+        },
+        "legacy": {
+          "wall_ns": 362483580,
+          "cycles": 1276484461,
+          "instructions": 557290997,
+          "branches": 49137941,
+          "branch-misses": 589459
+        },
+        "original": {
+          "wall_ns": 383004137,
+          "cycles": 1343126817,
+          "instructions": 559387236,
+          "branches": 49137779,
+          "branch-misses": 594296
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 417151899,
+          "cycles": 1425260042,
+          "instructions": 559387252,
+          "branches": 49137795,
+          "branch-misses": 595368
+        },
+        "legacy": {
+          "wall_ns": 450735447,
+          "cycles": 1420941544,
+          "instructions": 557291009,
+          "branches": 49137953,
+          "branch-misses": 593518
+        },
+        "candidate": {
+          "wall_ns": 410377747,
+          "cycles": 1369368568,
+          "instructions": 576182930,
+          "branches": 105766930,
+          "branch-misses": 21764761
+        },
+        "control": {
+          "wall_ns": 463302528,
+          "cycles": 1306395320,
+          "instructions": 557291009,
+          "branches": 49137950,
+          "branch-misses": 593754
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 492342574,
+          "cycles": 1548638643,
+          "instructions": 557291046,
+          "branches": 49137963,
+          "branch-misses": 593004
+        },
+        "original": {
+          "wall_ns": 1887412201,
+          "cycles": 1533023515,
+          "instructions": 559387270,
+          "branches": 49137813,
+          "branch-misses": 595046
+        },
+        "candidate": {
+          "wall_ns": 1101597576,
+          "cycles": 1423344636,
+          "instructions": 576182940,
+          "branches": 105766940,
+          "branch-misses": 21749366
+        },
+        "control": {
+          "wall_ns": 416973595,
+          "cycles": 1407187093,
+          "instructions": 557291019,
+          "branches": 49137960,
+          "branch-misses": 591757
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 353911460,
+          "cycles": 1234661466,
+          "instructions": 559387239,
+          "branches": 49137782,
+          "branch-misses": 591421
+        },
+        "control": {
+          "wall_ns": 1713418511,
+          "cycles": 1586068351,
+          "instructions": 557291035,
+          "branches": 49137976,
+          "branch-misses": 593188
+        },
+        "candidate": {
+          "wall_ns": 1100850853,
+          "cycles": 1461778005,
+          "instructions": 576182940,
+          "branches": 105766940,
+          "branch-misses": 21724869
+        },
+        "legacy": {
+          "wall_ns": 458561776,
+          "cycles": 1538191276,
+          "instructions": 557291021,
+          "branches": 49137966,
+          "branch-misses": 595106
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 1335916872,
+          "cycles": 1528761632,
+          "instructions": 557291025,
+          "branches": 49137966,
+          "branch-misses": 594898
+        },
+        "legacy": {
+          "wall_ns": 424065848,
+          "cycles": 1217783186,
+          "instructions": 557290994,
+          "branches": 49137938,
+          "branch-misses": 589050
+        },
+        "candidate": {
+          "wall_ns": 418805893,
+          "cycles": 1386732941,
+          "instructions": 576182936,
+          "branches": 105766936,
+          "branch-misses": 21756940
+        },
+        "original": {
+          "wall_ns": 417197713,
+          "cycles": 1415113486,
+          "instructions": 559387331,
+          "branches": 49137799,
+          "branch-misses": 592627
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 1550940715,
+          "cycles": 1519730946,
+          "instructions": 557291027,
+          "branches": 49137968,
+          "branch-misses": 591739
+        },
+        "legacy": {
+          "wall_ns": 463766952,
+          "cycles": 1332001583,
+          "instructions": 557291004,
+          "branches": 49137948,
+          "branch-misses": 592827
+        },
+        "candidate": {
+          "wall_ns": 394030668,
+          "cycles": 1353858869,
+          "instructions": 576182928,
+          "branches": 105766928,
+          "branch-misses": 21774014
+        },
+        "original": {
+          "wall_ns": 354189391,
+          "cycles": 1236790349,
+          "instructions": 559387240,
+          "branches": 49137783,
+          "branch-misses": 590282
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 1590973628,
+          "cycles": 1369529536,
+          "instructions": 576182935,
+          "branches": 105766935,
+          "branch-misses": 21760118
+        },
+        "original": {
+          "wall_ns": 429563144,
+          "cycles": 1422750236,
+          "instructions": 559387257,
+          "branches": 49137800,
+          "branch-misses": 595253
+        },
+        "legacy": {
+          "wall_ns": 404734420,
+          "cycles": 1372202392,
+          "instructions": 557291009,
+          "branches": 49137953,
+          "branch-misses": 594362
+        },
+        "control": {
+          "wall_ns": 560720805,
+          "cycles": 1558908305,
+          "instructions": 557291032,
+          "branches": 49137973,
+          "branch-misses": 595426
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.9486250363954005,
+          "upper_candidate_over_control": 2.6418880936573452,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.9824424985688154,
+          "upper_candidate_over_control": 1.077000525525129,
+          "passed": false
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.9837609465131549,
+          "upper_candidate_over_control": 3.110526155327098,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 1.0035248137566215,
+          "upper_candidate_over_control": 1.1045794516363976,
+          "passed": false
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.9914626004372559,
+          "upper_candidate_over_control": 2.4006598687806897,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.9637050685035077,
+          "upper_candidate_over_control": 1.1499117018345428,
+          "passed": false
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 442756094,
+        "cycles": 1415113486,
+        "instructions": 559387252,
+        "branches": 49137795,
+        "branch-misses": 594562
+      },
+      "control": {
+        "wall_ns": 463302528,
+        "cycles": 1493086277,
+        "instructions": 557291024,
+        "branches": 49137965,
+        "branch-misses": 592908
+      },
+      "legacy": {
+        "wall_ns": 450735447,
+        "cycles": 1420941544,
+        "instructions": 557291014,
+        "branches": 49137953,
+        "branch-misses": 593548
+      },
+      "candidate": {
+        "wall_ns": 434885459,
+        "cycles": 1426465767,
+        "instructions": 576182937,
+        "branches": 105766937,
+        "branch-misses": 21741658
+      }
+    }
+  },
+  {
+    "cpu": 0,
+    "size": 65536,
+    "mode": "single",
+    "samples": [
+      {
+        "candidate": {
+          "wall_ns": 94268564,
+          "cycles": 244928963,
+          "instructions": 600541537,
+          "branches": 118080257,
+          "branch-misses": 1107324
+        },
+        "legacy": {
+          "wall_ns": 123795431,
+          "cycles": 332079468,
+          "instructions": 529238432,
+          "branches": 46777103,
+          "branch-misses": 20251
+        },
+        "control": {
+          "wall_ns": 114549352,
+          "cycles": 325370761,
+          "instructions": 529238416,
+          "branches": 46777108,
+          "branch-misses": 20379
+        },
+        "original": {
+          "wall_ns": 126172143,
+          "cycles": 352162425,
+          "instructions": 531334650,
+          "branches": 46776951,
+          "branch-misses": 22703
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 105255958,
+          "cycles": 310992759,
+          "instructions": 529238412,
+          "branches": 46777104,
+          "branch-misses": 19541
+        },
+        "legacy": {
+          "wall_ns": 100060576,
+          "cycles": 316705013,
+          "instructions": 529238399,
+          "branches": 46777098,
+          "branch-misses": 19562
+        },
+        "candidate": {
+          "wall_ns": 72915666,
+          "cycles": 204610136,
+          "instructions": 600541530,
+          "branches": 118080250,
+          "branch-misses": 318173
+        },
+        "original": {
+          "wall_ns": 171066169,
+          "cycles": 322728411,
+          "instructions": 531334632,
+          "branches": 46776933,
+          "branch-misses": 18789
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 1143940398,
+          "cycles": 308340073,
+          "instructions": 531334636,
+          "branches": 46776937,
+          "branch-misses": 19512
+        },
+        "legacy": {
+          "wall_ns": 118257916,
+          "cycles": 326993438,
+          "instructions": 529238474,
+          "branches": 46777098,
+          "branch-misses": 20228
+        },
+        "candidate": {
+          "wall_ns": 81867603,
+          "cycles": 222911000,
+          "instructions": 600541508,
+          "branches": 118080228,
+          "branch-misses": 651064
+        },
+        "control": {
+          "wall_ns": 112765187,
+          "cycles": 315705762,
+          "instructions": 529238375,
+          "branches": 46777067,
+          "branch-misses": 19714
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 87232479,
+          "cycles": 235364540,
+          "instructions": 600541509,
+          "branches": 118080229,
+          "branch-misses": 930130
+        },
+        "original": {
+          "wall_ns": 104633275,
+          "cycles": 308195769,
+          "instructions": 531334604,
+          "branches": 46776905,
+          "branch-misses": 18822
+        },
+        "legacy": {
+          "wall_ns": 106993421,
+          "cycles": 313752187,
+          "instructions": 529238367,
+          "branches": 46777066,
+          "branch-misses": 19474
+        },
+        "control": {
+          "wall_ns": 565738591,
+          "cycles": 346913931,
+          "instructions": 529238377,
+          "branches": 46777069,
+          "branch-misses": 21157
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 647885388,
+          "cycles": 239011784,
+          "instructions": 600541509,
+          "branches": 118080229,
+          "branch-misses": 780277
+        },
+        "legacy": {
+          "wall_ns": 112151502,
+          "cycles": 325258999,
+          "instructions": 529238425,
+          "branches": 46777068,
+          "branch-misses": 19440
+        },
+        "control": {
+          "wall_ns": 107362113,
+          "cycles": 314417246,
+          "instructions": 529238374,
+          "branches": 46777066,
+          "branch-misses": 19823
+        },
+        "original": {
+          "wall_ns": 234344870,
+          "cycles": 311465847,
+          "instructions": 531334601,
+          "branches": 46776902,
+          "branch-misses": 19531
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 105155164,
+          "cycles": 313472228,
+          "instructions": 529238365,
+          "branches": 46777064,
+          "branch-misses": 19441
+        },
+        "original": {
+          "wall_ns": 111517016,
+          "cycles": 314511712,
+          "instructions": 531334600,
+          "branches": 46776901,
+          "branch-misses": 19489
+        },
+        "candidate": {
+          "wall_ns": 84823335,
+          "cycles": 232577438,
+          "instructions": 600541509,
+          "branches": 118080229,
+          "branch-misses": 899895
+        },
+        "control": {
+          "wall_ns": 123597936,
+          "cycles": 332705602,
+          "instructions": 529238378,
+          "branches": 46777070,
+          "branch-misses": 20440
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 87469073,
+          "cycles": 220402258,
+          "instructions": 600541506,
+          "branches": 118080226,
+          "branch-misses": 591222
+        },
+        "control": {
+          "wall_ns": 108499986,
+          "cycles": 309483462,
+          "instructions": 529238377,
+          "branches": 46777069,
+          "branch-misses": 18959
+        },
+        "legacy": {
+          "wall_ns": 109453064,
+          "cycles": 314704574,
+          "instructions": 529238369,
+          "branches": 46777068,
+          "branch-misses": 19602
+        },
+        "original": {
+          "wall_ns": 112992382,
+          "cycles": 329402122,
+          "instructions": 531334604,
+          "branches": 46776905,
+          "branch-misses": 19834
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 110187247,
+          "cycles": 323023000,
+          "instructions": 529238369,
+          "branches": 46777068,
+          "branch-misses": 19837
+        },
+        "original": {
+          "wall_ns": 113103979,
+          "cycles": 328665926,
+          "instructions": 531334607,
+          "branches": 46776908,
+          "branch-misses": 18982
+        },
+        "candidate": {
+          "wall_ns": 186553277,
+          "cycles": 270356913,
+          "instructions": 600541518,
+          "branches": 118080238,
+          "branch-misses": 413608
+        },
+        "control": {
+          "wall_ns": 114109456,
+          "cycles": 312368573,
+          "instructions": 529238378,
+          "branches": 46777070,
+          "branch-misses": 19193
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 85326523,
+          "cycles": 231025963,
+          "instructions": 600541508,
+          "branches": 118080228,
+          "branch-misses": 830291
+        },
+        "legacy": {
+          "wall_ns": 109367665,
+          "cycles": 324031379,
+          "instructions": 529238367,
+          "branches": 46777066,
+          "branch-misses": 19531
+        },
+        "control": {
+          "wall_ns": 100000883,
+          "cycles": 308994037,
+          "instructions": 529238377,
+          "branches": 46777069,
+          "branch-misses": 19735
+        },
+        "original": {
+          "wall_ns": 102236931,
+          "cycles": 315143568,
+          "instructions": 531334602,
+          "branches": 46776903,
+          "branch-misses": 19200
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 122275866,
+          "cycles": 350586034,
+          "instructions": 529238378,
+          "branches": 46777070,
+          "branch-misses": 20155
+        },
+        "original": {
+          "wall_ns": 103124211,
+          "cycles": 307410365,
+          "instructions": 531334603,
+          "branches": 46776904,
+          "branch-misses": 19401
+        },
+        "legacy": {
+          "wall_ns": 113131423,
+          "cycles": 325801644,
+          "instructions": 529238373,
+          "branches": 46777072,
+          "branch-misses": 19591
+        },
+        "candidate": {
+          "wall_ns": 72079618,
+          "cycles": 197835034,
+          "instructions": 600541511,
+          "branches": 118080231,
+          "branch-misses": 152484
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 103517104,
+          "cycles": 315687783,
+          "instructions": 531334615,
+          "branches": 46776916,
+          "branch-misses": 18969
+        },
+        "candidate": {
+          "wall_ns": 82495083,
+          "cycles": 204191604,
+          "instructions": 600541508,
+          "branches": 118080228,
+          "branch-misses": 215198
+        },
+        "legacy": {
+          "wall_ns": 111045990,
+          "cycles": 326854190,
+          "instructions": 529238377,
+          "branches": 46777076,
+          "branch-misses": 19430
+        },
+        "control": {
+          "wall_ns": 633076836,
+          "cycles": 333109598,
+          "instructions": 529238385,
+          "branches": 46777077,
+          "branch-misses": 20293
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 465733418,
+          "cycles": 231338671,
+          "instructions": 600541507,
+          "branches": 118080227,
+          "branch-misses": 282810
+        },
+        "control": {
+          "wall_ns": 153763029,
+          "cycles": 347794306,
+          "instructions": 529238383,
+          "branches": 46777075,
+          "branch-misses": 23047
+        },
+        "original": {
+          "wall_ns": 129551326,
+          "cycles": 314668206,
+          "instructions": 531334612,
+          "branches": 46776913,
+          "branch-misses": 20568
+        },
+        "legacy": {
+          "wall_ns": 116908003,
+          "cycles": 332752721,
+          "instructions": 529238383,
+          "branches": 46777082,
+          "branch-misses": 19930
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 114359671,
+          "cycles": 311116784,
+          "instructions": 531334619,
+          "branches": 46776920,
+          "branch-misses": 19626
+        },
+        "candidate": {
+          "wall_ns": 93282541,
+          "cycles": 230607908,
+          "instructions": 600541512,
+          "branches": 118080232,
+          "branch-misses": 608789
+        },
+        "legacy": {
+          "wall_ns": 125820527,
+          "cycles": 323257402,
+          "instructions": 529238368,
+          "branches": 46777067,
+          "branch-misses": 21571
+        },
+        "control": {
+          "wall_ns": 126863222,
+          "cycles": 335934523,
+          "instructions": 529238384,
+          "branches": 46777076,
+          "branch-misses": 22799
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 169627383,
+          "cycles": 313949910,
+          "instructions": 529238390,
+          "branches": 46777082,
+          "branch-misses": 20881
+        },
+        "legacy": {
+          "wall_ns": 155904527,
+          "cycles": 323877688,
+          "instructions": 529238371,
+          "branches": 46777070,
+          "branch-misses": 19493
+        },
+        "candidate": {
+          "wall_ns": 85008473,
+          "cycles": 228230273,
+          "instructions": 600541544,
+          "branches": 118080237,
+          "branch-misses": 679011
+        },
+        "original": {
+          "wall_ns": 97828207,
+          "cycles": 305750456,
+          "instructions": 531334613,
+          "branches": 46776914,
+          "branch-misses": 18739
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 108118179,
+          "cycles": 333750121,
+          "instructions": 529238385,
+          "branches": 46777077,
+          "branch-misses": 19872
+        },
+        "candidate": {
+          "wall_ns": 81628101,
+          "cycles": 224228277,
+          "instructions": 600541517,
+          "branches": 118080237,
+          "branch-misses": 575068
+        },
+        "original": {
+          "wall_ns": 111707408,
+          "cycles": 328118687,
+          "instructions": 531334638,
+          "branches": 46776911,
+          "branch-misses": 19809
+        },
+        "legacy": {
+          "wall_ns": 126301142,
+          "cycles": 318007057,
+          "instructions": 529238376,
+          "branches": 46777075,
+          "branch-misses": 19249
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7353001092783218,
+          "upper_candidate_over_control": 1.634862556876969,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.6990487584275783,
+          "upper_candidate_over_control": 0.7527688174783475,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7969222458155321,
+          "upper_candidate_over_control": 1.6493962338849282,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7330816378901949,
+          "upper_candidate_over_control": 0.7636851757040182,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.7614866173857419,
+          "upper_candidate_over_control": 1.6930568834340693,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7051047203647434,
+          "upper_candidate_over_control": 0.7419395315619475,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 112992382,
+        "cycles": 314668206,
+        "instructions": 531334612,
+        "branches": 46776911,
+        "branch-misses": 19489
+      },
+      "control": {
+        "wall_ns": 114549352,
+        "cycles": 325370761,
+        "instructions": 529238378,
+        "branches": 46777070,
+        "branch-misses": 20155
+      },
+      "legacy": {
+        "wall_ns": 112151502,
+        "cycles": 323877688,
+        "instructions": 529238373,
+        "branches": 46777070,
+        "branch-misses": 19562
+      },
+      "candidate": {
+        "wall_ns": 85326523,
+        "cycles": 230607908,
+        "instructions": 600541509,
+        "branches": 118080229,
+        "branch-misses": 608789
+      }
+    }
+  },
+  {
+    "cpu": 0,
+    "size": 65536,
+    "mode": "sorted",
+    "samples": [
+      {
+        "legacy": {
+          "wall_ns": 102272139,
+          "cycles": 296595303,
+          "instructions": 500401849,
+          "branches": 44155244,
+          "branch-misses": 138064
+        },
+        "control": {
+          "wall_ns": 101201690,
+          "cycles": 302391679,
+          "instructions": 500401853,
+          "branches": 44155241,
+          "branch-misses": 137970
+        },
+        "original": {
+          "wall_ns": 101416239,
+          "cycles": 294296440,
+          "instructions": 502498081,
+          "branches": 44155078,
+          "branch-misses": 140203
+        },
+        "candidate": {
+          "wall_ns": 80687440,
+          "cycles": 225415331,
+          "instructions": 517169178,
+          "branches": 94483660,
+          "branch-misses": 837061
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 95346665,
+          "cycles": 294949707,
+          "instructions": 500401855,
+          "branches": 44155243,
+          "branch-misses": 137803
+        },
+        "candidate": {
+          "wall_ns": 82341734,
+          "cycles": 219131816,
+          "instructions": 517169181,
+          "branches": 94483663,
+          "branch-misses": 837025
+        },
+        "legacy": {
+          "wall_ns": 122017846,
+          "cycles": 318098814,
+          "instructions": 500401841,
+          "branches": 44155236,
+          "branch-misses": 139343
+        },
+        "original": {
+          "wall_ns": 1060485332,
+          "cycles": 304115040,
+          "instructions": 502498079,
+          "branches": 44155076,
+          "branch-misses": 141559
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 115170944,
+          "cycles": 299704972,
+          "instructions": 500401849,
+          "branches": 44155237,
+          "branch-misses": 138654
+        },
+        "legacy": {
+          "wall_ns": 110772138,
+          "cycles": 301403530,
+          "instructions": 500401842,
+          "branches": 44155237,
+          "branch-misses": 138685
+        },
+        "candidate": {
+          "wall_ns": 82698651,
+          "cycles": 220508750,
+          "instructions": 517169176,
+          "branches": 94483658,
+          "branch-misses": 833045
+        },
+        "original": {
+          "wall_ns": 110568971,
+          "cycles": 301872964,
+          "instructions": 502498080,
+          "branches": 44155077,
+          "branch-misses": 141588
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 128216908,
+          "cycles": 318101060,
+          "instructions": 500401843,
+          "branches": 44155238,
+          "branch-misses": 140003
+        },
+        "original": {
+          "wall_ns": 108679161,
+          "cycles": 298779207,
+          "instructions": 502498079,
+          "branches": 44155076,
+          "branch-misses": 141326
+        },
+        "control": {
+          "wall_ns": 108655300,
+          "cycles": 300274268,
+          "instructions": 500401853,
+          "branches": 44155241,
+          "branch-misses": 138095
+        },
+        "candidate": {
+          "wall_ns": 98345661,
+          "cycles": 226862578,
+          "instructions": 517169173,
+          "branches": 94483655,
+          "branch-misses": 835401
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 89573906,
+          "cycles": 227342728,
+          "instructions": 517169179,
+          "branches": 94483661,
+          "branch-misses": 837234
+        },
+        "legacy": {
+          "wall_ns": 108463414,
+          "cycles": 305208156,
+          "instructions": 500401842,
+          "branches": 44155237,
+          "branch-misses": 139376
+        },
+        "control": {
+          "wall_ns": 107841547,
+          "cycles": 302743928,
+          "instructions": 500401851,
+          "branches": 44155239,
+          "branch-misses": 138527
+        },
+        "original": {
+          "wall_ns": 124750709,
+          "cycles": 316417703,
+          "instructions": 502498086,
+          "branches": 44155083,
+          "branch-misses": 140685
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 104724386,
+          "cycles": 295699072,
+          "instructions": 502498082,
+          "branches": 44155079,
+          "branch-misses": 141141
+        },
+        "control": {
+          "wall_ns": 101895760,
+          "cycles": 299001649,
+          "instructions": 500401854,
+          "branches": 44155242,
+          "branch-misses": 138077
+        },
+        "legacy": {
+          "wall_ns": 103527622,
+          "cycles": 298074616,
+          "instructions": 500401854,
+          "branches": 44155249,
+          "branch-misses": 138364
+        },
+        "candidate": {
+          "wall_ns": 95806605,
+          "cycles": 224721244,
+          "instructions": 517169173,
+          "branches": 94483655,
+          "branch-misses": 832820
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 84867491,
+          "cycles": 222030951,
+          "instructions": 517169179,
+          "branches": 94483661,
+          "branch-misses": 839440
+        },
+        "control": {
+          "wall_ns": 113776651,
+          "cycles": 298310670,
+          "instructions": 500401855,
+          "branches": 44155243,
+          "branch-misses": 138110
+        },
+        "legacy": {
+          "wall_ns": 196327487,
+          "cycles": 299594226,
+          "instructions": 500401844,
+          "branches": 44155239,
+          "branch-misses": 139084
+        },
+        "original": {
+          "wall_ns": 97427684,
+          "cycles": 293387109,
+          "instructions": 502498077,
+          "branches": 44155074,
+          "branch-misses": 140505
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 86110481,
+          "cycles": 217697459,
+          "instructions": 517169178,
+          "branches": 94483660,
+          "branch-misses": 836571
+        },
+        "legacy": {
+          "wall_ns": 102824359,
+          "cycles": 293872418,
+          "instructions": 500401845,
+          "branches": 44155240,
+          "branch-misses": 137989
+        },
+        "original": {
+          "wall_ns": 109255062,
+          "cycles": 299517033,
+          "instructions": 502498083,
+          "branches": 44155080,
+          "branch-misses": 141257
+        },
+        "control": {
+          "wall_ns": 122198636,
+          "cycles": 302236168,
+          "instructions": 500401850,
+          "branches": 44155238,
+          "branch-misses": 139026
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 108678993,
+          "cycles": 300065500,
+          "instructions": 500401849,
+          "branches": 44155244,
+          "branch-misses": 138605
+        },
+        "original": {
+          "wall_ns": 100557823,
+          "cycles": 294754532,
+          "instructions": 502498080,
+          "branches": 44155077,
+          "branch-misses": 140271
+        },
+        "candidate": {
+          "wall_ns": 1020954869,
+          "cycles": 220941992,
+          "instructions": 517169177,
+          "branches": 94483659,
+          "branch-misses": 837467
+        },
+        "control": {
+          "wall_ns": 100141197,
+          "cycles": 295415346,
+          "instructions": 500401852,
+          "branches": 44155240,
+          "branch-misses": 137902
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 101798717,
+          "cycles": 297522511,
+          "instructions": 502498084,
+          "branches": 44155081,
+          "branch-misses": 140836
+        },
+        "candidate": {
+          "wall_ns": 77920622,
+          "cycles": 218923916,
+          "instructions": 517169178,
+          "branches": 94483660,
+          "branch-misses": 840481
+        },
+        "legacy": {
+          "wall_ns": 106467668,
+          "cycles": 296546798,
+          "instructions": 500401849,
+          "branches": 44155244,
+          "branch-misses": 138753
+        },
+        "control": {
+          "wall_ns": 103296695,
+          "cycles": 296927445,
+          "instructions": 500401852,
+          "branches": 44155240,
+          "branch-misses": 138185
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 109095720,
+          "cycles": 297333825,
+          "instructions": 500401851,
+          "branches": 44155246,
+          "branch-misses": 138724
+        },
+        "original": {
+          "wall_ns": 118391391,
+          "cycles": 313501398,
+          "instructions": 502498077,
+          "branches": 44155074,
+          "branch-misses": 141760
+        },
+        "candidate": {
+          "wall_ns": 90552899,
+          "cycles": 221818277,
+          "instructions": 517169175,
+          "branches": 94483657,
+          "branch-misses": 839800
+        },
+        "control": {
+          "wall_ns": 100464075,
+          "cycles": 295284124,
+          "instructions": 500401856,
+          "branches": 44155244,
+          "branch-misses": 138022
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 111283882,
+          "cycles": 300380146,
+          "instructions": 502498079,
+          "branches": 44155076,
+          "branch-misses": 141689
+        },
+        "legacy": {
+          "wall_ns": 112602949,
+          "cycles": 306954066,
+          "instructions": 500401848,
+          "branches": 44155243,
+          "branch-misses": 140097
+        },
+        "candidate": {
+          "wall_ns": 107632885,
+          "cycles": 233758771,
+          "instructions": 517169178,
+          "branches": 94483660,
+          "branch-misses": 830519
+        },
+        "control": {
+          "wall_ns": 117227972,
+          "cycles": 304788682,
+          "instructions": 500401855,
+          "branches": 44155243,
+          "branch-misses": 139500
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 102087550,
+          "cycles": 297644354,
+          "instructions": 500401844,
+          "branches": 44155239,
+          "branch-misses": 137483
+        },
+        "original": {
+          "wall_ns": 101558306,
+          "cycles": 297324308,
+          "instructions": 502498076,
+          "branches": 44155073,
+          "branch-misses": 140667
+        },
+        "control": {
+          "wall_ns": 116654498,
+          "cycles": 296268214,
+          "instructions": 500401855,
+          "branches": 44155243,
+          "branch-misses": 137759
+        },
+        "candidate": {
+          "wall_ns": 89988511,
+          "cycles": 221975014,
+          "instructions": 517169179,
+          "branches": 94483661,
+          "branch-misses": 833686
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 123783972,
+          "cycles": 301271785,
+          "instructions": 500401848,
+          "branches": 44155243,
+          "branch-misses": 140274
+        },
+        "candidate": {
+          "wall_ns": 106510798,
+          "cycles": 226620116,
+          "instructions": 517169178,
+          "branches": 94483660,
+          "branch-misses": 833864
+        },
+        "original": {
+          "wall_ns": 123624729,
+          "cycles": 314113915,
+          "instructions": 502498075,
+          "branches": 44155072,
+          "branch-misses": 142702
+        },
+        "control": {
+          "wall_ns": 108404138,
+          "cycles": 298358981,
+          "instructions": 500401854,
+          "branches": 44155242,
+          "branch-misses": 138315
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 79721011,
+          "cycles": 219752075,
+          "instructions": 517169177,
+          "branches": 94483659,
+          "branch-misses": 843259
+        },
+        "original": {
+          "wall_ns": 98931652,
+          "cycles": 293783116,
+          "instructions": 502498157,
+          "branches": 44155079,
+          "branch-misses": 141095
+        },
+        "legacy": {
+          "wall_ns": 97182480,
+          "cycles": 295979372,
+          "instructions": 500401842,
+          "branches": 44155237,
+          "branch-misses": 137730
+        },
+        "control": {
+          "wall_ns": 98304765,
+          "cycles": 295592055,
+          "instructions": 500401857,
+          "branches": 44155245,
+          "branch-misses": 138024
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8306066492165585,
+          "upper_candidate_over_control": 0.9402413309444868,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7479028933046694,
+          "upper_candidate_over_control": 0.7555178787414445,
+          "passed": true
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8058190618306869,
+          "upper_candidate_over_control": 0.914845230030759,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.7465753994120118,
+          "upper_candidate_over_control": 0.7599660103092918,
+          "passed": true
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 0.8258444271355869,
+          "upper_candidate_over_control": 0.9254207055968117,
+          "passed": true
+        },
+        "cycles": {
+          "median_candidate_over_control": 0.742457400038,
+          "upper_candidate_over_control": 0.7539093634192587,
+          "passed": true
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 108679161,
+        "cycles": 298779207,
+        "instructions": 502498080,
+        "branches": 44155077,
+        "branch-misses": 141141
+      },
+      "control": {
+        "wall_ns": 107841547,
+        "cycles": 298358981,
+        "instructions": 500401854,
+        "branches": 44155242,
+        "branch-misses": 138095
+      },
+      "legacy": {
+        "wall_ns": 108678993,
+        "cycles": 299594226,
+        "instructions": 500401845,
+        "branches": 44155240,
+        "branch-misses": 138724
+      },
+      "candidate": {
+        "wall_ns": 89573906,
+        "cycles": 221975014,
+        "instructions": 517169178,
+        "branches": 94483660,
+        "branch-misses": 837025
+      }
+    }
+  },
+  {
+    "cpu": 0,
+    "size": 65536,
+    "mode": "uniform",
+    "samples": [
+      {
+        "original": {
+          "wall_ns": 234665482,
+          "cycles": 689776612,
+          "instructions": 502494684,
+          "branches": 44153943,
+          "branch-misses": 649884
+        },
+        "legacy": {
+          "wall_ns": 199501844,
+          "cycles": 652210417,
+          "instructions": 500398445,
+          "branches": 44154102,
+          "branch-misses": 641010
+        },
+        "candidate": {
+          "wall_ns": 275711809,
+          "cycles": 960596421,
+          "instructions": 517164671,
+          "branches": 94482177,
+          "branch-misses": 19744910
+        },
+        "control": {
+          "wall_ns": 175207415,
+          "cycles": 589371071,
+          "instructions": 500398448,
+          "branches": 44154098,
+          "branch-misses": 637484
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 194886809,
+          "cycles": 649727696,
+          "instructions": 500398457,
+          "branches": 44154107,
+          "branch-misses": 639764
+        },
+        "candidate": {
+          "wall_ns": 270214207,
+          "cycles": 935564864,
+          "instructions": 517164675,
+          "branches": 94482181,
+          "branch-misses": 19754040
+        },
+        "original": {
+          "wall_ns": 199086258,
+          "cycles": 648543557,
+          "instructions": 502494684,
+          "branches": 44153943,
+          "branch-misses": 643880
+        },
+        "legacy": {
+          "wall_ns": 211715505,
+          "cycles": 690201987,
+          "instructions": 500398452,
+          "branches": 44154109,
+          "branch-misses": 640631
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 307268177,
+          "cycles": 1009917659,
+          "instructions": 517164677,
+          "branches": 94482183,
+          "branch-misses": 19743583
+        },
+        "control": {
+          "wall_ns": 220444492,
+          "cycles": 718293440,
+          "instructions": 500398460,
+          "branches": 44154110,
+          "branch-misses": 639063
+        },
+        "legacy": {
+          "wall_ns": 207458058,
+          "cycles": 664727503,
+          "instructions": 500398445,
+          "branches": 44154102,
+          "branch-misses": 639327
+        },
+        "original": {
+          "wall_ns": 187048190,
+          "cycles": 620057946,
+          "instructions": 502494676,
+          "branches": 44153935,
+          "branch-misses": 647658
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 196761642,
+          "cycles": 649575505,
+          "instructions": 500398445,
+          "branches": 44154102,
+          "branch-misses": 640596
+        },
+        "control": {
+          "wall_ns": 184595877,
+          "cycles": 622073323,
+          "instructions": 500398452,
+          "branches": 44154102,
+          "branch-misses": 640446
+        },
+        "candidate": {
+          "wall_ns": 288245660,
+          "cycles": 982681396,
+          "instructions": 517164674,
+          "branches": 94482180,
+          "branch-misses": 19738227
+        },
+        "original": {
+          "wall_ns": 189501902,
+          "cycles": 630788833,
+          "instructions": 502494681,
+          "branches": 44153940,
+          "branch-misses": 646159
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 507775084,
+          "cycles": 666311996,
+          "instructions": 500398450,
+          "branches": 44154107,
+          "branch-misses": 640170
+        },
+        "candidate": {
+          "wall_ns": 1124696253,
+          "cycles": 1090596045,
+          "instructions": 517164690,
+          "branches": 94482196,
+          "branch-misses": 19671056
+        },
+        "control": {
+          "wall_ns": 245958776,
+          "cycles": 654636086,
+          "instructions": 500398455,
+          "branches": 44154105,
+          "branch-misses": 638977
+        },
+        "original": {
+          "wall_ns": 217632893,
+          "cycles": 633398674,
+          "instructions": 502494679,
+          "branches": 44153938,
+          "branch-misses": 646566
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 190093081,
+          "cycles": 621875199,
+          "instructions": 502494735,
+          "branches": 44153938,
+          "branch-misses": 646811
+        },
+        "legacy": {
+          "wall_ns": 176341874,
+          "cycles": 606148129,
+          "instructions": 500398442,
+          "branches": 44154099,
+          "branch-misses": 636321
+        },
+        "control": {
+          "wall_ns": 199285650,
+          "cycles": 644746549,
+          "instructions": 500398458,
+          "branches": 44154108,
+          "branch-misses": 638204
+        },
+        "candidate": {
+          "wall_ns": 281312496,
+          "cycles": 969050599,
+          "instructions": 517164677,
+          "branches": 94482183,
+          "branch-misses": 19756424
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 291024238,
+          "cycles": 747374293,
+          "instructions": 500398465,
+          "branches": 44154115,
+          "branch-misses": 636665
+        },
+        "legacy": {
+          "wall_ns": 186924139,
+          "cycles": 614971045,
+          "instructions": 500398443,
+          "branches": 44154100,
+          "branch-misses": 640560
+        },
+        "candidate": {
+          "wall_ns": 263341418,
+          "cycles": 915392417,
+          "instructions": 517164672,
+          "branches": 94482178,
+          "branch-misses": 19761442
+        },
+        "original": {
+          "wall_ns": 215285533,
+          "cycles": 681587811,
+          "instructions": 502494682,
+          "branches": 44153941,
+          "branch-misses": 647887
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 206305943,
+          "cycles": 669169280,
+          "instructions": 500398453,
+          "branches": 44154103,
+          "branch-misses": 639606
+        },
+        "candidate": {
+          "wall_ns": 292243095,
+          "cycles": 984943740,
+          "instructions": 517164703,
+          "branches": 94482181,
+          "branch-misses": 19744418
+        },
+        "legacy": {
+          "wall_ns": 200268234,
+          "cycles": 655047358,
+          "instructions": 500398446,
+          "branches": 44154103,
+          "branch-misses": 638169
+        },
+        "original": {
+          "wall_ns": 189205068,
+          "cycles": 630404716,
+          "instructions": 502494679,
+          "branches": 44153938,
+          "branch-misses": 643875
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 189914634,
+          "cycles": 639642058,
+          "instructions": 502494680,
+          "branches": 44153939,
+          "branch-misses": 647813
+        },
+        "control": {
+          "wall_ns": 186850082,
+          "cycles": 633196057,
+          "instructions": 500398452,
+          "branches": 44154102,
+          "branch-misses": 638576
+        },
+        "candidate": {
+          "wall_ns": 287966801,
+          "cycles": 949075822,
+          "instructions": 517164673,
+          "branches": 94482179,
+          "branch-misses": 19727317
+        },
+        "legacy": {
+          "wall_ns": 300951775,
+          "cycles": 809651075,
+          "instructions": 500398459,
+          "branches": 44154116,
+          "branch-misses": 639162
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 209758077,
+          "cycles": 679204505,
+          "instructions": 500398457,
+          "branches": 44154107,
+          "branch-misses": 641427
+        },
+        "original": {
+          "wall_ns": 198371526,
+          "cycles": 665227927,
+          "instructions": 502494679,
+          "branches": 44153938,
+          "branch-misses": 648315
+        },
+        "legacy": {
+          "wall_ns": 207144602,
+          "cycles": 689450237,
+          "instructions": 500398452,
+          "branches": 44154109,
+          "branch-misses": 640707
+        },
+        "candidate": {
+          "wall_ns": 285608516,
+          "cycles": 956776710,
+          "instructions": 517164675,
+          "branches": 94482181,
+          "branch-misses": 19756516
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 203688669,
+          "cycles": 681199686,
+          "instructions": 500398456,
+          "branches": 44154106,
+          "branch-misses": 638832
+        },
+        "original": {
+          "wall_ns": 225527115,
+          "cycles": 711912444,
+          "instructions": 502494692,
+          "branches": 44153951,
+          "branch-misses": 641486
+        },
+        "legacy": {
+          "wall_ns": 1261381720,
+          "cycles": 698791946,
+          "instructions": 500398447,
+          "branches": 44154104,
+          "branch-misses": 637805
+        },
+        "candidate": {
+          "wall_ns": 266381843,
+          "cycles": 924923863,
+          "instructions": 517164667,
+          "branches": 94482173,
+          "branch-misses": 19760485
+        }
+      },
+      {
+        "control": {
+          "wall_ns": 222549159,
+          "cycles": 697847390,
+          "instructions": 500398462,
+          "branches": 44154112,
+          "branch-misses": 640398
+        },
+        "candidate": {
+          "wall_ns": 293471535,
+          "cycles": 981091318,
+          "instructions": 517164678,
+          "branches": 94482184,
+          "branch-misses": 19729359
+        },
+        "legacy": {
+          "wall_ns": 213880077,
+          "cycles": 700158363,
+          "instructions": 500398447,
+          "branches": 44154104,
+          "branch-misses": 642478
+        },
+        "original": {
+          "wall_ns": 202381532,
+          "cycles": 671120901,
+          "instructions": 502494680,
+          "branches": 44153939,
+          "branch-misses": 646393
+        }
+      },
+      {
+        "legacy": {
+          "wall_ns": 217989078,
+          "cycles": 710577602,
+          "instructions": 500398448,
+          "branches": 44154105,
+          "branch-misses": 644730
+        },
+        "original": {
+          "wall_ns": 199560869,
+          "cycles": 656160297,
+          "instructions": 502494681,
+          "branches": 44153940,
+          "branch-misses": 646373
+        },
+        "candidate": {
+          "wall_ns": 287694815,
+          "cycles": 983531481,
+          "instructions": 517164675,
+          "branches": 94482181,
+          "branch-misses": 19739238
+        },
+        "control": {
+          "wall_ns": 213747384,
+          "cycles": 702059963,
+          "instructions": 500398457,
+          "branches": 44154107,
+          "branch-misses": 639189
+        }
+      },
+      {
+        "original": {
+          "wall_ns": 210298644,
+          "cycles": 685991572,
+          "instructions": 502494680,
+          "branches": 44153939,
+          "branch-misses": 646779
+        },
+        "legacy": {
+          "wall_ns": 235638866,
+          "cycles": 738149439,
+          "instructions": 500398454,
+          "branches": 44154111,
+          "branch-misses": 633354
+        },
+        "control": {
+          "wall_ns": 193686589,
+          "cycles": 612376507,
+          "instructions": 500398454,
+          "branches": 44154104,
+          "branch-misses": 639882
+        },
+        "candidate": {
+          "wall_ns": 279847261,
+          "cycles": 919685202,
+          "instructions": 517164674,
+          "branches": 94482180,
+          "branch-misses": 19757137
+        }
+      },
+      {
+        "candidate": {
+          "wall_ns": 294188084,
+          "cycles": 984437979,
+          "instructions": 517164680,
+          "branches": 94482186,
+          "branch-misses": 19729762
+        },
+        "original": {
+          "wall_ns": 230240689,
+          "cycles": 721655412,
+          "instructions": 502494686,
+          "branches": 44153945,
+          "branch-misses": 647746
+        },
+        "legacy": {
+          "wall_ns": 215259290,
+          "cycles": 683400686,
+          "instructions": 500398450,
+          "branches": 44154107,
+          "branch-misses": 641311
+        },
+        "control": {
+          "wall_ns": 196238887,
+          "cycles": 659623069,
+          "instructions": 500398456,
+          "branches": 44154106,
+          "branch-misses": 642029
+        }
+      }
+    ],
+    "metrics": {
+      "control": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.411604377936896,
+          "upper_candidate_over_control": 1.561495655723665,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 1.471890251746165,
+          "upper_candidate_over_control": 1.5796874092927466,
+          "passed": false
+        }
+      },
+      "original": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.4416394177958807,
+          "upper_candidate_over_control": 1.5445838638952314,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 1.4618697116095332,
+          "upper_candidate_over_control": 1.56239906682424,
+          "passed": false
+        }
+      },
+      "legacy": {
+        "wall_ns": {
+          "median_candidate_over_control": 1.3787881182633956,
+          "upper_candidate_over_control": 1.4811098684824284,
+          "passed": false
+        },
+        "cycles": {
+          "median_candidate_over_control": 1.440498962273503,
+          "upper_candidate_over_control": 1.5192957331269021,
+          "passed": false
+        }
+      }
+    },
+    "median_values": {
+      "original": {
+        "wall_ns": 199560869,
+        "cycles": 656160297,
+        "instructions": 502494681,
+        "branches": 44153939,
+        "branch-misses": 646779
+      },
+      "control": {
+        "wall_ns": 203688669,
+        "cycles": 659623069,
+        "instructions": 500398456,
+        "branches": 44154106,
+        "branch-misses": 639189
+      },
+      "legacy": {
+        "wall_ns": 211715505,
+        "cycles": 683400686,
+        "instructions": 500398447,
+        "branches": 44154104,
+        "branch-misses": 640560
+      },
+      "candidate": {
+        "wall_ns": 287694815,
+        "cycles": 969050599,
+        "instructions": 517164675,
+        "branches": 94482181,
+        "branch-misses": 19744418
+      }
+    }
+  }
+]

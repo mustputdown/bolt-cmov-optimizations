@@ -1,0 +1,18 @@
+{
+  "sha": "b86056e175f63cb99c5ca7c4139244c60b1056aa",
+  "commit_date": "2026-11-19T05:48:17Z",
+  "files": {
+    "bolt/lib/Passes/CMOVConversion.cpp": {
+      "url": "https://raw.githubusercontent.com/llvm/llvm-project/b86056e175f63cb99c5ca7c4139244c60b1056aa/bolt/lib/Passes/CMOVConversion.cpp",
+      "sha256": "6701ad95f9bf7845062865d26bda938abe063e1797e71e5351790b195c7c902d",
+      "contains_new_option": false
+    },
+    "bolt/include/bolt/Passes/CMOVConversion.h": {
+      "url": "https://raw.githubusercontent.com/llvm/llvm-project/b86056e175f63cb99c5ca7c4139244c60b1056aa/bolt/include/bolt/Passes/CMOVConversion.h",
+      "sha256": "434574ed82af876c504511262fab20944592e72ead5ff709544ae387266bd1ae",
+      "contains_new_option": false
+    }
+  },
+  "cmov_cpp_identical_to_selected_baseline": true,
+  "header_difference": "--- \n+++ \n@@ -17,7 +17,7 @@\n //   cmovcc src, dst\n //\n // The advantage of performing this conversion in BOLT (compared to compiler\n-// heuristic driven instruction selection) is that BOLT can use LBR\n+// heuristic driven instruction selection) is that BOLT can use brstack\n // misprediction information and only convert poorly predictable branches.\n // Note that branch misprediction rate is different from branch bias.\n // For well-predictable branches, it might be beneficial to leave jcc+mov as is\n"
+}

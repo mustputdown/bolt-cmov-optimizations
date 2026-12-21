@@ -1,0 +1,16 @@
+-- Testing: 4 of 757 tests, 4 workers --
+PASS: BOLT :: X86/cmov-conversion-cost.s (1 of 4)
+PASS: BOLT :: X86/cmov-conversion-bias.s (2 of 4)
+PASS: BOLT :: X86/cmov-conversion-cost-entry.s (3 of 4)
+PASS: BOLT :: X86/cmov-conversion.s (4 of 4)
+
+Testing Time: 0.96s
+
+Total Discovered Tests: 736
+  Excluded: 732 (99.46%)
+  Passed  :   4 (0.54%)
+llvm-lit: /home/USER/cmov-study/llvm-project-3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6/bolt/test/lit.cfg.py:63: warning: Setting a timeout per test not supported. Requires the Python psutil module but it could not be found. Try installing it via pip or via your operating system's package manager. Some tests will be skipped.
+llvm-lit: /home/USER/cmov-study/llvm-project-3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6/llvm/utils/lit/lit/llvm/config.py:572: note: using clang: /home/USER/cmov-study/build-baseline/bin/clang
+llvm-lit: /home/USER/cmov-study/llvm-project-3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6/llvm/utils/lit/lit/llvm/config.py:572: note: using ld.lld: /home/USER/cmov-study/build-baseline/bin/ld.lld
+
+1 warning(s) in tests

@@ -1,0 +1,21 @@
+{
+  "version": "3.54.1",
+  "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
+  "sha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
+  "command": [
+    "gcc",
+    "-O3",
+    "-g",
+    "-fno-pie",
+    "-no-pie",
+    "-Wl,--emit-relocs",
+    "-DSQLITE_THREADSAFE=0",
+    "/home/USER/cmov-study/sqlite-workload/shell.c",
+    "/home/USER/cmov-study/sqlite-workload/sqlite3.c",
+    "-ldl",
+    "-lm",
+    "-o",
+    "/home/USER/cmov-study/sqlite-workload/sqlite3"
+  ],
+  "exit_code": 0
+}

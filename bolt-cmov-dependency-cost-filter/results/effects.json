@@ -1,0 +1,138 @@
+[
+  {
+    "experiment": "cost-controlled-1-probe16-chain-50",
+    "case": "probe16-chain-50",
+    "all_outputs_equal": true,
+    "median_seconds": {
+      "off": 1.52092069,
+      "legacy": 1.676822017,
+      "cost": 1.52252837
+    },
+    "cost_vs_off": {
+      "time_reduction_percent": -0.10570439409303134,
+      "paired_bootstrap_95_percent": [
+        -15.06843556913875,
+        9.399326469810864
+      ]
+    },
+    "cost_vs_legacy": {
+      "time_reduction_percent": 9.201551830530386,
+      "paired_bootstrap_95_percent": [
+        0.5567521626704708,
+        17.72792314264485
+      ]
+    },
+    "alloc_equal_cost_off": true,
+    "alloc_equal_cost_legacy": false,
+    "alloc_equal_disabled_legacy": true,
+    "cpu_vs_legacy": {
+      "time_reduction_percent": 9.20293440561335,
+      "paired_bootstrap_95_percent": [
+        0.5017144262821849,
+        17.787565010162066
+      ]
+    }
+  },
+  {
+    "experiment": "cost-controlled-1-probe16-independent-50",
+    "case": "probe16-independent-50",
+    "all_outputs_equal": true,
+    "median_seconds": {
+      "off": 1.361834101,
+      "legacy": 0.890187456,
+      "cost": 0.879551162
+    },
+    "cost_vs_off": {
+      "time_reduction_percent": 35.414221060102534,
+      "paired_bootstrap_95_percent": [
+        25.528588985159008,
+        39.51103920669573
+      ]
+    },
+    "cost_vs_legacy": {
+      "time_reduction_percent": 1.1948375511595666,
+      "paired_bootstrap_95_percent": [
+        -12.81243244395287,
+        4.965278885592872
+      ]
+    },
+    "alloc_equal_cost_off": false,
+    "alloc_equal_cost_legacy": true,
+    "alloc_equal_disabled_legacy": true,
+    "cpu_vs_legacy": {
+      "time_reduction_percent": 1.116618460148211,
+      "paired_bootstrap_95_percent": [
+        -12.609703036034725,
+        4.9289875824202305
+      ]
+    }
+  },
+  {
+    "experiment": "cost-controlled-2-probe16-chain-50",
+    "case": "probe16-chain-50",
+    "all_outputs_equal": true,
+    "median_seconds": {
+      "off": 0.945056738,
+      "legacy": 1.077184881,
+      "cost": 0.950778488
+    },
+    "cost_vs_off": {
+      "time_reduction_percent": -0.6054398397400851,
+      "paired_bootstrap_95_percent": [
+        -3.1985855169582633,
+        2.4809933848321863
+      ]
+    },
+    "cost_vs_legacy": {
+      "time_reduction_percent": 11.73488369820519,
+      "paired_bootstrap_95_percent": [
+        9.605525995409714,
+        15.740851922439603
+      ]
+    },
+    "alloc_equal_cost_off": true,
+    "alloc_equal_cost_legacy": false,
+    "alloc_equal_disabled_legacy": true,
+    "cpu_vs_legacy": {
+      "time_reduction_percent": 11.803257678688016,
+      "paired_bootstrap_95_percent": [
+        9.607115261867172,
+        15.760196894495115
+      ]
+    }
+  },
+  {
+    "experiment": "cost-controlled-2-probe16-independent-50",
+    "case": "probe16-independent-50",
+    "all_outputs_equal": true,
+    "median_seconds": {
+      "off": 1.44933936,
+      "legacy": 0.984167053,
+      "cost": 0.961454634
+    },
+    "cost_vs_off": {
+      "time_reduction_percent": 33.66255960922775,
+      "paired_bootstrap_95_percent": [
+        18.43651251481212,
+        37.645996502275814
+      ]
+    },
+    "cost_vs_legacy": {
+      "time_reduction_percent": 2.3077808722377524,
+      "paired_bootstrap_95_percent": [
+        -20.26966251667133,
+        13.54238566519179
+      ]
+    },
+    "alloc_equal_cost_off": false,
+    "alloc_equal_cost_legacy": true,
+    "alloc_equal_disabled_legacy": true,
+    "cpu_vs_legacy": {
+      "time_reduction_percent": 2.374786966143516,
+      "paired_bootstrap_95_percent": [
+        -20.439767989101277,
+        13.587701973329303
+      ]
+    }
+  }
+]

@@ -1,0 +1,9 @@
+FROM bolt-cmov-groups:2026-11-24
+WORKDIR /opt/cmov-pass
+COPY tool/llvm-bolt.cmov-pass bin/llvm-bolt
+COPY runtime/ runtime/
+COPY scripts/ scripts/
+COPY README.md DESIGN.md REPORT.md bolt-cmov-pass-complete.patch ./
+ENV PATH="/opt/cmov-pass/bin:${PATH}"
+RUN chmod +x bin/llvm-bolt
+ENTRYPOINT ["python3", "/opt/cmov-pass/scripts/replay-cmov-pass-container.py"]

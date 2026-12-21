@@ -1,0 +1,6 @@
+{"case": "probe4-independent-20", "median_ns": {"off": null, "legacy": null, "cost": null}, "alloc_equal_cost_off": true, "alloc_equal_cost_legacy": true}
+{"case": "probe4-independent-50", "median_ns": {"off": null, "legacy": null, "cost": null}, "alloc_equal_cost_off": false, "alloc_equal_cost_legacy": true}
+{"case": "probe4-chain-20", "median_ns": {"off": null, "legacy": null, "cost": null}, "alloc_equal_cost_off": true, "alloc_equal_cost_legacy": true}
+{"case": "probe4-chain-50", "median_ns": {"off": null, "legacy": null, "cost": null}, "alloc_equal_cost_off": false, "alloc_equal_cost_legacy": true}
+{"case": "probe16-independent-50", "median_ns": {"off": null, "legacy": null, "cost": null}, "alloc_equal_cost_off": false, "alloc_equal_cost_legacy": true}
+{"case": "probe16-chain-50", "median_ns": {"off": null, "legacy": null, "cost": null}, "alloc_equal_cost_off": true, "alloc_equal_cost_legacy": false}

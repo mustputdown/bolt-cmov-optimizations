@@ -1,0 +1,21 @@
+{
+  "reason": "CPU0 pilot showed large wall-time differences; profiling of self-checks also transformed unrelated functions, confounding target layout",
+  "scope": "Only the named microbenchmark function is transformed via --funcs; real workloads remain whole-program",
+  "selected_cpu": 3,
+  "selection": "CPU3 was idle in the pre-run /proc/stat sample; selected before observing controlled outcomes",
+  "rounds": 21,
+  "cases": [
+    "probe16-independent-50",
+    "probe16-chain-50"
+  ],
+  "seeds": [
+    20261121,
+    20261123
+  ],
+  "metrics": [
+    "wall_ns",
+    "child_cpu_ns",
+    "context_switches"
+  ],
+  "reporting": "retain all pilot and controlled outcomes"
+}

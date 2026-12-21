@@ -1,0 +1,1216 @@
+{
+  "status": "complete",
+  "official_main": "6a5d11f7b609bc6a91ee7b33c22c45e06dcddc08",
+  "commit_date": "2026-12-14T11:12:29Z",
+  "baseline": "3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6",
+  "bolt_tree": "bad1ea6b4f7edafbbac404912769197e69cc97c6",
+  "tree_file_count": 1386,
+  "changed_source_paths": [
+    "include/bolt/Core/BinaryBasicBlock.h",
+    "include/bolt/Core/BinaryContext.h",
+    "include/bolt/Core/BinaryFunction.h",
+    "include/bolt/Core/DIEBuilder.h",
+    "include/bolt/Core/DynoStats.h",
+    "include/bolt/Core/MCPlusBuilder.h",
+    "include/bolt/Passes/AArch64RelaxationPass.h",
+    "include/bolt/Passes/AllocCombiner.h",
+    "include/bolt/Passes/BinaryPasses.h",
+    "include/bolt/Passes/CMOVConversion.h",
+    "include/bolt/Passes/FrameOptimizer.h",
+    "include/bolt/Passes/LongJmp.h",
+    "include/bolt/Passes/MCF.h",
+    "include/bolt/Passes/ReachingInsns.h",
+    "include/bolt/Passes/ShrinkWrapping.h",
+    "include/bolt/Profile/BoltAddressTranslation.h",
+    "include/bolt/Profile/DataAggregator.h",
+    "include/bolt/Profile/DataReader.h",
+    "include/bolt/Profile/ProfileYAMLMapping.h",
+    "include/bolt/Profile/YAMLProfileReader.h",
+    "include/bolt/Rewrite/RewriteInstance.h",
+    "include/bolt/Utils/CommandLineOpts.h",
+    "lib/Core/BinaryBasicBlock.cpp",
+    "lib/Core/BinaryContext.cpp",
+    "lib/Core/BinaryEmitter.cpp",
+    "lib/Core/BinaryFunction.cpp",
+    "lib/Core/BinaryFunctionProfile.cpp",
+    "lib/Core/DIEBuilder.cpp",
+    "lib/Core/DynoStats.cpp",
+    "lib/Core/Exceptions.cpp",
+    "lib/Passes/AArch64RelaxationPass.cpp",
+    "lib/Passes/Aligner.cpp",
+    "lib/Passes/AllocCombiner.cpp",
+    "lib/Passes/BinaryPasses.cpp",
+    "lib/Passes/FrameOptimizer.cpp",
+    "lib/Passes/IdenticalCodeFolding.cpp",
+    "lib/Passes/IndirectCallPromotion.cpp",
+    "lib/Passes/Instrumentation.cpp",
+    "lib/Passes/LongJmp.cpp",
+    "lib/Passes/MCF.cpp",
+    "lib/Passes/PatchEntries.cpp",
+    "lib/Passes/PointerAuthCFIAnalyzer.cpp",
+    "lib/Passes/ProfileQualityStats.cpp",
+    "lib/Passes/RISCVLongJmpPass.cpp",
+    "lib/Passes/ShrinkWrapping.cpp",
+    "lib/Passes/SplitFunctions.cpp",
+    "lib/Passes/StokeInfo.cpp",
+    "lib/Passes/VeneerElimination.cpp",
+    "lib/Profile/DataAggregator.cpp",
+    "lib/Profile/DataReader.cpp",
+    "lib/Profile/YAMLProfileReader.cpp",
+    "lib/Profile/YAMLProfileWriter.cpp",
+    "lib/Rewrite/BinaryPassManager.cpp",
+    "lib/Rewrite/BoltDiff.cpp",
+    "lib/Rewrite/DWARFRewriter.cpp",
+    "lib/Rewrite/JITLinkLinker.cpp",
+    "lib/Rewrite/RewriteInstance.cpp",
+    "lib/Target/AArch64/AArch64MCPlusBuilder.cpp",
+    "lib/Target/AArch64/AArch64MCSymbolizer.cpp",
+    "lib/Target/AArch64/CMakeLists.txt",
+    "lib/Target/RISCV/CMakeLists.txt",
+    "lib/Target/RISCV/RISCVMCPlusBuilder.cpp",
+    "lib/Target/X86/CMakeLists.txt",
+    "lib/Utils/CommandLineOpts.cpp",
+    "tools/driver/llvm-bolt.cpp",
+    "tools/merge-fdata/merge-fdata.cpp"
+  ],
+  "verified_source_paths": [
+    "include/bolt/Core/BinaryBasicBlock.h",
+    "include/bolt/Core/BinaryContext.h",
+    "include/bolt/Core/BinaryFunction.h",
+    "include/bolt/Core/DIEBuilder.h",
+    "include/bolt/Core/DynoStats.h",
+    "include/bolt/Core/MCPlusBuilder.h",
+    "include/bolt/Passes/AArch64RelaxationPass.h",
+    "include/bolt/Passes/AllocCombiner.h",
+    "include/bolt/Passes/BinaryPasses.h",
+    "include/bolt/Passes/CMOVConversion.h",
+    "include/bolt/Passes/FrameOptimizer.h",
+    "include/bolt/Passes/LongJmp.h",
+    "include/bolt/Passes/MCF.h",
+    "include/bolt/Passes/ReachingInsns.h",
+    "include/bolt/Passes/ShrinkWrapping.h",
+    "include/bolt/Profile/BoltAddressTranslation.h",
+    "include/bolt/Profile/DataAggregator.h",
+    "include/bolt/Profile/DataReader.h",
+    "include/bolt/Profile/ProfileYAMLMapping.h",
+    "include/bolt/Profile/YAMLProfileReader.h",
+    "include/bolt/Rewrite/RewriteInstance.h",
+    "include/bolt/Utils/CommandLineOpts.h",
+    "lib/Core/BinaryBasicBlock.cpp",
+    "lib/Core/BinaryContext.cpp",
+    "lib/Core/BinaryEmitter.cpp",
+    "lib/Core/BinaryFunction.cpp",
+    "lib/Core/BinaryFunctionProfile.cpp",
+    "lib/Core/DIEBuilder.cpp",
+    "lib/Core/DynoStats.cpp",
+    "lib/Core/Exceptions.cpp",
+    "lib/Passes/AArch64RelaxationPass.cpp",
+    "lib/Passes/Aligner.cpp",
+    "lib/Passes/AllocCombiner.cpp",
+    "lib/Passes/BinaryPasses.cpp",
+    "lib/Passes/CMOVConversion.cpp",
+    "lib/Passes/CMakeLists.txt",
+    "lib/Passes/FrameOptimizer.cpp",
+    "lib/Passes/IdenticalCodeFolding.cpp",
+    "lib/Passes/IndirectCallPromotion.cpp",
+    "lib/Passes/Instrumentation.cpp",
+    "lib/Passes/LongJmp.cpp",
+    "lib/Passes/MCF.cpp",
+    "lib/Passes/PatchEntries.cpp",
+    "lib/Passes/PointerAuthCFIAnalyzer.cpp",
+    "lib/Passes/ProfileQualityStats.cpp",
+    "lib/Passes/RISCVLongJmpPass.cpp",
+    "lib/Passes/ShrinkWrapping.cpp",
+    "lib/Passes/SplitFunctions.cpp",
+    "lib/Passes/StokeInfo.cpp",
+    "lib/Passes/VeneerElimination.cpp",
+    "lib/Profile/DataAggregator.cpp",
+    "lib/Profile/DataReader.cpp",
+    "lib/Profile/YAMLProfileReader.cpp",
+    "lib/Profile/YAMLProfileWriter.cpp",
+    "lib/Rewrite/BinaryPassManager.cpp",
+    "lib/Rewrite/BoltDiff.cpp",
+    "lib/Rewrite/DWARFRewriter.cpp",
+    "lib/Rewrite/JITLinkLinker.cpp",
+    "lib/Rewrite/RewriteInstance.cpp",
+    "lib/Target/AArch64/AArch64MCPlusBuilder.cpp",
+    "lib/Target/AArch64/AArch64MCSymbolizer.cpp",
+    "lib/Target/AArch64/CMakeLists.txt",
+    "lib/Target/RISCV/CMakeLists.txt",
+    "lib/Target/RISCV/RISCVMCPlusBuilder.cpp",
+    "lib/Target/X86/CMakeLists.txt",
+    "lib/Utils/CommandLineOpts.cpp",
+    "tools/driver/llvm-bolt.cpp",
+    "tools/merge-fdata/merge-fdata.cpp"
+  ],
+  "verified_source_count": 68,
+  "missing_source_paths": [],
+  "backend_blob": "487af253e057012d52e7aea20204ca2ab6a5a138",
+  "backend_verified": true,
+  "matches": {
+    "include/bolt/Core/MCPlusBuilder.h": [
+      {
+        "line": 440,
+        "text": "  /// Returns true if Inst is a conditional move instruction"
+      },
+      {
+        "line": 1744,
+        "text": "  /// Convert a move instruction into a conditional move instruction, given a"
+      }
+    ],
+    "include/bolt/Passes/CMOVConversion.h": [
+      {
+        "line": 1,
+        "text": "//===- bolt/Passes/CMOVConversion.h ----------------------------*- C++ -*-===//"
+      },
+      {
+        "line": 17,
+        "text": "//   cmovcc src, dst"
+      },
+      {
+        "line": 24,
+        "text": "// from microarchitectural perspective to avoid unneeded dependencies (CMOV"
+      },
+      {
+        "line": 29,
+        "text": "#ifndef BOLT_PASSES_CMOVCONVERSION_H"
+      },
+      {
+        "line": 30,
+        "text": "#define BOLT_PASSES_CMOVCONVERSION_H"
+      },
+      {
+        "line": 37,
+        "text": "/// Pass for folding eligible hammocks into CMOV's if profitable."
+      },
+      {
+        "line": 38,
+        "text": "class CMOVConversion : public BinaryFunctionPass {"
+      },
+      {
+        "line": 75,
+        "text": "  explicit CMOVConversion() : BinaryFunctionPass(false) {}"
+      },
+      {
+        "line": 77,
+        "text": "  const char *getName() const override { return \"CMOV conversion\"; }"
+      }
+    ],
+    "lib/Passes/CMOVConversion.cpp": [
+      {
+        "line": 1,
+        "text": "//===- bolt/Passes/CMOVConversion.cpp ------------------------------------===//"
+      },
+      {
+        "line": 9,
+        "text": "// This file implements the CMOV conversion pass."
+      },
+      {
+        "line": 13,
+        "text": "#include \"bolt/Passes/CMOVConversion.h\""
+      },
+      {
+        "line": 21,
+        "text": "#define DEBUG_TYPE \"cmov\""
+      },
+      {
+        "line": 30,
+        "text": "    \"cmov-conversion-bias-threshold\","
+      },
+      {
+        "line": 31,
+        "text": "    cl::desc(\"minimum condition bias (pct) to perform a CMOV conversion, \""
+      },
+      {
+        "line": 36,
+        "text": "    \"cmov-conversion-misprediction-threshold\","
+      },
+      {
+        "line": 37,
+        "text": "    cl::desc(\"minimum misprediction rate (pct) to perform a CMOV conversion, \""
+      },
+      {
+        "line": 42,
+        "text": "    \"cmov-conversion-convert-stack-mem-operand\","
+      },
+      {
+        "line": 47,
+        "text": "    \"cmov-conversion-convert-rbp-stack-mem-operand\","
+      },
+      {
+        "line": 99,
+        "text": "// Return true if basic block instructions can be converted into cmov(s)."
+      },
+      {
+        "line": 105,
+        "text": "  // Only pseudo instructions, can't be converted into CMOV"
+      },
+      {
+        "line": 114,
+        "text": "    MCInst Cmov(Inst);"
+      },
+      {
+        "line": 117,
+        "text": "            Cmov, CC, opts::ConvertStackMemOperand,"
+      },
+      {
+        "line": 121,
+        "text": "        BC.printInstruction(dbgs(), Cmov);"
+      },
+      {
+        "line": 170,
+        "text": "void CMOVConversion::Stats::dumpTo(raw_ostream &OS) {"
+      },
+      {
+        "line": 173,
+        "text": "     << \"hammock(s) into CMOV sequences, with dynamic execution count \""
+      },
+      {
+        "line": 180,
+        "text": "void CMOVConversion::runOnFunction(BinaryFunction &Function) {"
+      },
+      {
+        "line": 185,
+        "text": "  // Traverse blocks in RPO, merging block with a converted cmov with its"
+      },
+      {
+        "line": 249,
+        "text": "    // Convert instructions from the conditional successor into cmov's in BB."
+      },
+      {
+        "line": 267,
+        "text": "    BC.outs() << \"BOLT-INFO: CMOVConversion: \" << Function << \", \";"
+      },
+      {
+        "line": 273,
+        "text": "Error CMOVConversion::runOnFunctions(BinaryContext &BC) {"
+      },
+      {
+        "line": 286,
+        "text": "  BC.outs() << \"BOLT-INFO: CMOVConversion total: \";"
+      }
+    ],
+    "lib/Passes/CMakeLists.txt": [
+      {
+        "line": 8,
+        "text": "  CMOVConversion.cpp"
+      }
+    ],
+    "lib/Rewrite/BinaryPassManager.cpp": [
+      {
+        "line": 14,
+        "text": "#include \"bolt/Passes/CMOVConversion.h\""
+      },
+      {
+        "line": 283,
+        "text": "static cl::opt<bool> CMOVConversionFlag(\"cmov-conversion\","
+      },
+      {
+        "line": 284,
+        "text": "                                        cl::desc(\"fold jcc+mov into cmov\"),"
+      },
+      {
+        "line": 477,
+        "text": "  Manager.registerPass(std::make_unique<CMOVConversion>(),"
+      },
+      {
+        "line": 478,
+        "text": "                       opts::CMOVConversionFlag);"
+      }
+    ],
+    "llvm/lib/Target/X86/X86CmovConversion.cpp": [
+      {
+        "line": 1,
+        "text": "//====- X86CmovConversion.cpp - Convert Cmov to Branch --------------------===//"
+      },
+      {
+        "line": 10,
+        "text": "/// This file implements a pass that converts X86 cmov instructions into"
+      },
+      {
+        "line": 15,
+        "text": "///   1. Consider as candidates only CMOVs in innermost loops (assume that"
+      },
+      {
+        "line": 17,
+        "text": "///   2. Given a group of CMOV instructions that are using the same EFLAGS def"
+      },
+      {
+        "line": 25,
+        "text": "///      CMOV candidates that were found profitable."
+      },
+      {
+        "line": 28,
+        "text": "///      b. CMOV is considered profitable if the cost of its condition is higher"
+      },
+      {
+        "line": 38,
+        "text": "//      FunctionPass *llvm::createX86CmovConverterPass();"
+      },
+      {
+        "line": 39,
+        "text": "//      bool X86CmovConverterPass::runOnMachineFunction(MachineFunction &MF);"
+      },
+      {
+        "line": 79,
+        "text": "#define DEBUG_TYPE \"x86-cmov-conversion\""
+      },
+      {
+        "line": 81,
+        "text": "STATISTIC(NumOfSkippedCmovGroups, \"Number of unsupported CMOV-groups\");"
+      },
+      {
+        "line": 82,
+        "text": "STATISTIC(NumOfCmovGroupCandidate, \"Number of CMOV-group candidates\");"
+      },
+      {
+        "line": 83,
+        "text": "STATISTIC(NumOfLoopCandidate, \"Number of CMOV-conversion profitable loops\");"
+      },
+      {
+        "line": 84,
+        "text": "STATISTIC(NumOfOptimizedCmovGroups, \"Number of optimized CMOV-groups\");"
+      },
+      {
+        "line": 88,
+        "text": "/// Converts X86 cmov instructions into branches when profitable."
+      },
+      {
+        "line": 89,
+        "text": "class X86CmovConversionImpl {"
+      },
+      {
+        "line": 91,
+        "text": "  X86CmovConversionImpl(MachineLoopInfo *MLI) : MLI(MLI) {}"
+      },
+      {
+        "line": 102,
+        "text": "  /// List of consecutive CMOV instructions."
+      },
+      {
+        "line": 103,
+        "text": "  using CmovGroup = SmallVector<MachineInstr *, 2>;"
+      },
+      {
+        "line": 104,
+        "text": "  using CmovGroups = SmallVector<CmovGroup, 2>;"
+      },
+      {
+        "line": 106,
+        "text": "  /// Unfold the load of each NDD CMOV left with a non-RIP-relative memory"
+      },
+      {
+        "line": 107,
+        "text": "  /// operand. Return true if any CMOV was unfolded."
+      },
+      {
+        "line": 108,
+        "text": "  bool unfoldNDDMemCmovs(MachineFunction &MF);"
+      },
+      {
+        "line": 110,
+        "text": "  /// Collect all CMOV-group-candidates in \\p CurrLoop and update \\p"
+      },
+      {
+        "line": 111,
+        "text": "  /// CmovInstGroups accordingly."
+      },
+      {
+        "line": 114,
+        "text": "  /// \\param CmovInstGroups List of consecutive CMOV instructions in CurrLoop."
+      },
+      {
+        "line": 115,
+        "text": "  /// \\returns true iff it found any CMOV-group-candidate."
+      },
+      {
+        "line": 116,
+        "text": "  bool collectCmovCandidates(ArrayRef<MachineBasicBlock *> Blocks,"
+      },
+      {
+        "line": 117,
+        "text": "                             CmovGroups &CmovInstGroups,"
+      },
+      {
+        "line": 120,
+        "text": "  /// Check if it is profitable to transform each CMOV-group-candidates into"
+      },
+      {
+        "line": 121,
+        "text": "  /// branch. Remove all groups that are not profitable from \\p CmovInstGroups."
+      },
+      {
+        "line": 124,
+        "text": "  /// \\param CmovInstGroups List of consecutive CMOV instructions in CurrLoop."
+      },
+      {
+        "line": 125,
+        "text": "  /// \\returns true iff any CMOV-group-candidate remain."
+      },
+      {
+        "line": 126,
+        "text": "  bool checkForProfitableCmovCandidates(ArrayRef<MachineBasicBlock *> Blocks,"
+      },
+      {
+        "line": 127,
+        "text": "                                        CmovGroups &CmovInstGroups);"
+      },
+      {
+        "line": 129,
+        "text": "  /// Convert the given list of consecutive CMOV instructions into a branch."
+      },
+      {
+        "line": 131,
+        "text": "  /// \\param Group Consecutive CMOV instructions to be converted into branch."
+      },
+      {
+        "line": 132,
+        "text": "  void convertCmovInstsToBranches(SmallVectorImpl<MachineInstr *> &Group) const;"
+      },
+      {
+        "line": 135,
+        "text": "class X86CmovConversionLegacy : public MachineFunctionPass {"
+      },
+      {
+        "line": 137,
+        "text": "  X86CmovConversionLegacy() : MachineFunctionPass(ID) {}"
+      },
+      {
+        "line": 139,
+        "text": "  StringRef getPassName() const override { return \"X86 cmov Conversion\"; }"
+      },
+      {
+        "line": 149,
+        "text": "char X86CmovConversionLegacy::ID = 0;"
+      },
+      {
+        "line": 151,
+        "text": "void X86CmovConversionLegacy::getAnalysisUsage(AnalysisUsage &AU) const {"
+      },
+      {
+        "line": 157,
+        "text": "bool X86CmovConversionImpl::runOnMachineFunction(MachineFunction &MF) {"
+      },
+      {
+        "line": 160,
+        "text": "  // Keep the early exits in sync with X86::foldNDDCmovLoads()."
+      },
+      {
+        "line": 161,
+        "text": "  if (!CLOpts.cmov_converter)"
+      },
+      {
+        "line": 164,
+        "text": "  // If the SelectOptimize pass is enabled, cmovs have already been optimized."
+      },
+      {
+        "line": 176,
+        "text": "  // Before we handle the more subtle cases of register-register CMOVs inside"
+      },
+      {
+        "line": 177,
+        "text": "  // of potentially hot loops, we want to quickly remove all CMOVs"
+      },
+      {
+        "line": 178,
+        "text": "  // (cmov_converter_force_all) or the ones with a memory operand"
+      },
+      {
+        "line": 179,
+        "text": "  // (cmov_converter_force_mem_operand). The latter CMOV will risk a stall"
+      },
+      {
+        "line": 182,
+        "text": "  if (CLOpts.cmov_converter_force_mem_operand ||"
+      },
+      {
+        "line": 183,
+        "text": "      CLOpts.cmov_converter_force_all) {"
+      },
+      {
+        "line": 184,
+        "text": "    CmovGroups AllCmovGroups;"
+      },
+      {
+        "line": 186,
+        "text": "    if (collectCmovCandidates(Blocks, AllCmovGroups, /*IncludeLoads*/ true)) {"
+      },
+      {
+        "line": 187,
+        "text": "      for (auto &Group : AllCmovGroups) {"
+      },
+      {
+        "line": 188,
+        "text": "        // Skip any group that doesn't do at least one memory operand cmov."
+      },
+      {
+        "line": 189,
+        "text": "        if (CLOpts.cmov_converter_force_mem_operand &&"
+      },
+      {
+        "line": 190,
+        "text": "            !CLOpts.cmov_converter_force_all &&"
+      },
+      {
+        "line": 194,
+        "text": "        // For CMOV groups which we can rewrite and which contain a memory load,"
+      },
+      {
+        "line": 195,
+        "text": "        // always rewrite them. On x86, a CMOV will dramatically amplify any"
+      },
+      {
+        "line": 198,
+        "text": "        convertCmovInstsToBranches(Group);"
+      },
+      {
+        "line": 201,
+        "text": "    // ISel folded non-RIP-relative loads into NDD CMOVs only for this"
+      },
+      {
+        "line": 202,
+        "text": "    // conversion, so unfold them where the CMOV is kept."
+      },
+      {
+        "line": 203,
+        "text": "    if (X86::foldNDDCmovLoads(*STI, MF.getTarget()))"
+      },
+      {
+        "line": 204,
+        "text": "      Changed |= unfoldNDDMemCmovs(MF);"
+      },
+      {
+        "line": 205,
+        "text": "    // Early return as cmov_converter_force_all converts all CmovGroups."
+      },
+      {
+        "line": 206,
+        "text": "    if (CLOpts.cmov_converter_force_all)"
+      },
+      {
+        "line": 214,
+        "text": "  //     collectCmovCandidates() {"
+      },
+      {
+        "line": 215,
+        "text": "  //       Find all CMOV-group-candidates."
+      },
+      {
+        "line": 218,
+        "text": "  //     checkForProfitableCmovCandidates() {"
+      },
+      {
+        "line": 221,
+        "text": "  //       * Check for CMOV-group-candidate transformation profitability."
+      },
+      {
+        "line": 224,
+        "text": "  //     For each profitable CMOV-group-candidate"
+      },
+      {
+        "line": 225,
+        "text": "  //       convertCmovInstsToBranches() {"
+      },
+      {
+        "line": 227,
+        "text": "  //           * Replace each CMOV instruction with a PHI instruction in SinkBB."
+      },
+      {
+        "line": 245,
+        "text": "    // List of consecutive CMOV instructions to be processed."
+      },
+      {
+        "line": 246,
+        "text": "    CmovGroups CmovInstGroups;"
+      },
+      {
+        "line": 248,
+        "text": "    if (!collectCmovCandidates(CurrLoop->getBlocks(), CmovInstGroups))"
+      },
+      {
+        "line": 251,
+        "text": "    if (!checkForProfitableCmovCandidates(CurrLoop->getBlocks(),"
+      },
+      {
+        "line": 252,
+        "text": "                                          CmovInstGroups))"
+      },
+      {
+        "line": 256,
+        "text": "    for (auto &Group : CmovInstGroups)"
+      },
+      {
+        "line": 257,
+        "text": "      convertCmovInstsToBranches(Group);"
+      },
+      {
+        "line": 263,
+        "text": "bool X86CmovConversionImpl::unfoldNDDMemCmovs(MachineFunction &MF) {"
+      },
+      {
+        "line": 268,
+        "text": "      if (Opc != X86::CMOV16rm_ND && Opc != X86::CMOV32rm_ND &&"
+      },
+      {
+        "line": 269,
+        "text": "          Opc != X86::CMOV64rm_ND)"
+      },
+      {
+        "line": 282,
+        "text": "      assert(Unfolded && \"Should never fail to unfold a loading cmov!\");"
+      },
+      {
+        "line": 285,
+        "text": "      MachineInstr *NewCmov = NewMIs.back();"
+      },
+      {
+        "line": 286,
+        "text": "      NewCmov->setFlags(MI.getFlags());"
+      },
+      {
+        "line": 288,
+        "text": "        NewCmov->setDebugInstrNum(DebugInstrNum);"
+      },
+      {
+        "line": 289,
+        "text": "      LLVM_DEBUG(dbgs() << \"\\tUnfolded NDD CMOV: \"; NewCmov->dump());"
+      },
+      {
+        "line": 297,
+        "text": "bool X86CmovConversionImpl::collectCmovCandidates("
+      },
+      {
+        "line": 298,
+        "text": "    ArrayRef<MachineBasicBlock *> Blocks, CmovGroups &CmovInstGroups,"
+      },
+      {
+        "line": 301,
+        "text": "  // Collect all CMOV-group-candidates and add them into CmovInstGroups."
+      },
+      {
+        "line": 303,
+        "text": "  // CMOV-group:"
+      },
+      {
+        "line": 304,
+        "text": "  //   CMOV instructions, in same MBB, that uses same EFLAGS def instruction."
+      },
+      {
+        "line": 306,
+        "text": "  // CMOV-group-candidate:"
+      },
+      {
+        "line": 307,
+        "text": "  //   CMOV-group where all the CMOV instructions are"
+      },
+      {
+        "line": 310,
+        "text": "  //     3. have only operand registers (X86::CMOVrr)."
+      },
+      {
+        "line": 314,
+        "text": "  //   TODO: Add support for X86::CMOVrm instructions."
+      },
+      {
+        "line": 316,
+        "text": "  //   TODO: Add support for CMOV-groups with non consecutive CMOV instructions."
+      },
+      {
+        "line": 319,
+        "text": "  // Current processed CMOV-Group."
+      },
+      {
+        "line": 320,
+        "text": "  CmovGroup Group;"
+      },
+      {
+        "line": 323,
+        "text": "    // Condition code of first CMOV instruction current processed range and its"
+      },
+      {
+        "line": 327,
+        "text": "    // Indicator of a non CMOVrr instruction in the current processed range."
+      },
+      {
+        "line": 328,
+        "text": "    bool FoundNonCMOVInst = false;"
+      },
+      {
+        "line": 329,
+        "text": "    // Indicator for current processed CMOV-group if it should be skipped."
+      },
+      {
+        "line": 337,
+        "text": "      X86::CondCode CC = X86::getCondFromCMov(I);"
+      },
+      {
+        "line": 338,
+        "text": "      // Check if we found a X86::CMOVrr instruction. If it is marked as"
+      },
+      {
+        "line": 344,
+        "text": "          // We found first CMOV in the range, reset flags."
+      },
+      {
+        "line": 349,
+        "text": "          FoundNonCMOVInst = false;"
+      },
+      {
+        "line": 353,
+        "text": "        // Check if it is a non-consecutive CMOV instruction or it has different"
+      },
+      {
+        "line": 355,
+        "text": "        if (FoundNonCMOVInst || (CC != FirstCC && CC != FirstOppCC))"
+      },
+      {
+        "line": 356,
+        "text": "          // Mark the SKipGroup indicator to skip current processed CMOV-Group."
+      },
+      {
+        "line": 360,
+        "text": "            // The first memory operand CMOV."
+      },
+      {
+        "line": 366,
+        "text": "        // Check if we were relying on zero-extending behavior of the CMOV."
+      },
+      {
+        "line": 378,
+        "text": "      // If Group is empty, keep looking for first CMOV in the range."
+      },
+      {
+        "line": 382,
+        "text": "      // We found a non X86::CMOVrr instruction."
+      },
+      {
+        "line": 383,
+        "text": "      FoundNonCMOVInst = true;"
+      },
+      {
+        "line": 387,
+        "text": "        // Check if current processed CMOV-group should not be skipped and add"
+      },
+      {
+        "line": 388,
+        "text": "        // it as a CMOV-group-candidate."
+      },
+      {
+        "line": 390,
+        "text": "          CmovInstGroups.push_back(Group);"
+      },
+      {
+        "line": 392,
+        "text": "          ++NumOfSkippedCmovGroups;"
+      },
+      {
+        "line": 397,
+        "text": "    // CMOV-group should not be skipped and add it as a CMOV-group-candidate."
+      },
+      {
+        "line": 401,
+        "text": "      CmovInstGroups.push_back(Group);"
+      },
+      {
+        "line": 403,
+        "text": "      ++NumOfSkippedCmovGroups;"
+      },
+      {
+        "line": 406,
+        "text": "  NumOfCmovGroupCandidate += CmovInstGroups.size();"
+      },
+      {
+        "line": 407,
+        "text": "  return !CmovInstGroups.empty();"
+      },
+      {
+        "line": 410,
+        "text": "/// \\returns Depth of CMOV instruction as if it was converted into branch."
+      },
+      {
+        "line": 411,
+        "text": "/// \\param TrueOpDepth depth cost of CMOV true value operand."
+      },
+      {
+        "line": 412,
+        "text": "/// \\param FalseOpDepth depth cost of CMOV false value operand."
+      },
+      {
+        "line": 413,
+        "text": "static unsigned getDepthOfOptCmov(unsigned TrueOpDepth, unsigned FalseOpDepth) {"
+      },
+      {
+        "line": 423,
+        "text": "bool X86CmovConversionImpl::checkForProfitableCmovCandidates("
+      },
+      {
+        "line": 424,
+        "text": "    ArrayRef<MachineBasicBlock *> Blocks, CmovGroups &CmovInstGroups) {"
+      },
+      {
+        "line": 445,
+        "text": "  SmallPtrSet<MachineInstr *, 4> CmovInstructions;"
+      },
+      {
+        "line": 446,
+        "text": "  for (auto &Group : CmovInstGroups)"
+      },
+      {
+        "line": 447,
+        "text": "    CmovInstructions.insert_range(Group);"
+      },
+      {
+        "line": 452,
+        "text": "  //   loop with CMOV-group-candidates converted into branches."
+      },
+      {
+        "line": 456,
+        "text": "  //     * For CMOV instruction in optimized loop the depth is calculated as:"
+      },
+      {
+        "line": 457,
+        "text": "  //       CMOV latency + getDepthOfOptCmov(True-Op-Depth, False-Op-depth)"
+      },
+      {
+        "line": 459,
+        "text": "  //       rather than using the CMOV latency."
+      },
+      {
+        "line": 482,
+        "text": "        bool IsCMOV = CmovInstructions.count(&MI);"
+      },
+      {
+        "line": 493,
+        "text": "            if (!IsCMOV)"
+      },
+      {
+        "line": 498,
+        "text": "        if (IsCMOV)"
+      },
+      {
+        "line": 499,
+        "text": "          MIDepthOpt = getDepthOfOptCmov("
+      },
+      {
+        "line": 545,
+        "text": "  //   threshold. Thus, the check (Diff[1] >= cmov_converter_threshold) must"
+      },
+      {
+        "line": 548,
+        "text": "  // If loop is not worth optimizing, remove all CMOV-group-candidates."
+      },
+      {
+        "line": 550,
+        "text": "  if (Diff[1] < STI->getCLOpts().cmov_converter_threshold)"
+      },
+      {
+        "line": 567,
+        "text": "  // Step 3: Check for each CMOV-group-candidate if it worth to be optimized."
+      },
+      {
+        "line": 569,
+        "text": "  //   Iff it is worth to optimize all CMOV instructions in the group."
+      },
+      {
+        "line": 571,
+        "text": "  // Worth-Optimize-CMOV:"
+      },
+      {
+        "line": 572,
+        "text": "  //   Predicted branch is faster than CMOV by the difference between depth of"
+      },
+      {
+        "line": 574,
+        "text": "  //   To be conservative, the gain of such CMOV transformation should cover at"
+      },
+      {
+        "line": 578,
+        "text": "  CmovGroups TempGroups;"
+      },
+      {
+        "line": 579,
+        "text": "  std::swap(TempGroups, CmovInstGroups);"
+      },
+      {
+        "line": 583,
+        "text": "      // Avoid CMOV instruction which value is used as a pointer to load from."
+      },
+      {
+        "line": 584,
+        "text": "      // This is another conservative check to avoid converting CMOV instruction"
+      },
+      {
+        "line": 597,
+        "text": "      unsigned ValCost = getDepthOfOptCmov("
+      },
+      {
+        "line": 607,
+        "text": "      CmovInstGroups.push_back(Group);"
+      },
+      {
+        "line": 610,
+        "text": "  return !CmovInstGroups.empty();"
+      },
+      {
+        "line": 638,
+        "text": "/// Given /p First CMOV instruction and /p Last CMOV instruction representing a"
+      },
+      {
+        "line": 639,
+        "text": "/// group of CMOV instructions, which may contain debug instructions in between,"
+      },
+      {
+        "line": 640,
+        "text": "/// move all debug instructions to after the last CMOV instruction, making the"
+      },
+      {
+        "line": 641,
+        "text": "/// CMOV group consecutive."
+      },
+      {
+        "line": 642,
+        "text": "static void packCmovGroup(MachineInstr *First, MachineInstr *Last) {"
+      },
+      {
+        "line": 643,
+        "text": "  assert(X86::getCondFromCMov(*Last) != X86::COND_INVALID &&"
+      },
+      {
+        "line": 644,
+        "text": "         \"Last instruction in a CMOV group must be a CMOV instruction\");"
+      },
+      {
+        "line": 652,
+        "text": "  // Splice the debug instruction after the cmov group."
+      },
+      {
+        "line": 658,
+        "text": "void X86CmovConversionImpl::convertCmovInstsToBranches("
+      },
+      {
+        "line": 660,
+        "text": "  assert(!Group.empty() && \"No CMOV instructions to convert\");"
+      },
+      {
+        "line": 661,
+        "text": "  ++NumOfOptimizedCmovGroups;"
+      },
+      {
+        "line": 663,
+        "text": "  // If the CMOV group is not packed, e.g., there are debug instructions between"
+      },
+      {
+        "line": 664,
+        "text": "  // first CMOV and last CMOV, then pack the group and make the CMOV instruction"
+      },
+      {
+        "line": 665,
+        "text": "  // consecutive by moving the debug instructions to after the last CMOV."
+      },
+      {
+        "line": 666,
+        "text": "  packCmovGroup(Group.front(), Group.back());"
+      },
+      {
+        "line": 668,
+        "text": "  // To convert a CMOVcc instruction, we actually have to insert the diamond"
+      },
+      {
+        "line": 677,
+        "text": "  //   v1 = CMOVge t1, f1, cond"
+      },
+      {
+        "line": 678,
+        "text": "  //   v2 = CMOVlt t2, f2, cond"
+      },
+      {
+        "line": 679,
+        "text": "  //   v3 = CMOVge v1, f3, cond"
+      },
+      {
+        "line": 692,
+        "text": "  //   %v2 = phi[%t2, %FalseMBB], [%f2, %MBB] ; For CMOV with OppCC switch"
+      },
+      {
+        "line": 698,
+        "text": "  MachineInstr *LastCMOV = Group.back();"
+      },
+      {
+        "line": 701,
+        "text": "  X86::CondCode CC = X86::CondCode(X86::getCondFromCMov(MI));"
+      },
+      {
+        "line": 703,
+        "text": "  // Potentially swap the condition codes so that any memory operand to a CMOV"
+      },
+      {
+        "line": 705,
+        "text": "  // any non-memory operand CMOV instructions to cope with this and we ensure"
+      },
+      {
+        "line": 706,
+        "text": "  // memory operand CMOVs are only included with a single condition code."
+      },
+      {
+        "line": 708,
+        "text": "        return I->mayLoad() && X86::getCondFromCMov(*I) == CC;"
+      },
+      {
+        "line": 724,
+        "text": "  if (checkEFLAGSLive(LastCMOV)) {"
+      },
+      {
+        "line": 731,
+        "text": "                  std::next(MachineBasicBlock::iterator(LastCMOV)), MBB->end());"
+      },
+      {
+        "line": 747,
+        "text": "      std::next(MachineBasicBlock::iterator(LastCMOV));"
+      },
+      {
+        "line": 758,
+        "text": "    // Skip any CMOVs in this group which don't load from memory."
+      },
+      {
+        "line": 762,
+        "text": "          MI.getOperand(X86::getCondFromCMov(MI) == CC ? 1 : 2).getReg();"
+      },
+      {
+        "line": 763,
+        "text": "      // Walk back through any intermediate cmovs referenced."
+      },
+      {
+        "line": 776,
+        "text": "    // when the CMOV condition is false."
+      },
+      {
+        "line": 777,
+        "text": "    assert(X86::getCondFromCMov(MI) == OppCC &&"
+      },
+      {
+        "line": 778,
+        "text": "           \"Can only handle memory-operand cmov instructions with a condition \""
+      },
+      {
+        "line": 781,
+        "text": "    // The goal is to rewrite the cmov from:"
+      },
+      {
+        "line": 784,
+        "text": "    //     %A = CMOVcc %B (tied), (mem)"
+      },
+      {
+        "line": 789,
+        "text": "    //     %A = CMOVcc %B (tied), %C"
+      },
+      {
+        "line": 793,
+        "text": "    // Which will allow the next loop to rewrite the CMOV in terms of a PHI:"
+      },
+      {
+        "line": 813,
+        "text": "    assert(Unfolded && \"Should never fail to unfold a loading cmov!\");"
+      },
+      {
+        "line": 815,
+        "text": "    // Move the new CMOV to just before the old one and reset any impacted"
+      },
+      {
+        "line": 817,
+        "text": "    auto *NewCMOV = NewMIs.pop_back_val();"
+      },
+      {
+        "line": 818,
+        "text": "    assert(X86::getCondFromCMov(*NewCMOV) == OppCC &&"
+      },
+      {
+        "line": 819,
+        "text": "           \"Last new instruction isn't the expected CMOV!\");"
+      },
+      {
+        "line": 820,
+        "text": "    LLVM_DEBUG(dbgs() << \"\\tRewritten cmov: \"; NewCMOV->dump());"
+      },
+      {
+        "line": 821,
+        "text": "    MBB->insert(MachineBasicBlock::iterator(MI), NewCMOV);"
+      },
+      {
+        "line": 823,
+        "text": "      MIItBegin = MachineBasicBlock::iterator(NewCMOV);"
+      },
+      {
+        "line": 826,
+        "text": "      NewCMOV->setDebugInstrNum(OldDebugInstrNum);"
+      },
+      {
+        "line": 833,
+        "text": "      // Re-map any operands that are from other cmovs to the inputs for this block."
+      },
+      {
+        "line": 842,
+        "text": "        // This might have been a kill when it referenced the cmov result, but"
+      },
+      {
+        "line": 845,
+        "text": "        // operand to the cmov was also a kill, and then skipping the PHI node"
+      },
+      {
+        "line": 853,
+        "text": "    FalseBBRegRewriteTable[NewCMOV->getOperand(0).getReg()] = TmpReg;"
+      },
+      {
+        "line": 857,
+        "text": "  // one.  Later CMOVs may reference the results of earlier CMOVs, but later"
+      },
+      {
+        "line": 869,
+        "text": "    // If this CMOV we are processing is the opposite condition from the jump we"
+      },
+      {
+        "line": 872,
+        "text": "    if (X86::getCondFromCMov(*MIIt) == OppCC)"
+      },
+      {
+        "line": 909,
+        "text": "  // Now remove the CMOV(s)."
+      },
+      {
+        "line": 919,
+        "text": "INITIALIZE_PASS_BEGIN(X86CmovConversionLegacy, DEBUG_TYPE,"
+      },
+      {
+        "line": 920,
+        "text": "                      \"X86 cmov Conversion\", false, false)"
+      },
+      {
+        "line": 922,
+        "text": "INITIALIZE_PASS_END(X86CmovConversionLegacy, DEBUG_TYPE, \"X86 cmov Conversion\","
+      },
+      {
+        "line": 925,
+        "text": "FunctionPass *llvm::createX86CmovConversionLegacyPass() {"
+      },
+      {
+        "line": 926,
+        "text": "  return new X86CmovConversionLegacy();"
+      },
+      {
+        "line": 929,
+        "text": "bool X86CmovConversionLegacy::runOnMachineFunction(MachineFunction &MF) {"
+      },
+      {
+        "line": 933,
+        "text": "  X86CmovConversionImpl Impl(MLI);"
+      },
+      {
+        "line": 938,
+        "text": "X86CmovConversionPass::run(MachineFunction &MF,"
+      },
+      {
+        "line": 941,
+        "text": "  X86CmovConversionImpl Impl(MLI);"
+      }
+    ]
+  }
+}

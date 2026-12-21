@@ -1,0 +1,24 @@
+{
+  "application": "self-developed immutable record index; generated data, not a third-party production application",
+  "primary": "held-out repeated-key query command has lower end-to-end wall time and cycles",
+  "boundaries": [
+    "independent repeated key",
+    "16 hot keys",
+    "90% one key plus 10% uniform",
+    "uniform",
+    "sorted",
+    "small sorted index"
+  ],
+  "timing_scope": "entire query process: index loading/validation, input reads, searches, checksum, buffered result writes and close; warm page cache; no fsync durability",
+  "excluded": "one-time CSV import/index construction; data generation; oracle computation",
+  "cpu": 3,
+  "rounds": 15,
+  "seed": 2026121401,
+  "comparisons": [
+    "original",
+    "same-profile BOLT control",
+    "same-profile original CMOV pass",
+    "fixed formally admitted new candidate"
+  ],
+  "decision": "paired ratios, median, 10000 bootstrap draws; one-sided Bonferroni across declared cases and both wall/cycles; no unseen-input guarantee"
+}

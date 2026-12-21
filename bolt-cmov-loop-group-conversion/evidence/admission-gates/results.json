@@ -1,0 +1,51 @@
+{
+  "image": "bolt-cmov-pass:2026-12-14",
+  "image_id": "sha256:321dc27e6b30a008b728d865203868d223bac84154d70954dd52a34db75f2896",
+  "base_image": "bolt-cmov-pass:2026-12-12",
+  "base_id": "sha256:21cc0a76c46357f41beccca2db6647ac97b6a4f147a2cf51324037d0ab18d806",
+  "archive": "bolt-cmov-pass-20261214-image.tar",
+  "archive_bytes": 295650816,
+  "archive_sha256": "3a63cf57a528cecf27dddca506cb4d78afdf191a6d319b1f1572477548a237a4",
+  "tool_sha256": "9b6a4f80e612fc7f30618ca4ded0293c14e8090c979e482c291b235f9c8aea7a",
+  "offline_replay_passed": true,
+  "reload_id_equal": true,
+  "admission_gate_cases": [
+    {
+      "case": "missing-evidence",
+      "rewritten": false,
+      "exit_code": 0,
+      "sections_equal_control": true
+    },
+    {
+      "case": "elf-hash-mismatch",
+      "rewritten": false,
+      "exit_code": 0,
+      "sections_equal_control": true
+    },
+    {
+      "case": "wrong-region-selector",
+      "rewritten": false,
+      "exit_code": 0,
+      "sections_equal_control": true
+    },
+    {
+      "case": "miss-budget-exceeded",
+      "rewritten": false,
+      "exit_code": 0,
+      "sections_equal_control": true
+    },
+    {
+      "case": "incomplete-selector",
+      "exit_code": 1,
+      "output_absent": true
+    },
+    {
+      "case": "normal-accepted",
+      "rewritten": true,
+      "exit_code": 0,
+      "sections_equal_guarded_reference": true,
+      "validation_output_equal": true
+    }
+  ],
+  "pmu_training_performed": false
+}

@@ -1,0 +1,24 @@
+{
+  "workload": "SQLite 3.54.1: indexed predicates, aggregates, joins, window functions, integrity_check",
+  "profile": "real LBR; distinct training and evaluation seeds",
+  "input_sha256": "ed6a550149e3049026a9de9bc3a260c71513dde024dff6abf3cee1f6a3ee7b33",
+  "variants": {
+    "off": {
+      "output_equal": true,
+      "cmov_stats": []
+    },
+    "legacy": {
+      "output_equal": true,
+      "cmov_stats": [
+        "BOLT-INFO: CMOVConversion total: converted static 0/0 (nan) hammock(s) into CMOV sequences, with dynamic execution count 0/0 (nan), saving 0/0 (nan) mispredictions"
+      ]
+    },
+    "cost": {
+      "output_equal": true,
+      "cmov_stats": [
+        "BOLT-INFO: CMOVConversion total: converted static 0/0 (nan) hammock(s) into CMOV sequences, with dynamic execution count 0/0 (nan), saving 0/0 (nan) mispredictions",
+        "BOLT-INFO: CMOV cost totals: accepted=0 profile-rejected=0 unsupported=0 budget-rejected=0"
+      ]
+    }
+  }
+}
