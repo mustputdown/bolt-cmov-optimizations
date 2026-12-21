@@ -4,7 +4,7 @@
 
 ## 来源和代码
 
-- 基线 `3bd152ddbb6df45e0e07d6c9e9eb1573dc6c`；三版 BOLT 哈希见 `provenance.json`。
+- 基线 `3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6`；三版 BOLT 哈希见 `provenance.json`。
 - 执行日主线 `b86056e175f63cb99c5ca7c4139244c60b1056aa` 的 CMOVConversion.cpp 与基线相同，
   不含新增代价策略。头文件差异仅为注释中 LBR→brstack 的措辞更新。
 - 完整 patch 在独立原始文件目录及本机固定基线 LLVM 工作区中均通过应用检查。

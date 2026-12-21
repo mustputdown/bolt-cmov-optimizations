@@ -9,7 +9,7 @@
 代价过滤选项 `--cmov-conversion-cost-model`。该选项比较转换前后的物理寄存器到达深度，并
 结合实测分支执行率与误预测率，判断额外依赖是否值得承担；不满足预算的候选保持原样。
 
-- 固定基线：`3bd152ddbb6df45e0e07d6c9e9eb1573dc6c`
+- 固定基线：`3bd152ddbb6df45e0e07d6c9e9eb1573dcfd3dc6`
 - 正式选项：`--cmov-conversion-cost-model`（默认关闭）
 - 配套参数：`--cmov-conversion-mispredict-penalty`、`--cmov-conversion-min-branch-count`、
   `--cmov-conversion-min-gain`
